@@ -32,3 +32,8 @@ Azlan `BO1AJYTNKphyFp6mLxMO`, Eza `QAxDjRZY5mMYjaGPa3kW` (their own clones), Dan
 | 5 | 37-46s | Warm stall, Danial quiet | Azlan: "Jangan tunggu lebihan, Danial. Simpan dulu, baru belanja." |
 | 6 | 46-53s | Saves first, smiles | Danial: "Dah! Saya simpan dulu." |
 | 7 | 53-60s | Walk off in golden light, logo | Eza: "Gaji pertama akan habis." / Azlan: "Tabiat menyimpan akan kekal." |
+
+## Production notes
+- Scene 3 v2 clip: Canva video `VAHempuDlRs` (h3max engine, guide `generic`, style `anime`, 768p, 10s). The last line must end 3s before the clip ends.
+- Clips come with temporary AI speech. Mute it in the speech windows, then place the ElevenLabs phrases at the same mouth times (`12_scene3_mix.sh`).
+- The ElevenLabs key only allows text-to-speech (no speech-to-text or voice changer).
