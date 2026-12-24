@@ -43,4 +43,4 @@ User rule: Azlan and Eza speak **calmly** (tags `[calm] [softly] [slowly]`, stab
 - `12_assets/clean.py` removes garbled AI lettering (shop sign in s1, number plate in s4).
 - `12_assets/assemble.py OUT.mp4 1280|1920` (run in work/12_anime) cuts, places voices on the lips, adds subtitles and outro. 24 fps, 69.4s.
 - s5: Danial's breath looked like vape smoke, so 6.6-9.5s is cut.
-- Status: 720p preview sent 24 Dec 2026, no music yet, final 1080p render waits for the user's OK.
+- Status: **approved and rendered at 1080p on 24 Dec 2026, no music (user choice)**, outro keeps the "Azlan & Eza" + Follow pill.
