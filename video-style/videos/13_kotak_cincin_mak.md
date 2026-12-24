@@ -1,6 +1,6 @@
 # Siri 13: "Kotak Cincin Mak" (8 episod x 60 saat, anime)
 
-Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **Ep 1 approved and rendered at 1080p (24 Dec 2026), no music (user choice, whole series).** Ep 2 preview sent, waiting for approval. Cerita dan watak keluarga ini rekaan.
+Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **No music in the whole series (user choice).** Ep 1 and 2 previews re-sent with the new voices, waiting for approval; the first Ep 1 1080p file has the old voices and is replaced. Cerita dan watak keluarga ini rekaan.
 
 **Tema:** Sayang keluarga bukan pada besarnya sambutan, tapi pada apa yang kita simpan untuk mereka.
 **Benang merah:** kotak cincin kosong. Nampak sekilas di Ep 1, terjawab di Ep 5, terisi semula di Ep 8.
@@ -99,11 +99,11 @@ Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **Ep 1 approved and rendered
 - Method as video 12: Canva `h3max`, guide `generic`, style `anime`, 768p, 9:16; AI speech muted and replaced by ElevenLabs lines on the lip times.
 - Canva images: Hakim MAHenKoEtzE, Lina MAHenOhuE44, Adam MAHenEUwbbg, Aisyah MAHenPezZaI, Mak MAHenO7Aso0, **ring box MAHenIZCMZE** (always use it as reference: without it the AI drew a ring on the lid), Danial MAHemf5GPhE.
 - Ep 1 clips: s1 VAHenM8NMQM, s2 VAHenBdiodg, s3 VAHenFmSf1Q, s4 VAHenNgFiXU, box VAHenJOO-1Q.
-- **User feedback on Ep 2 (24 Dec 2026): voices were not consistent and sounded Indonesian. Keep one consistent Malaysian Malay voice per character.** Fix: `13_assets/take.py` records all lines of a character in ONE v3 take (stability 1.0, language ms, no emotion tags, Malaysian warm-up sentence cut off by timestamps); `sim.py` measures consistency. Never record lines one by one. Waiting for the user to choose from `sampler.py`.
+- **User feedback on Ep 2 (24 Dec 2026): voices were not consistent and sounded Indonesian. Keep one consistent Malaysian Malay voice per character.** Fix: `13_assets/take.py` records all lines of a character in ONE v3 take (stability 1.0, language ms, no emotion tags, Malaysian warm-up sentence cut off by timestamps); `sim.py` measures consistency. Never record lines one by one. **User chose Hakim 1 = Faizal `Wc6X61hTD7yucJMheuLN`, Lina 3 = Endun `hkB0af0Ndz1TEYfNMMLJ`, Adam 2 = Athira `oEZpMJlUtc4SgOQhffCT` with pitch x1.15 and tempo 0.9; Danial = Ijam.** `series.py` recorded every Ep 1-8 line of each in one take; the takes are kept in `13_assets/voice_takes/` and `phrases.py` cuts them into `vo/s_*.mp3`. Do NOT re-record these; always cut from the saved takes. Still to record (one take each): Aisyah, Mak, young Hakim, and Azlan and Eza (their own clones, calm).
 - Voices used before that (replaced): Hakim = Imran `3jxi1CZwNEucz07D3nOw` (alt Faizal `Wc6X61hTD7yucJMheuLN`), Lina = Shazrina `15Y62ZlO8it2f5wduybx`, Adam = Athira `oEZpMJlUtc4SgOQhffCT` pitched x1.18 with atempo 0.87 (alt Aisyah Animated `qKNMkrcmsdf29T6K7Dbu`), Danial = Ijam.
 - `13_episode.py epN.json OUT.mp4 1280|1920` builds an episode (title, subtitles, "Bersambung" card, outro). Edits live in `13_assets/`. `clean2.py` repaints the garbled bicycle decal.
 - Ep 2 clips: s1 VAHenTqMLDk, s2 VAHencD0GKE, s3 VAHenfQ-N-s, s4 VAHenR98_sQ (s4 shows plates of food instead of bills). Edit: `13_assets/ep2.json`.
 - Canva pauses AI use after a few clips, then accepts about one 15s clip every 5 minutes: send one at a time and wait for the time it names. Requests are in `13_assets/canva_requests.json`.
-- Ep 3 lines are recorded by `13_assets/vo_e3.py`; its clips are not started.
+- Ep 3 clips are not started; its lines are in the saved takes.
 - Ep 2 lip times: s1 Hakim 4.01-5.33, 6.17-7.33; Lina 9.33-10.49, 11.95-13.27. s2 is silent (Lina voice-over). s2 door shows a small "22", harmless.
 - Homes should have an old standing fan only (Ep 1 s4 drew an air conditioner).
