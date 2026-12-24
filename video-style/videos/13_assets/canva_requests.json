@@ -1,0 +1,1193 @@
+{
+ "Kotak Cincin Mak - Ep1 Scene 1": {
+  "video_title": "Kotak Cincin Mak - Ep1 Scene 1",
+  "user_intent": "Generate Episode 1 scene 1 of the user's approved 8-episode anime series: the bonus arrives at the factory",
+  "production_spec": {
+   "schema_version": 1,
+   "blueprint": {
+    "id": "generic",
+    "selection_reason": "A dramatic dialogue scene in anime style; no named format covers it."
+   },
+   "brief": {
+    "objective": "A tired father learns his year-end bonus has arrived, and we feel how much it means to him.",
+    "audience": "Malaysian parents living on a tight monthly budget",
+    "placement": "TikTok vertical video, sound on",
+    "subject": "Fictional anime characters Hakim, 32, a factory technician, and Danial, 23, his young co-worker.",
+    "verified_claims": [],
+    "call_to_action": "none"
+   },
+   "output": {
+    "engine": "h3max",
+    "aspect_ratio": "9:16",
+    "duration_seconds": 12,
+    "resolution": "768p"
+   },
+   "visual_direction": {
+    "style": "anime",
+    "concept": "A loud happy shout, then one man's private silence as he realises he can finally give his children something.",
+    "setting": "A painted small Malaysian factory workshop at night: a long steel workbench with tools and a half-open machine, green machine housings, high windows with dark blue night outside, a row of warm hanging lamps. Blank walls.",
+    "look": "Realistic adult seinen anime film: very fine ink linework, realistic facial proportions, subtle hard-edged cel shading, painted background, soft muted cream and gold lamplight against cool blue night.",
+    "continuity": "Hakim: lean, tan, thin neat moustache, short untidy black hair, no glasses, faded grey short-sleeved work shirt with chest pocket, dark navy trousers, light smudges of machine grease on his hands. Danial: slim, messy black hair, no glasses, white shirt with rolled sleeves, loosened dark grey tie. Only these two people."
+   },
+   "storyboard": [
+    {
+     "id": "shout",
+     "start_ms": 0,
+     "end_ms": 3800,
+     "intention": "Hook: good news bursts in",
+     "framing": "Medium shot of danial facing the camera in the workshop aisle, whole head in frame, a dark phone held up beside his shoulder with its back to the camera.",
+     "action": "Danial jogs two steps toward the camera, stops and calls out his line with a huge grin.",
+     "camera_movement": "Slow push-in.",
+     "lighting": "Warm hanging lamps from above, cool blue night behind.",
+     "reference_ids": [
+      "danial"
+     ],
+     "dialogue": "Abang Hakim! Bonus dah masuk!",
+     "transition": "cut"
+    },
+    {
+     "id": "turn",
+     "start_ms": 3800,
+     "end_ms": 7000,
+     "intention": "It reaches him",
+     "framing": "Medium shot of hakim standing at the steel workbench, three-quarter view, whole head in frame.",
+     "action": "Hakim looks up from the machine, sets down a spanner, and takes his dark phone out of his chest pocket. His mouth stays closed.",
+     "camera_movement": "Locked-off.",
+     "lighting": "Warm lamp above the bench, soft shadows.",
+     "reference_ids": [
+      "hakim"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    },
+    {
+     "id": "eyes",
+     "start_ms": 7000,
+     "end_ms": 12000,
+     "intention": "What it means to him",
+     "framing": "Close-up of hakim's face, whole head in frame, looking down at a phone just below the frame.",
+     "action": "Soft phone light falls on his face. His lips stay closed; his eyes slowly fill with tears, he blinks once and breathes out through a small, disbelieving smile.",
+     "camera_movement": "Very slow push-in.",
+     "lighting": "Soft pale phone glow from below, warm lamp behind his hair.",
+     "reference_ids": [
+      "hakim"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    }
+   ],
+   "reference_images": [
+    {
+     "id": "hakim",
+     "role": "presenter",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Hakim. Use for his face, moustache, hair, build and clothes, and as the target drawing style.",
+     "preserve_details": [
+      "thin neat moustache, no beard",
+      "short untidy black hair",
+      "no glasses",
+      "faded grey work shirt with chest pocket"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenKoEtzE"
+     }
+    },
+    {
+     "id": "danial",
+     "role": "presenter_2",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Danial. Use for his face, hair and clothes, but his tie is dark grey instead of red.",
+     "preserve_details": [
+      "slightly messy black hair with short fringe",
+      "no glasses",
+      "white shirt",
+      "slim build"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHemf5GPhE"
+     }
+    }
+   ],
+   "audio": {
+    "mode": "on-camera",
+    "language": "Malay",
+    "accent": "Malaysian Malay, casual speech",
+    "voice_direction": "Danial: man of 23, excited and warm. Hakim never speaks.",
+    "music": "none",
+    "ambience": "Low factory hum, light footsteps, a spanner set down on steel."
+   },
+   "constraints": [
+    "Stays drawn anime in every frame",
+    "No captions, subtitles, lettering, numbers, signs, logos or watermarks",
+    "Phone screens are never shown to the camera",
+    "The line is spoken once, only by Danial, with lips in sync",
+    "Hakim's mouth stays closed throughout"
+   ],
+   "assumptions": [
+    "Hakim and Danial are fictional.",
+    "No music, so a track can be added in the edit.",
+    "The voice is temporary and will be replaced in the edit."
+   ]
+  }
+ },
+ "Kotak Cincin Mak - Ep1 Scene 2": {
+  "video_title": "Kotak Cincin Mak - Ep1 Scene 2",
+  "user_intent": "Generate Episode 1 scene 2 of the user's approved 8-episode anime series: Hakim at the toy shop window with his torn shoe",
+  "production_spec": {
+   "schema_version": 1,
+   "blueprint": {
+    "id": "generic",
+    "selection_reason": "A wordless emotional scene in anime style; no named format covers it."
+   },
+   "brief": {
+    "objective": "Hakim wants to give his children everything, while his own worn-out shoe shows what he goes without.",
+    "audience": "Malaysian parents living on a tight monthly budget",
+    "placement": "TikTok vertical video, sound on",
+    "subject": "Fictional anime character Hakim, 32, a factory technician and father.",
+    "verified_claims": [],
+    "call_to_action": "none"
+   },
+   "output": {
+    "engine": "h3max",
+    "aspect_ratio": "9:16",
+    "duration_seconds": 12,
+    "resolution": "768p"
+   },
+   "visual_direction": {
+    "style": "anime",
+    "concept": "He sees only the toys; the camera sees his shoes.",
+    "setting": "A painted quiet row of old Malaysian shophouses at night just after rain: a five-foot walkway with patterned tiles, one glowing toy shop window displaying a red child's bicycle, a teddy bear and a wooden train, shallow puddles on the road, a small old motorcycle parked at the kerb. Blank shopfronts with no signboards.",
+    "look": "Realistic adult seinen anime film: very fine ink linework, realistic facial proportions, subtle hard-edged cel shading, painted background, warm gold window light against deep blue wet night.",
+    "continuity": "Hakim: lean, tan, thin neat moustache, short untidy black hair, no glasses, faded grey short-sleeved work shirt, dark navy trousers, old worn black canvas shoes; the front sole of his right shoe is peeling open. He is alone."
+   },
+   "storyboard": [
+    {
+     "id": "window",
+     "start_ms": 0,
+     "end_ms": 4000,
+     "intention": "He stops at a dream",
+     "framing": "Wide shot from behind hakim, full body, standing on the walkway in front of the glowing shop window.",
+     "action": "Hakim walks up to the glowing window, slows and stops, looking at the red bicycle.",
+     "camera_movement": "Slow push-in.",
+     "lighting": "Warm gold light from the window, blue night around him.",
+     "reference_ids": [
+      "hakim"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    },
+    {
+     "id": "face",
+     "start_ms": 4000,
+     "end_ms": 8000,
+     "intention": "A father imagining their joy",
+     "framing": "Medium close-up of hakim's face seen from inside the shop through the glass, whole head in frame, soft reflections of the toys.",
+     "action": "He looks at the toys and slowly smiles with his mouth closed, his eyes soft; he touches the glass lightly with his fingertips.",
+     "camera_movement": "Locked-off.",
+     "lighting": "Warm gold window light on his face.",
+     "reference_ids": [
+      "hakim"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    },
+    {
+     "id": "shoe",
+     "start_ms": 8000,
+     "end_ms": 12000,
+     "intention": "What he goes without",
+     "framing": "Low close-up at ground level of hakim's old black canvas shoes on the wet patterned tiles, trouser hems visible.",
+     "action": "He shifts his weight to leave; the peeling front sole of his right shoe flaps open and lets in a little water, then he steps away.",
+     "camera_movement": "Locked-off.",
+     "lighting": "Warm window glow reflected on the wet tiles.",
+     "reference_ids": [
+      "hakim"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    }
+   ],
+   "reference_images": [
+    {
+     "id": "hakim",
+     "role": "presenter",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Hakim. Use for his face, moustache, hair, build, clothes and worn shoes, and as the target drawing style.",
+     "preserve_details": [
+      "thin neat moustache, no beard",
+      "short untidy black hair",
+      "no glasses",
+      "faded grey work shirt with chest pocket",
+      "old worn black canvas shoes"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenKoEtzE"
+     }
+    }
+   ],
+   "audio": {
+    "mode": "none",
+    "music": "none",
+    "ambience": "Dripping water after rain, soft footsteps on wet tiles, distant crickets, a small wet slap of the loose shoe sole."
+   },
+   "constraints": [
+    "Stays drawn anime in every frame",
+    "No captions, subtitles, lettering, numbers, signs, price tags, logos or watermarks",
+    "Hakim is the only person",
+    "Hakim's mouth stays closed throughout"
+   ],
+   "assumptions": [
+    "Hakim is fictional.",
+    "His thoughts will be added as voice-over in the edit."
+   ]
+  }
+ },
+ "Kotak Cincin Mak - Ep1 Scene 3": {
+  "video_title": "Kotak Cincin Mak - Ep1 Scene 3",
+  "user_intent": "Generate Episode 1 scene 3 of the user's approved 8-episode anime series: Adam greets his father and asks about a holiday",
+  "production_spec": {
+   "schema_version": 1,
+   "blueprint": {
+    "id": "generic",
+    "selection_reason": "A dramatic family dialogue scene in anime style; no named format covers it."
+   },
+   "brief": {
+    "objective": "A little boy innocently asks for a holiday, and his father promises it out of love.",
+    "audience": "Malaysian parents living on a tight monthly budget",
+    "placement": "TikTok vertical video, sound on",
+    "subject": "Fictional anime characters Hakim, 32, a father, and his son Adam, 7.",
+    "verified_claims": [],
+    "call_to_action": "none"
+   },
+   "output": {
+    "engine": "h3max",
+    "aspect_ratio": "9:16",
+    "duration_seconds": 15,
+    "resolution": "768p"
+   },
+   "visual_direction": {
+    "style": "anime",
+    "concept": "The warmest moment of the day, with one small forgotten box quietly watching from the shelf.",
+    "setting": "A painted small, humble, tidy Malaysian low-cost flat at night: a simple front door, a woven mat on a cement floor, a wooden shelf with folded cloth and a small old dark red velvet ring box, an old standing fan, a warm ceiling bulb. Blank walls.",
+    "look": "Realistic adult seinen anime film: very fine ink linework, realistic facial proportions, subtle hard-edged cel shading, painted background, soft muted cream and gold lamplight.",
+    "continuity": "Hakim: lean, tan, thin neat moustache, short untidy black hair, no glasses, faded grey short-sleeved work shirt, dark navy trousers. Adam: small 7-year-old boy, short black hair with a cowlick, faded mustard-yellow t-shirt, brown knee-length shorts. Only these two people."
+   },
+   "storyboard": [
+    {
+     "id": "hug",
+     "start_ms": 0,
+     "end_ms": 3000,
+     "intention": "Home is where he is loved",
+     "framing": "Wide shot of the room from the side, the open front door at frame right, both full body.",
+     "action": "Hakim steps in through the door and kneels; Adam runs barefoot across the mat and hugs him around the neck.",
+     "camera_movement": "Locked-off.",
+     "lighting": "Warm ceiling bulb, blue night through the doorway.",
+     "reference_ids": [
+      "hakim",
+      "adam"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    },
+    {
+     "id": "ask",
+     "start_ms": 3000,
+     "end_ms": 7600,
+     "intention": "The innocent question",
+     "framing": "Medium close-up of adam, whole head in frame, looking up toward frame right.",
+     "action": "Adam speaks his line eagerly, eyes shining with hope.",
+     "camera_movement": "Very slow push-in.",
+     "lighting": "Warm bulb light on his face.",
+     "reference_ids": [
+      "adam"
+     ],
+     "dialogue": "Ayah! Kawan-kawan Adam semua pergi bercuti. Kita bila?",
+     "transition": "cut"
+    },
+    {
+     "id": "promise",
+     "start_ms": 7600,
+     "end_ms": 11600,
+     "intention": "A promise made from love",
+     "framing": "Medium close-up of hakim kneeling, whole head in frame, looking toward frame left.",
+     "action": "Hakim pauses, swallows, then smiles warmly and says his line.",
+     "camera_movement": "Locked-off.",
+     "lighting": "Warm bulb light, soft shadow on one side of his face.",
+     "reference_ids": [
+      "hakim"
+     ],
+     "dialogue": "Tahun ni, kita pergi!",
+     "transition": "cut"
+    },
+    {
+     "id": "box",
+     "start_ms": 11600,
+     "end_ms": 15000,
+     "intention": "A quiet mystery",
+     "framing": "Close-up of the wooden shelf: a small old closed dark red velvet ring box beside folded cloth, the doorway softly blurred behind.",
+     "action": "Dust drifts slowly through the warm light over the closed ring box. Nothing else moves.",
+     "camera_movement": "Very slow push-in on the box.",
+     "lighting": "One soft warm beam across the box.",
+     "reference_ids": [],
+     "dialogue": "",
+     "transition": "cut"
+    }
+   ],
+   "reference_images": [
+    {
+     "id": "hakim",
+     "role": "presenter",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Hakim, the father. Use for his face, moustache, hair, build and clothes, and as the target drawing style.",
+     "preserve_details": [
+      "thin neat moustache, no beard",
+      "short untidy black hair",
+      "no glasses",
+      "faded grey work shirt with chest pocket"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenKoEtzE"
+     }
+    },
+    {
+     "id": "adam",
+     "role": "presenter_2",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Adam, a 7-year-old boy. Use for his face, hair, child proportions and clothes.",
+     "preserve_details": [
+      "7-year-old child proportions",
+      "short black hair with cowlick",
+      "faded mustard-yellow t-shirt",
+      "brown knee-length shorts"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenEUwbbg"
+     }
+    }
+   ],
+   "audio": {
+    "mode": "on-camera",
+    "language": "Malay",
+    "accent": "Malaysian Malay, casual speech",
+    "voice_direction": "Adam: boy of 7, bright, hopeful, innocent. Hakim: man of 32, warm, gentle, slightly tired.",
+    "music": "none",
+    "ambience": "Bare feet running on a mat, a soft fan hum, night crickets outside."
+   },
+   "constraints": [
+    "Stays drawn anime in every frame",
+    "No captions, subtitles, lettering, numbers, signs, logos or watermarks",
+    "Adam speaks only the first line and Hakim only the second, each once, lips in sync",
+    "The ring box stays closed",
+    "Only Hakim and Adam appear"
+   ],
+   "assumptions": [
+    "The family is fictional.",
+    "No music, so a track can be added in the edit.",
+    "The voices are temporary and will be replaced in the edit."
+   ]
+  }
+ },
+ "Kotak Cincin Mak - Ep1 Scene 4": {
+  "video_title": "Kotak Cincin Mak - Ep1 Scene 4",
+  "user_intent": "Generate Episode 1 scene 4 of the user's approved 8-episode anime series: the children cheer and Lina reveals their savings",
+  "production_spec": {
+   "schema_version": 1,
+   "blueprint": {
+    "id": "generic",
+    "selection_reason": "A dramatic family dialogue scene in anime style; no named format covers it."
+   },
+   "brief": {
+    "objective": "While the children celebrate, the mother quietly tells her husband how little they have saved.",
+    "audience": "Malaysian parents living on a tight monthly budget",
+    "placement": "TikTok vertical video, sound on",
+    "subject": "Fictional anime family: Hakim, 32, Lina, 31, and their children Adam, 7, and Aisyah, 4.",
+    "verified_claims": [],
+    "call_to_action": "none"
+   },
+   "output": {
+    "engine": "h3max",
+    "aspect_ratio": "9:16",
+    "duration_seconds": 14,
+    "resolution": "768p"
+   },
+   "visual_direction": {
+    "style": "anime",
+    "concept": "Joy in the foreground, worry behind it, and a smile that slowly goes out.",
+    "setting": "A painted small, humble, tidy Malaysian low-cost flat at night: a woven mat on a cement floor, an old sewing machine on a small table with folded cloth, an old standing fan, a warm ceiling bulb. Blank walls.",
+    "look": "Realistic adult seinen anime film: very fine ink linework, realistic facial proportions, subtle hard-edged cel shading, painted background, soft muted cream and gold lamplight, slightly cooler shadows at the end.",
+    "continuity": "Hakim: lean, tan, thin neat moustache, short untidy black hair, no glasses, faded grey work shirt. Lina: soft sage-green hijab fully covering hair and neck, loose cream baju kurung, tape measure around her neck, no glasses. Adam: 7, mustard-yellow t-shirt, brown shorts. Aisyah: 4, two short pigtails, peach long-sleeved t-shirt, long cream trousers, old white cloth rabbit."
+   },
+   "storyboard": [
+    {
+     "id": "cheer",
+     "start_ms": 0,
+     "end_ms": 3400,
+     "intention": "Pure joy",
+     "framing": "Wide shot of the living room, adam and aisyah full body on the mat.",
+     "action": "Adam jumps with both arms up while Aisyah hops beside him hugging her cloth rabbit, both laughing.",
+     "camera_movement": "Locked-off.",
+     "lighting": "Warm ceiling bulb.",
+     "reference_ids": [
+      "adam",
+      "aisyah"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    },
+    {
+     "id": "fade_smile",
+     "start_ms": 3400,
+     "end_ms": 6000,
+     "intention": "One smile goes out",
+     "framing": "Medium shot of lina seated at the sewing machine, whole head in frame, looking toward frame right.",
+     "action": "Lina watches with a gentle smile; the smile slowly fades and she lowers her eyes. Her mouth stays closed.",
+     "camera_movement": "Very slow push-in.",
+     "lighting": "Warm bulb, soft shadow on one side.",
+     "reference_ids": [
+      "lina"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    },
+    {
+     "id": "truth",
+     "start_ms": 6000,
+     "end_ms": 10600,
+     "intention": "The truth",
+     "framing": "Close-up of lina, whole head in frame, looking toward frame right.",
+     "action": "Lina looks up at her husband and says her line quietly, eyes glistening.",
+     "camera_movement": "Locked-off.",
+     "lighting": "Dimmer warm light, cooler shadows.",
+     "reference_ids": [
+      "lina"
+     ],
+     "dialogue": "Abang... simpanan kita tinggal lapan puluh ringgit.",
+     "transition": "cut"
+    },
+    {
+     "id": "hit",
+     "start_ms": 10600,
+     "end_ms": 14000,
+     "intention": "Cliffhanger",
+     "framing": "Close-up of hakim, whole head in frame, looking toward frame left.",
+     "action": "Hakim's smile freezes, then slowly disappears; his eyes drop. His mouth stays closed.",
+     "camera_movement": "Very slow push-in.",
+     "lighting": "Dim warm light, half his face in cool shadow.",
+     "reference_ids": [
+      "hakim"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    }
+   ],
+   "reference_images": [
+    {
+     "id": "lina",
+     "role": "presenter",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Lina, the mother. Use for her face, hijab and clothes.",
+     "preserve_details": [
+      "soft sage-green hijab covering all hair, ears, neck and chest",
+      "loose cream baju kurung",
+      "tape measure around her neck"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenOhuE44"
+     }
+    },
+    {
+     "id": "hakim",
+     "role": "presenter_2",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Hakim, the father. Use for his face, moustache, hair and clothes, and as the target drawing style.",
+     "preserve_details": [
+      "thin neat moustache, no beard",
+      "short untidy black hair",
+      "no glasses",
+      "faded grey work shirt"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenKoEtzE"
+     }
+    },
+    {
+     "id": "adam",
+     "role": "detail",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Adam, a 7-year-old boy.",
+     "preserve_details": [
+      "7-year-old child proportions",
+      "mustard-yellow t-shirt",
+      "brown knee-length shorts"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenEUwbbg"
+     }
+    },
+    {
+     "id": "aisyah",
+     "role": "detail",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Aisyah, a 4-year-old girl with her cloth rabbit.",
+     "preserve_details": [
+      "4-year-old child proportions",
+      "two short black pigtails",
+      "peach long-sleeved t-shirt, long cream trousers",
+      "old white cloth rabbit"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenPezZaI"
+     }
+    }
+   ],
+   "audio": {
+    "mode": "on-camera",
+    "language": "Malay",
+    "accent": "Malaysian Malay, casual speech",
+    "voice_direction": "Lina: woman of 31, very soft, slow, sad and worried. Nobody else speaks words; the children only laugh.",
+    "music": "none",
+    "ambience": "Children laughing at first, fading into a quiet room with a soft fan hum and night crickets."
+   },
+   "constraints": [
+    "Stays drawn anime in every frame",
+    "Lina's hijab always covers all her hair and neck",
+    "No captions, subtitles, lettering, numbers, signs, logos or watermarks",
+    "The line is spoken once, only by Lina, with lips in sync",
+    "Hakim's mouth stays closed"
+   ],
+   "assumptions": [
+    "The family is fictional.",
+    "No music, so a track can be added in the edit.",
+    "The voice is temporary and will be replaced in the edit."
+   ]
+  }
+ },
+ "Kotak Cincin Mak - Ep1 Kotak": {
+  "video_title": "Kotak Cincin Mak - Ep1 Kotak",
+  "user_intent": "Generate a clean 5s shot of the empty ring box for Episode 1 of the user's approved anime series, replacing a shot with a wrong ring on the lid",
+  "production_spec": {
+   "schema_version": 1,
+   "blueprint": {
+    "id": "generic",
+    "selection_reason": "A single quiet prop shot in anime style; no named format covers it."
+   },
+   "brief": {
+    "objective": "A quiet mystery: an old closed ring box sits forgotten on a shelf.",
+    "audience": "Malaysian parents living on a tight monthly budget",
+    "placement": "TikTok vertical video, sound on",
+    "subject": "A fictional old closed ring box covered in worn dark red velvet.",
+    "verified_claims": [],
+    "call_to_action": "none"
+   },
+   "output": {
+    "engine": "h3max",
+    "aspect_ratio": "9:16",
+    "duration_seconds": 5,
+    "resolution": "768p"
+   },
+   "visual_direction": {
+    "style": "anime",
+    "concept": "Stillness; only dust moves.",
+    "setting": "A worn wooden shelf in a small humble Malaysian home at night, a folded checked cloth beside the box, a softly blurred blue window behind.",
+    "look": "Realistic adult seinen anime film: very fine ink linework, subtle hard-edged cel shading, painted background, one soft warm gold beam against deep blue.",
+    "continuity": "The box keeps its smooth, plain, flat velvet lid with nothing on it and stays closed."
+   },
+   "storyboard": [
+    {
+     "id": "box",
+     "start_ms": 0,
+     "end_ms": 5000,
+     "intention": "A quiet mystery",
+     "framing": "Close-up at shelf height, the closed box in the centre of the frame filling about half the width.",
+     "action": "Fine dust drifts slowly through the warm beam over the closed box. Nothing else moves.",
+     "camera_movement": "Very slow push-in on the box.",
+     "lighting": "One soft warm beam across the plain lid.",
+     "reference_ids": [
+      "box"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    }
+   ],
+   "reference_images": [
+    {
+     "id": "box",
+     "role": "detail",
+     "subject_kind": "fictional",
+     "description": "The closed ring box on its shelf: use for the box, the shelf, the cloth and the drawing style.",
+     "preserve_details": [
+      "smooth plain flat velvet lid with nothing on top",
+      "worn dark red velvet corners",
+      "thin tarnished brass line"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenIZCMZE"
+     }
+    }
+   ],
+   "audio": {
+    "mode": "none",
+    "music": "none",
+    "ambience": "Quiet room tone, soft fan hum, distant night crickets."
+   },
+   "constraints": [
+    "Stays drawn anime in every frame",
+    "The lid stays plain and closed, no jewellery anywhere",
+    "No people, captions, lettering, signs, logos or watermarks"
+   ],
+   "assumptions": [
+    "The box is a fictional prop."
+   ]
+  }
+ },
+ "Kotak Cincin Mak - Ep2 Scene 1": {
+  "video_title": "Kotak Cincin Mak - Ep2 Scene 1",
+  "user_intent": "Generate Episode 2 scene 1 of the user's approved 8-episode anime series: Hakim and Lina disagree at the kitchen table",
+  "production_spec": {
+   "schema_version": 1,
+   "blueprint": {
+    "id": "generic",
+    "selection_reason": "A dramatic dialogue scene in anime style; no named format covers it."
+   },
+   "brief": {
+    "objective": "A husband who wants to celebrate and a wife who is afraid gently disagree about their only money.",
+    "audience": "Malaysian parents living on a tight monthly budget",
+    "placement": "TikTok vertical video, sound on",
+    "subject": "Fictional anime couple Hakim, 32, and Lina, 31.",
+    "verified_claims": [],
+    "call_to_action": "none"
+   },
+   "output": {
+    "engine": "h3max",
+    "aspect_ratio": "9:16",
+    "duration_seconds": 15,
+    "resolution": "768p"
+   },
+   "visual_direction": {
+    "style": "anime",
+    "concept": "Two people who love each other, separated by a small table of bills.",
+    "setting": "A painted tiny humble Malaysian kitchen late at night: a small wooden table with a pile of plain blank folded papers and an old calculator, one bare hanging bulb, two stools, an old gas stove, a small window with blue night outside. Blank walls.",
+    "look": "Realistic adult seinen anime film: very fine ink linework, realistic facial proportions, subtle hard-edged cel shading, painted background, one pool of muted gold light in deep blue shadow.",
+    "continuity": "Hakim: lean, tan, thin neat moustache, short untidy black hair, no glasses, faded grey short-sleeved work shirt. Lina: soft sage-green hijab fully covering hair and neck, loose cream baju kurung, tape measure around her neck, no glasses, mending a small child's shirt by hand. Hakim sits on the left of the table, Lina on the right. Only these two people."
+   },
+   "storyboard": [
+    {
+     "id": "table",
+     "start_ms": 0,
+     "end_ms": 3400,
+     "intention": "Tension in a small room",
+     "framing": "Wide shot of the kitchen at table height, hakim seated on the left and lina seated on the right, both heads in frame, the papers between them.",
+     "action": "Hakim rubs his forehead over the papers while Lina quietly sews. Both mouths stay closed.",
+     "camera_movement": "Very slow push-in.",
+     "lighting": "One bare bulb above the table, blue night at the window.",
+     "reference_ids": [
+      "hakim",
+      "lina"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    },
+    {
+     "id": "plea",
+     "start_ms": 3400,
+     "end_ms": 7800,
+     "intention": "He pleads",
+     "framing": "Medium close-up of hakim, whole head in frame, looking toward frame right.",
+     "action": "Hakim leans forward and says his line, frustrated and pleading, one hand open on the table.",
+     "camera_movement": "Locked-off.",
+     "lighting": "Warm bulb from above, half his face in shadow.",
+     "reference_ids": [
+      "hakim"
+     ],
+     "dialogue": "Sekali setahun, Lina. Takkan itu pun tak boleh?",
+     "transition": "cut"
+    },
+    {
+     "id": "afraid",
+     "start_ms": 7800,
+     "end_ms": 15000,
+     "intention": "She is not angry, she is afraid",
+     "framing": "Medium close-up of lina, whole head in frame, looking toward frame left.",
+     "action": "Lina's sewing hands stop; she looks up with wet eyes and says her line softly, then lowers her gaze with lips closed.",
+     "camera_movement": "Very slow push-in.",
+     "lighting": "Soft warm bulb, cool blue rim from the window.",
+     "reference_ids": [
+      "lina"
+     ],
+     "dialogue": "Lina tak halang, bang. Lina cuma takut.",
+     "transition": "cut"
+    }
+   ],
+   "reference_images": [
+    {
+     "id": "hakim",
+     "role": "presenter",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Hakim. Use for his face, moustache, hair, build and clothes, and as the target drawing style.",
+     "preserve_details": [
+      "thin neat moustache, no beard",
+      "short untidy black hair",
+      "no glasses",
+      "faded grey work shirt with chest pocket"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenKoEtzE"
+     }
+    },
+    {
+     "id": "lina",
+     "role": "presenter_2",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Lina. Use for her face, hijab and clothes.",
+     "preserve_details": [
+      "soft sage-green hijab covering all hair, ears, neck and chest",
+      "loose cream baju kurung",
+      "tape measure around her neck"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenOhuE44"
+     }
+    }
+   ],
+   "audio": {
+    "mode": "on-camera",
+    "language": "Malay",
+    "accent": "Malaysian Malay, casual speech",
+    "voice_direction": "Hakim: man of 32, tired, pleading, not shouting. Lina: woman of 31, very soft and trembling.",
+    "music": "none",
+    "ambience": "Quiet kitchen, a faint bulb hum, night crickets outside."
+   },
+   "constraints": [
+    "Stays drawn anime in every frame",
+    "Lina's hijab always covers all her hair and neck",
+    "All papers are blank; no captions, lettering, numbers, signs, logos or watermarks",
+    "Hakim speaks only the first line and Lina only the second, each once, lips in sync",
+    "They never touch or shout"
+   ],
+   "assumptions": [
+    "The family is fictional.",
+    "No music.",
+    "The voices are temporary and will be replaced in the edit."
+   ]
+  }
+ },
+ "Kotak Cincin Mak - Ep2 Scene 2": {
+  "video_title": "Kotak Cincin Mak - Ep2 Scene 2",
+  "user_intent": "Generate Episode 2 scene 2 of the user's approved 8-episode anime series: flashback of Lina asking a neighbour for help at night",
+  "production_spec": {
+   "schema_version": 1,
+   "blueprint": {
+    "id": "generic",
+    "selection_reason": "A wordless flashback scene in anime style; no named format covers it."
+   },
+   "brief": {
+    "objective": "A memory: a mother alone at night with a feverish child swallows her pride and asks a neighbour for help.",
+    "audience": "Malaysian parents living on a tight monthly budget",
+    "placement": "TikTok vertical video, sound on",
+    "subject": "Fictional anime characters Lina, 31, her daughter Aisyah, 4, and a kind elderly neighbour.",
+    "verified_claims": [],
+    "call_to_action": "none"
+   },
+   "output": {
+    "engine": "h3max",
+    "aspect_ratio": "9:16",
+    "duration_seconds": 12,
+    "resolution": "768p"
+   },
+   "visual_direction": {
+    "style": "anime",
+    "concept": "A memory in faded colour: how heavy it is to knock on one door.",
+    "setting": "A painted open corridor of an old Malaysian low-cost flat block at night: a long row of plain closed doors with blank walls, a concrete railing, one flickering corridor lamp, light rain falling outside.",
+    "look": "Realistic adult seinen anime film: very fine ink linework, realistic facial proportions, subtle hard-edged cel shading, painted background; faded desaturated blue-grey memory tones with one warm doorway.",
+    "continuity": "Lina: soft sage-green hijab fully covering hair and neck, loose cream baju kurung, no glasses. Aisyah: 4, two short black pigtails, peach long-sleeved t-shirt, long cream trousers, asleep and flushed against Lina's shoulder, holding her old white cloth rabbit. Neighbour: grandmotherly Malay woman, plain white headscarf fully covering her hair, loose purple baju kurung."
+   },
+   "storyboard": [
+    {
+     "id": "corridor",
+     "start_ms": 0,
+     "end_ms": 4000,
+     "intention": "Alone at night",
+     "framing": "Wide shot down the corridor, lina full body carrying aisyah, walking toward the camera.",
+     "action": "Lina hurries along the corridor carrying the sleeping, feverish Aisyah on her shoulder, and stops at a door.",
+     "camera_movement": "Slow pull-back.",
+     "lighting": "One cold corridor lamp, blue rain light from the open side.",
+     "reference_ids": [
+      "lina",
+      "aisyah"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    },
+    {
+     "id": "knock",
+     "start_ms": 4000,
+     "end_ms": 8000,
+     "intention": "Swallowing pride",
+     "framing": "Medium close-up of lina and aisyah side-on at the plain door, both heads in frame.",
+     "action": "Lina raises her hand, hesitates with her eyes closed, then knocks softly three times.",
+     "camera_movement": "Locked-off.",
+     "lighting": "Cold lamp from above.",
+     "reference_ids": [
+      "lina",
+      "aisyah"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    },
+    {
+     "id": "help",
+     "start_ms": 8000,
+     "end_ms": 12000,
+     "intention": "Kindness, and shame",
+     "framing": "Medium two-shot in the open doorway, the neighbour on the right in warm light, lina with aisyah on the left, all heads in frame.",
+     "action": "The elderly neighbour presses a small plain white envelope into Lina's hand and pats it; Lina bows her head and a tear falls. All mouths stay closed.",
+     "camera_movement": "Very slow push-in.",
+     "lighting": "Warm gold light spilling from the doorway onto Lina's face.",
+     "reference_ids": [
+      "lina",
+      "aisyah"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    }
+   ],
+   "reference_images": [
+    {
+     "id": "lina",
+     "role": "presenter",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Lina, the mother. Use for her face, hijab and clothes, and as the target drawing style.",
+     "preserve_details": [
+      "soft sage-green hijab covering all hair, ears, neck and chest",
+      "loose cream baju kurung"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenOhuE44"
+     }
+    },
+    {
+     "id": "aisyah",
+     "role": "detail",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Aisyah, a 4-year-old girl with her cloth rabbit.",
+     "preserve_details": [
+      "4-year-old child proportions",
+      "two short black pigtails",
+      "peach long-sleeved t-shirt, long cream trousers",
+      "old white cloth rabbit"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenPezZaI"
+     }
+    }
+   ],
+   "audio": {
+    "mode": "none",
+    "music": "none",
+    "ambience": "Light rain, hurried soft footsteps in a corridor, three gentle knocks on wood, a door creaking open."
+   },
+   "constraints": [
+    "Stays drawn anime in every frame",
+    "Both women's hair and neck are always fully covered",
+    "No captions, lettering, door numbers, signs, logos or watermarks",
+    "Nobody speaks; mouths stay closed"
+   ],
+   "assumptions": [
+    "All characters are fictional.",
+    "Lina's voice-over will be added in the edit."
+   ]
+  }
+ },
+ "Kotak Cincin Mak - Ep2 Scene 3": {
+  "video_title": "Kotak Cincin Mak - Ep2 Scene 3",
+  "user_intent": "Generate Episode 2 scene 3 of the user's approved 8-episode anime series: Lina's confession and Hakim breaking down",
+  "production_spec": {
+   "schema_version": 1,
+   "blueprint": {
+    "id": "generic",
+    "selection_reason": "A dramatic dialogue scene in anime style; no named format covers it."
+   },
+   "brief": {
+    "objective": "A father learns his wife had to borrow money, and his pride breaks.",
+    "audience": "Malaysian parents living on a tight monthly budget",
+    "placement": "TikTok vertical video, sound on",
+    "subject": "Fictional anime couple Hakim, 32, and Lina, 31.",
+    "verified_claims": [],
+    "call_to_action": "none"
+   },
+   "output": {
+    "engine": "h3max",
+    "aspect_ratio": "9:16",
+    "duration_seconds": 15,
+    "resolution": "768p"
+   },
+   "visual_direction": {
+    "style": "anime",
+    "concept": "The strongest man in the house finally says he is not enough.",
+    "setting": "A painted tiny humble Malaysian kitchen late at night: a small wooden table with a pile of plain blank folded papers and an old calculator, one bare hanging bulb, an old gas stove, a small window with blue night outside. Blank walls.",
+    "look": "Realistic adult seinen anime film: very fine ink linework, realistic facial proportions, subtle hard-edged cel shading, painted background, one pool of muted gold light in deep blue shadow.",
+    "continuity": "Hakim: lean, tan, thin neat moustache, short untidy black hair, no glasses, faded grey short-sleeved work shirt, seated on the left. Lina: soft sage-green hijab fully covering hair and neck, loose cream baju kurung, tape measure around her neck, no glasses, seated on the right. Only these two people."
+   },
+   "storyboard": [
+    {
+     "id": "confess",
+     "start_ms": 0,
+     "end_ms": 3600,
+     "intention": "The secret comes out",
+     "framing": "Close-up of lina, whole head in frame, looking toward frame left.",
+     "action": "Lina says her line in almost a whisper, a tear sliding down her cheek.",
+     "camera_movement": "Locked-off.",
+     "lighting": "Soft warm bulb, cool blue rim from the window.",
+     "reference_ids": [
+      "lina"
+     ],
+     "dialogue": "Abang tak tahu, kan?",
+     "transition": "cut"
+    },
+    {
+     "id": "struck",
+     "start_ms": 3600,
+     "end_ms": 6600,
+     "intention": "It hits him",
+     "framing": "Close-up of hakim, whole head in frame, looking toward frame right.",
+     "action": "Hakim's eyes widen, then fill with tears; he slowly looks down. His mouth stays closed.",
+     "camera_movement": "Very slow push-in.",
+     "lighting": "Warm bulb from above, half his face in shadow.",
+     "reference_ids": [
+      "hakim"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    },
+    {
+     "id": "break",
+     "start_ms": 6600,
+     "end_ms": 15000,
+     "intention": "He breaks",
+     "framing": "Medium close-up of hakim seated at the table, whole head in frame, his grease-marked hands on the table.",
+     "action": "Hakim looks at his open hands and says his line, his voice cracking on the second sentence, then lowers his head and covers his eyes with one hand.",
+     "camera_movement": "Locked-off.",
+     "lighting": "One warm bulb above, deep blue shadow behind him.",
+     "reference_ids": [
+      "hakim"
+     ],
+     "dialogue": "Abang kerja siang malam. Tapi abang tetap tak mampu.",
+     "transition": "cut"
+    }
+   ],
+   "reference_images": [
+    {
+     "id": "hakim",
+     "role": "presenter",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Hakim. Use for his face, moustache, hair, build and clothes, and as the target drawing style.",
+     "preserve_details": [
+      "thin neat moustache, no beard",
+      "short untidy black hair",
+      "no glasses",
+      "faded grey work shirt with chest pocket"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenKoEtzE"
+     }
+    },
+    {
+     "id": "lina",
+     "role": "presenter_2",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Lina. Use for her face, hijab and clothes.",
+     "preserve_details": [
+      "soft sage-green hijab covering all hair, ears, neck and chest",
+      "loose cream baju kurung",
+      "tape measure around her neck"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenOhuE44"
+     }
+    }
+   ],
+   "audio": {
+    "mode": "on-camera",
+    "language": "Malay",
+    "accent": "Malaysian Malay, casual speech",
+    "voice_direction": "Lina: woman of 31, whispering, tearful. Hakim: man of 32, low, exhausted, voice breaking.",
+    "music": "none",
+    "ambience": "Quiet kitchen, a faint bulb hum, night crickets outside."
+   },
+   "constraints": [
+    "Stays drawn anime in every frame",
+    "Lina's hijab always covers all her hair and neck",
+    "All papers are blank; no captions, lettering, numbers, signs, logos or watermarks",
+    "Lina speaks only the first line and Hakim only the second, each once, lips in sync"
+   ],
+   "assumptions": [
+    "The family is fictional.",
+    "No music.",
+    "The voices are temporary and will be replaced in the edit."
+   ]
+  }
+ },
+ "Kotak Cincin Mak - Ep2 Scene 4": {
+  "video_title": "Kotak Cincin Mak - Ep2 Scene 4",
+  "user_intent": "Generate Episode 2 scene 4 of the user's approved 8-episode anime series: Adam overhears his parents",
+  "production_spec": {
+   "schema_version": 1,
+   "blueprint": {
+    "id": "generic",
+    "selection_reason": "A dramatic family dialogue scene in anime style; no named format covers it."
+   },
+   "brief": {
+    "objective": "A little boy has heard everything and thinks it is his fault.",
+    "audience": "Malaysian parents living on a tight monthly budget",
+    "placement": "TikTok vertical video, sound on",
+    "subject": "Fictional anime family: Adam, 7, and his parents Hakim, 32, and Lina, 31.",
+    "verified_claims": [],
+    "call_to_action": "none"
+   },
+   "output": {
+    "engine": "h3max",
+    "aspect_ratio": "9:16",
+    "duration_seconds": 14,
+    "resolution": "768p"
+   },
+   "visual_direction": {
+    "style": "anime",
+    "concept": "The smallest person in the house carries the heaviest thought.",
+    "setting": "A painted tiny humble Malaysian home late at night: a half-open plain wooden bedroom door with darkness behind it, looking into a small kitchen with a wooden table and one bare hanging bulb. Blank walls.",
+    "look": "Realistic adult seinen anime film: very fine ink linework, realistic facial proportions, subtle hard-edged cel shading, painted background, a thin strip of gold light in deep blue shadow.",
+    "continuity": "Adam: small 7-year-old boy, short black hair with a cowlick, faded mustard-yellow t-shirt, brown knee-length shorts, holding one folded plain blank sheet of paper against his chest. Hakim: lean, thin moustache, grey work shirt. Lina: sage-green hijab fully covering hair and neck, cream baju kurung."
+   },
+   "storyboard": [
+    {
+     "id": "door",
+     "start_ms": 0,
+     "end_ms": 3400,
+     "intention": "Someone was listening",
+     "framing": "Medium-wide shot of the half-open door, adam full body standing in the gap, small in the frame.",
+     "action": "The door opens a little wider and a strip of light falls across Adam, who holds the folded paper tightly to his chest. His mouth stays closed.",
+     "camera_movement": "Slow push-in.",
+     "lighting": "A thin strip of warm kitchen light, dark blue behind him.",
+     "reference_ids": [
+      "adam"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    },
+    {
+     "id": "ask",
+     "start_ms": 3400,
+     "end_ms": 9400,
+     "intention": "The heartbreaking question",
+     "framing": "Close-up of adam, whole head in frame, looking up toward frame left.",
+     "action": "Adam's eyes fill with tears as he speaks his line slowly in a small voice.",
+     "camera_movement": "Very slow push-in.",
+     "lighting": "Warm light on one side of his face, blue shadow on the other.",
+     "reference_ids": [
+      "adam"
+     ],
+     "dialogue": "Ayah... ibu... gaduh sebab Adam ke?",
+     "transition": "cut"
+    },
+    {
+     "id": "parents",
+     "start_ms": 9400,
+     "end_ms": 14000,
+     "intention": "Cliffhanger",
+     "framing": "Medium two-shot of hakim on the left and lina on the right at the kitchen table, both heads fully in frame, turned toward frame right.",
+     "action": "Both parents turn and freeze, stunned, tears in their eyes; Lina slowly raises a hand to her chest. Their mouths stay closed.",
+     "camera_movement": "Locked-off.",
+     "lighting": "One bare warm bulb above them, blue night behind.",
+     "reference_ids": [
+      "hakim",
+      "lina"
+     ],
+     "dialogue": "",
+     "transition": "cut"
+    }
+   ],
+   "reference_images": [
+    {
+     "id": "adam",
+     "role": "presenter",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Adam, a 7-year-old boy. Use for his face, hair, child proportions and clothes.",
+     "preserve_details": [
+      "7-year-old child proportions",
+      "short black hair with cowlick",
+      "faded mustard-yellow t-shirt",
+      "brown knee-length shorts"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenEUwbbg"
+     }
+    },
+    {
+     "id": "hakim",
+     "role": "presenter_2",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Hakim, the father. Also the target drawing style.",
+     "preserve_details": [
+      "thin neat moustache, no beard",
+      "short untidy black hair",
+      "no glasses",
+      "faded grey work shirt"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenKoEtzE"
+     }
+    },
+    {
+     "id": "lina",
+     "role": "detail",
+     "subject_kind": "fictional",
+     "description": "Character sheet of Lina, the mother.",
+     "preserve_details": [
+      "soft sage-green hijab covering all hair, ears, neck and chest",
+      "loose cream baju kurung"
+     ],
+     "source": {
+      "kind": "canva_asset",
+      "asset_id": "MAHenOhuE44"
+     }
+    }
+   ],
+   "audio": {
+    "mode": "on-camera",
+    "language": "Malay",
+    "accent": "Malaysian Malay, casual speech",
+    "voice_direction": "Adam: boy of 7, small, trembling, sad voice with pauses. Nobody else speaks.",
+    "music": "none",
+    "ambience": "A soft door creak, quiet room, night crickets."
+   },
+   "constraints": [
+    "Stays drawn anime in every frame",
+    "Lina's hijab always covers all her hair and neck",
+    "The paper is blank; no captions, lettering, numbers, signs, logos or watermarks",
+    "The line is spoken once, only by Adam, with lips in sync"
+   ],
+   "assumptions": [
+    "The family is fictional.",
+    "No music.",
+    "The voice is temporary and will be replaced in the edit."
+   ]
+  }
+ }
+}

@@ -1,6 +1,6 @@
 # Siri 13: "Kotak Cincin Mak" (8 episod x 60 saat, anime)
 
-Status: skrip diluluskan (user: "Ok", 24 Dec 2026). Ep 1 preview 720p sent, waiting for feedback on voices and music. Cerita dan watak keluarga ini rekaan.
+Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **Ep 1 approved and rendered at 1080p (24 Dec 2026), no music (user choice, whole series).** Ep 2 in progress. Cerita dan watak keluarga ini rekaan.
 
 **Tema:** Sayang keluarga bukan pada besarnya sambutan, tapi pada apa yang kita simpan untuk mereka.
 **Benang merah:** kotak cincin kosong. Nampak sekilas di Ep 1, terjawab di Ep 5, terisi semula di Ep 8.
@@ -99,5 +99,8 @@ Status: skrip diluluskan (user: "Ok", 24 Dec 2026). Ep 1 preview 720p sent, wait
 - Method as video 12: Canva `h3max`, guide `generic`, style `anime`, 768p, 9:16; AI speech muted and replaced by ElevenLabs lines on the lip times.
 - Canva images: Hakim MAHenKoEtzE, Lina MAHenOhuE44, Adam MAHenEUwbbg, Aisyah MAHenPezZaI, Mak MAHenO7Aso0, **ring box MAHenIZCMZE** (always use it as reference: without it the AI drew a ring on the lid), Danial MAHemf5GPhE.
 - Ep 1 clips: s1 VAHenM8NMQM, s2 VAHenBdiodg, s3 VAHenFmSf1Q, s4 VAHenNgFiXU, box VAHenJOO-1Q.
-- Voices (provisional): Hakim = Imran `3jxi1CZwNEucz07D3nOw` (alt Faizal `Wc6X61hTD7yucJMheuLN`), Lina = Shazrina `15Y62ZlO8it2f5wduybx`, Adam = Athira `oEZpMJlUtc4SgOQhffCT` pitched x1.18 with atempo 0.87 (alt Aisyah Animated `qKNMkrcmsdf29T6K7Dbu`), Danial = Ijam.
+- Voices (approved, option A): Hakim = Imran `3jxi1CZwNEucz07D3nOw` (alt Faizal `Wc6X61hTD7yucJMheuLN`), Lina = Shazrina `15Y62ZlO8it2f5wduybx`, Adam = Athira `oEZpMJlUtc4SgOQhffCT` pitched x1.18 with atempo 0.87 (alt Aisyah Animated `qKNMkrcmsdf29T6K7Dbu`), Danial = Ijam.
 - `13_episode.py epN.json OUT.mp4 1280|1920` builds an episode (title, subtitles, "Bersambung" card, outro). Edits live in `13_assets/`. `clean2.py` repaints the garbled bicycle decal.
+- Ep 2 clips done: s1 VAHenTqMLDk, s2 VAHencD0GKE. Still to generate: s3, s4 (Canva AI usage paused on 24 Dec 2026). Exact requests are in `13_assets/canva_requests.json`; lines are recorded by `13_assets/vo_e2.py`.
+- Ep 2 lip times: s1 Hakim 4.01-5.33, 6.17-7.33; Lina 9.33-10.49, 11.95-13.27. s2 is silent (Lina voice-over). s2 door shows a small "22", harmless.
+- Homes should have an old standing fan only (Ep 1 s4 drew an air conditioner).
