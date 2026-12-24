@@ -20,7 +20,7 @@ character.
 | All three at the stall (style reference, Danial grey tie) | MAHemp4qq2I |
 
 ## Voices (ElevenLabs, eleven_v3, `12_voices.py`)
-Azlan `BO1AJYTNKphyFp6mLxMO`, Eza `QAxDjRZY5mMYjaGPa3kW` (their own clones), Danial: must sound Malaysian Malay (user rejected Rizal); options Ijam `EBcl5GsPmfWhi90pR47i` or Adli Halim `tU0GyEckane0XuHHCxUb`.
+Azlan `BO1AJYTNKphyFp6mLxMO`, Eza `QAxDjRZY5mMYjaGPa3kW` (their own clones), Danial: must sound Malaysian Malay (user rejected Rizal); user chose **Ijam** `EBcl5GsPmfWhi90pR47i`.
 User rule: Azlan and Eza speak **calmly** (tags `[calm] [softly] [slowly]`, stability 1.0).
 
 ## Script
@@ -33,8 +33,14 @@ User rule: Azlan and Eza speak **calmly** (tags `[calm] [softly] [slowly]`, stab
 | 5 | 37-46s | Warm stall, Danial quiet | Azlan: "Jangan tunggu lebihan, Danial. Simpan dulu, baru belanja." |
 | 6 | 46-53s | Saves first, smiles | Danial: "Dah! Saya simpan dulu." |
 | 7 | 53-60s | Walk off in golden light, logo | Eza: "Gaji pertama akan habis." / Azlan: "Tabiat menyimpan akan kekal." |
+| 8 | 59-66s | Penutup (user request): both face the viewer, calm and relaxed, then logo | Azlan: "Nak simpan emas?" / Eza: "Hubungi kami hari ini." |
 
 ## Production notes
 - Scene 3 v2 clip: Canva video `VAHempuDlRs` (h3max engine, guide `generic`, style `anime`, 768p, 10s). The last line must end 3s before the clip ends.
-- Clips come with temporary AI speech. Mute it in the speech windows, then place the ElevenLabs phrases at the same mouth times (`12_scene3_mix.sh`).
+- Clips come with temporary AI speech. Mute it in the speech windows, then place the ElevenLabs phrases at the same mouth times (`12_assets/scene3_mix.sh`).
 - The ElevenLabs key only allows text-to-speech (no speech-to-text or voice changer).
+- Canva clips: s1 VAHemi9fyHk, s2 VAHemrWsZZs, s3 VAHempuDlRs, s4 VAHemirlv2o, s5 VAHemqm1pdk, s6 VAHemi7QQq4, s7 VAHemg9JMEE, s8 VAHemrtFrz8.
+- `12_assets/clean.py` removes garbled AI lettering (shop sign in s1, number plate in s4).
+- `12_assets/assemble.py OUT.mp4 1280|1920` (run in work/12_anime) cuts, places voices on the lips, adds subtitles and outro. 24 fps, 69.4s.
+- s5: Danial's breath looked like vape smoke, so 6.6-9.5s is cut.
+- Status: 720p preview sent 24 Dec 2026, no music yet, final 1080p render waits for the user's OK.
