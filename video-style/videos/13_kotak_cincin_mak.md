@@ -108,5 +108,6 @@ Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **No music in the whole seri
 - Ep 4: clips e4s1 VAHenrpJoh4, e4s2 VAHen891r7w (first wide shot unusable: two Linas), e4s2b VAHenxZaxv8 (new ride, `rain.py` adds rain -> e4s2r), e4s3 VAHen-RQEMI, e4s4 VAHen2Y9l7k.
 - Ep 5: clips e5s1 VAHenzPVGc0, e5s2 VAHeoINt5_Y, e5s3 VAHeoFBITAo, e5s4 VAHeoZEKgpU (use wave only to 3.55 s: later he walks back to the house). `loud.py CLIP` lists the speaking times. A "/" in a subtitle text splits it in two.
 - Ep 6: clips e6s1 VAHeoaE-dhw, e6s2 VAHeoQGGJis, e6s3 VAHeocRHEY8, e6s4 VAHeoZw9iGs. A line can be placed in two parts with the in/out times in `vo` (Adam "Ayah," + "ini duit Adam.", Danial "Bang," + rest).
+- Ep 7: clips e7s1 VAHeode_JhU, e7s2 VAHeor7V2vM (use Azlan only, 0-7 s: after that Hakim wears glasses and the box holds a ring), e7s3 VAHeoyGIXIg. e7s4 = Hakim alone (box, confession, promise), e7s5 = Azlan gold price line. Do not put Azlan and Hakim close-ups in one clip.
 - Ep 2 lip times: s1 Hakim 4.01-5.33, 6.17-7.33; Lina 9.33-10.49, 11.95-13.27. s2 is silent (Lina voice-over). s2 door shows a small "22", harmless.
 - Homes should have an old standing fan only (Ep 1 s4 drew an air conditioner).
