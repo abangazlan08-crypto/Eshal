@@ -20,7 +20,8 @@ character.
 | All three at the stall (style reference, Danial grey tie) | MAHemp4qq2I |
 
 ## Voices (ElevenLabs, eleven_v3, `12_voices.py`)
-Azlan `BO1AJYTNKphyFp6mLxMO`, Eza `QAxDjRZY5mMYjaGPa3kW` (their own clones), Danial: library voice Rizal.
+Azlan `BO1AJYTNKphyFp6mLxMO`, Eza `QAxDjRZY5mMYjaGPa3kW` (their own clones), Danial: must sound Malaysian Malay (user rejected Rizal); options Ijam `EBcl5GsPmfWhi90pR47i` or Adli Halim `tU0GyEckane0XuHHCxUb`.
+User rule: Azlan and Eza speak **calmly** (tags `[calm] [softly] [slowly]`, stability 1.0).
 
 ## Script
 | # | Time | Picture | Dialogue |
