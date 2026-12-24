@@ -1,6 +1,6 @@
 # Siri 13: "Kotak Cincin Mak" (8 episod x 60 saat, anime)
 
-Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **Ep 1 approved and rendered at 1080p (24 Dec 2026), no music (user choice, whole series).** Ep 2 in progress. Cerita dan watak keluarga ini rekaan.
+Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **Ep 1 approved and rendered at 1080p (24 Dec 2026), no music (user choice, whole series).** Ep 2 preview sent, waiting for approval. Cerita dan watak keluarga ini rekaan.
 
 **Tema:** Sayang keluarga bukan pada besarnya sambutan, tapi pada apa yang kita simpan untuk mereka.
 **Benang merah:** kotak cincin kosong. Nampak sekilas di Ep 1, terjawab di Ep 5, terisi semula di Ep 8.
@@ -101,6 +101,8 @@ Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **Ep 1 approved and rendered
 - Ep 1 clips: s1 VAHenM8NMQM, s2 VAHenBdiodg, s3 VAHenFmSf1Q, s4 VAHenNgFiXU, box VAHenJOO-1Q.
 - Voices (approved, option A): Hakim = Imran `3jxi1CZwNEucz07D3nOw` (alt Faizal `Wc6X61hTD7yucJMheuLN`), Lina = Shazrina `15Y62ZlO8it2f5wduybx`, Adam = Athira `oEZpMJlUtc4SgOQhffCT` pitched x1.18 with atempo 0.87 (alt Aisyah Animated `qKNMkrcmsdf29T6K7Dbu`), Danial = Ijam.
 - `13_episode.py epN.json OUT.mp4 1280|1920` builds an episode (title, subtitles, "Bersambung" card, outro). Edits live in `13_assets/`. `clean2.py` repaints the garbled bicycle decal.
-- Ep 2 clips done: s1 VAHenTqMLDk, s2 VAHencD0GKE. Still to generate: s3, s4 (Canva AI usage paused on 24 Dec 2026). Exact requests are in `13_assets/canva_requests.json`; lines are recorded by `13_assets/vo_e2.py`.
+- Ep 2 clips: s1 VAHenTqMLDk, s2 VAHencD0GKE, s3 VAHenfQ-N-s, s4 VAHenR98_sQ (s4 shows plates of food instead of bills). Edit: `13_assets/ep2.json`.
+- Canva pauses AI use after a few clips, then accepts about one 15s clip every 5 minutes: send one at a time and wait for the time it names. Requests are in `13_assets/canva_requests.json`.
+- Ep 3 lines are recorded by `13_assets/vo_e3.py`; its clips are not started.
 - Ep 2 lip times: s1 Hakim 4.01-5.33, 6.17-7.33; Lina 9.33-10.49, 11.95-13.27. s2 is silent (Lina voice-over). s2 door shows a small "22", harmless.
 - Homes should have an old standing fan only (Ep 1 s4 drew an air conditioner).
