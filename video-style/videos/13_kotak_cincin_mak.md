@@ -1,6 +1,6 @@
 # Siri 13: "Kotak Cincin Mak" (8 episod x 60 saat, anime)
 
-Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **No music in the whole series (user choice).** Ep 1 and 2 approved with the new voices and rendered 1080p (the first Ep 1 1080p file has the old voices, do not use). Ep 3 approved and rendered 1080p. Ep 4 approved and rendered 1080p. Ep 5 in production. Cerita dan watak keluarga ini rekaan.
+Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **No music in the whole series (user choice).** Ep 1 and 2 approved with the new voices and rendered 1080p (the first Ep 1 1080p file has the old voices, do not use). Ep 3 approved and rendered 1080p. Ep 4 approved and rendered 1080p. Ep 5 preview sent, waiting for approval. Cerita dan watak keluarga ini rekaan.
 
 **Tema:** Sayang keluarga bukan pada besarnya sambutan, tapi pada apa yang kita simpan untuk mereka.
 **Benang merah:** kotak cincin kosong. Nampak sekilas di Ep 1, terjawab di Ep 5, terisi semula di Ep 8.
@@ -106,5 +106,6 @@ Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **No music in the whole seri
 - Canva pauses AI use after a few clips, then accepts about one 15s clip every 5 minutes: send one at a time and wait for the time it names. Requests are in `13_assets/canva_requests.json`.
 - Ep 3: Canva clips e3s1 VAHensgyUvI, e3s3 VAHenmR_8BI, e3s4 VAHenoVq_Z4. Adam's list is drawn by `paper.py` (Gaegu font, correct spelling; the last wish stays folded until the reveal; its two spoken phrases have no subtitle because the words are readable on the paper). `blankpaper.py` removes the printed lines the AI drew on the falling sheet (e3s1c).
 - Ep 4: clips e4s1 VAHenrpJoh4, e4s2 VAHen891r7w (first wide shot unusable: two Linas), e4s2b VAHenxZaxv8 (new ride, `rain.py` adds rain -> e4s2r), e4s3 VAHen-RQEMI, e4s4 VAHen2Y9l7k.
+- Ep 5: clips e5s1 VAHenzPVGc0, e5s2 VAHeoINt5_Y, e5s3 VAHeoFBITAo, e5s4 VAHeoZEKgpU (use wave only to 3.55 s: later he walks back to the house). `loud.py CLIP` lists the speaking times. A "/" in a subtitle text splits it in two.
 - Ep 2 lip times: s1 Hakim 4.01-5.33, 6.17-7.33; Lina 9.33-10.49, 11.95-13.27. s2 is silent (Lina voice-over). s2 door shows a small "22", harmless.
 - Homes should have an old standing fan only (Ep 1 s4 drew an air conditioner).

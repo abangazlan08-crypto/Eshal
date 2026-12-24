@@ -41,9 +41,10 @@ for c,s,f,a,b,txt in C['vo']:
     e=np.sqrt(np.convolve(x[:,0]**2,np.ones(960)/960,'same'));act=np.where(e>10**(-36/20))[0];x=x[max(0,act[0]-960):act[-1]+2400]
     x=fade(x*(10**(-18/20)/np.sqrt((e[act]**2).mean())),480);j=int(o*SR);A[j:j+len(x)]+=x;d=len(x)/SR
     print(f'{f:18s} {txt:40s} src {s:.2f}-{s+d:.2f}  out {o:.2f}-{o+d:.2f}')
-    ws=txt.split()
-    if not ws:continue      # spoken words already readable in the picture
-    L=np.cumsum([0]+[len(w)+1 for w in ws])/sum(len(w)+1 for w in ws);subs.append([o,o+d,ws,[o+d*l for l in L]])
+    if not txt.strip():continue      # spoken words already readable in the picture
+    parts=[q.split() for q in txt.split('/')];tot=sum(len(w)+1 for q in parts for w in q);z=0      # '/' splits a long subtitle in two
+    for ws in parts:
+        L=np.cumsum([0]+[len(w)+1 for w in ws])/tot+z/tot;z+=sum(len(w)+1 for w in ws);subs.append([o+d*L[0],o+d*L[-1],ws,[o+d*l for l in L]])
 subs.sort(key=lambda s:s[0])
 for i,s in enumerate(subs):s[1]=min(s[1]+.3,subs[i+1][0] if i+1<len(subs) else 1e9)
 wav=out+'.wav';w=wave.open(wav,'wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(A[:int(TOT/FPS*SR)]*.8,-1,1)*32767).astype(np.int16).tobytes());w.close()
@@ -69,7 +70,7 @@ def text_layer(rows):
 def paste(im,l,k):im.paste(l,(0,0),l.getchannel('A').point(lambda v:int(v*k)))
 TITLE=text_layer([(255,C['title'],'Jost-SemiBold.ttf',84,(255,255,255)),(345,C['sub'],'Jost-SemiBold.ttf',48,GOLD)])
 ENDC=text_layer([(800,'Bersambung…','Jost-SemiBold.ttf',84,(255,255,255)),(905,C['next'],'Jost-SemiBold.ttf',50,GOLD)]) if C.get('next') else None
-q=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',wav,'-vf',f'scale={ww}:{hh}:flags=lanczos','-af','loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.82:level=false','-c:v','libx264','-crf','18','-preset','medium' if hh>1300 else 'veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',out],stdin=subprocess.PIPE)
+q=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',wav,'-vf',f'scale={ww}:{hh}:flags=lanczos','-af','loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.74:level=false','-c:v','libx264','-crf','18','-preset','medium' if hh>1300 else 'veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',out],stdin=subprocess.PIPE)
 _,logo=B.load_logos();fi=0
 for c,a,n,o in cuts:
     p=subprocess.Popen(['ffmpeg','-v','error','-ss',f'{a}','-i',c+'.mp4','-vf',f'fps={FPS},scale=-2:{H}:flags=lanczos,crop={W}:{H},unsharp=5:5:0.4','-frames:v',str(n),'-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE);last=None
