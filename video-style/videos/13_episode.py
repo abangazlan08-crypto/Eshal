@@ -41,7 +41,9 @@ for c,s,f,a,b,txt in C['vo']:
     e=np.sqrt(np.convolve(x[:,0]**2,np.ones(960)/960,'same'));act=np.where(e>10**(-36/20))[0];x=x[max(0,act[0]-960):act[-1]+2400]
     x=fade(x*(10**(-18/20)/np.sqrt((e[act]**2).mean())),480);j=int(o*SR);A[j:j+len(x)]+=x;d=len(x)/SR
     print(f'{f:18s} {txt:40s} src {s:.2f}-{s+d:.2f}  out {o:.2f}-{o+d:.2f}')
-    ws=txt.split();L=np.cumsum([0]+[len(w)+1 for w in ws])/sum(len(w)+1 for w in ws);subs.append([o,o+d,ws,[o+d*l for l in L]])
+    ws=txt.split()
+    if not ws:continue      # spoken words already readable in the picture
+    L=np.cumsum([0]+[len(w)+1 for w in ws])/sum(len(w)+1 for w in ws);subs.append([o,o+d,ws,[o+d*l for l in L]])
 subs.sort(key=lambda s:s[0])
 for i,s in enumerate(subs):s[1]=min(s[1]+.3,subs[i+1][0] if i+1<len(subs) else 1e9)
 wav=out+'.wav';w=wave.open(wav,'wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(A[:int(TOT/FPS*SR)]*.8,-1,1)*32767).astype(np.int16).tobytes());w.close()
