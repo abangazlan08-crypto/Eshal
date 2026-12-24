@@ -1,0 +1,96 @@
+# Siri 13: "Kotak Cincin Mak" (8 episod x 60 saat, anime)
+
+Status: DRAF skrip, belum diluluskan. Cerita dan watak keluarga ini rekaan.
+
+**Tema:** Sayang keluarga bukan pada besarnya sambutan, tapi pada apa yang kita simpan untuk mereka.
+**Benang merah:** kotak cincin kosong. Nampak sekilas di Ep 1, terjawab di Ep 5, terisi semula di Ep 8.
+
+## Watak
+| Watak | Penerangan |
+|---|---|
+| **Hakim** | Ayah, 32, juruteknik kilang. Kurus, misai nipis, baju kerja kelabu, **kasut koyak**. Pendiam, suka tanggung sendiri. |
+| **Lina** | Isteri, 31, ambil upah menjahit di rumah. Tudung hijau lembut. Tenang, tapi matanya penat. |
+| **Adam** | Anak sulung, 7. Terlalu cepat faham masalah orang dewasa. |
+| **Aisyah** | Anak bongsu, 4. Selalu peluk arnab kain. |
+| **Mak** | Arwah ibu Hakim. Hanya dalam imbas kembali. |
+| **Danial** | Rakan sekerja Hakim, daripada video "Gaji Pertama". |
+| **Azlan & Eza** | Muncul **hanya di Ep 7 dan 8**. |
+
+(SH) = suara hati Hakim, tak perlu gerak bibir.
+
+## Episod 1: Bonus
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-8s | Kilang, malam. Danial berlari sambil angkat telefon. | **Danial:** "Abang Hakim! Bonus dah masuk!" |
+| 8-20s | Hakim tengok skrin. Tangannya berminyak, matanya berkaca. | **Hakim (SH):** "Tiga ribu ringgit. Setahun aku tunggu hari ni." |
+| 20-32s | Dia berhenti depan kedai mainan. Kamera turun: tapak kasutnya terbuka. | **Hakim (SH):** "Tahun ni, aku nak bagi anak-anak aku semuanya." |
+| 32-42s | Adam lari peluk dia di pintu. | **Adam:** "Ayah! Kawan-kawan Adam semua pergi bercuti. Kita bila?" |
+| 42-50s | Hakim dukung Adam. Di rak belakang, sebuah kotak cincin lama. | **Hakim:** "Tahun ni, kita pergi!" |
+| 50-60s | Anak-anak bersorak. Senyuman Lina perlahan hilang. | **Lina:** "Abang... simpanan kita tinggal lapan puluh ringgit." |
+
+## Episod 2: Lapan Puluh Ringgit
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-10s | Dapur, malam. Bil-bil di atas meja. | **Hakim:** "Sekali setahun, Lina. Takkan itu pun tak boleh?" |
+| 10-22s | Lina berhenti menjahit. | **Lina:** "Lina tak halang, bang. Lina cuma takut." |
+| 22-34s | Imbas: Lina ketuk pintu jiran waktu malam, Aisyah demam di bahunya. | **Lina:** "Bulan lepas Aisyah demam. Lina pinjam duit jiran. Abang tak tahu, kan?" |
+| 34-44s | Hakim tersentak. Suaranya pecah. | **Hakim:** "Abang kerja siang malam. Tapi abang tetap tak mampu." |
+| 44-60s | Adam berdiri di celah pintu, memegang kertas. | **Adam:** "Ayah... ibu... gaduh sebab Adam ke?" |
+
+## Episod 3: Senarai Adam
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-10s | Pagi. Telefon Hakim: pakej percutian, jarinya atas butang bayar. | **Hakim (SH):** "Satu tekan je. Anak-anak aku mesti gembira." |
+| 10-20s | Sehelai kertas jatuh dari beg sekolah Adam. | **Hakim (SH):** "Hadiah yang saya mahu. Oleh Adam." |
+| 20-32s | Tulisan budak. Basikal, dipotong. Bercuti, dipotong. | **Hakim (SH):** "Basikal... dia potong. Bercuti... pun dia potong." |
+| 32-46s | Tinggal satu baris, dibulatkan dengan krayon merah. | **Hakim (SH):** "Yang tinggal cuma satu. Kasut baru... untuk ayah." |
+| 46-60s | Hakim pandang kasut koyaknya. Dia menekup mulut supaya tak siapa dengar dia menangis. | (sunyi, hanya nafas) |
+
+## Episod 4: Tengah Malam
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-8s | Gelap. Bunyi nafas berdesit. Lampu dibuka. | **Lina:** "Abang! Aisyah sesak nafas!" |
+| 8-20s | Hakim memandu motor dalam hujan, Aisyah di tengah, Lina memeluk dari belakang. | **Hakim (SH):** "Ya Allah, ambillah apa saja. Jangan anak aku." |
+| 20-32s | Klinik. Kaunter bayaran. Kali ini dia ada duit untuk bayar. | **Hakim (SH):** "Kalau malam ni berlaku minggu lepas, aku nak bayar dengan apa?" |
+| 32-46s | Aisyah dengan topeng nafas, tangan kecilnya menyapu pipi Hakim. | **Aisyah:** "Ayah jangan nangis. Aisyah dah okey." |
+| 46-60s | Hakim duduk seorang di koridor. Kasut koyaknya basah. | **Hakim (SH):** "Aku sibuk nak raikan mereka. Aku lupa nak lindungi mereka." |
+
+## Episod 5: Cincin Mak
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-10s | Subuh. Hakim buka kotak cincin lama. Kosong. | **Hakim (SH):** "Kotak ni kosong sejak umur aku lapan belas." |
+| 10-22s | Imbas: rumah kampung. Hakim muda pegang surat tawaran belajar. | **Hakim muda:** "Tak apalah, mak. Kita bukannya ada duit." |
+| 22-32s | Mak letak sampul duit di tangannya. | **Mak:** "Pergi belajar. Mak ada simpanan." |
+| 32-42s | Hakim muda nampak jari mak. Ada kesan cincin, tapi cincinnya tiada. | **Hakim muda:** "Mak... mana cincin arwah ayah?" |
+| 42-50s | Mak sorokkan tangan, dan senyum. | **Mak:** "Cincin boleh dicari. Masa depan kau, mana nak cari?" |
+| 50-60s | Kini. Hakim memeluk kotak kosong itu. | **Hakim (SH):** "Aku janji nak ganti. Tapi mak pergi dulu." |
+
+## Episod 6: Tin Biskut
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-12s | Adam datang membawa tin biskut yang berat. | **Adam:** "Ayah, ini duit Adam. Cukup tak untuk kasut ayah?" |
+| 12-22s | Syiling bertaburan. Ada yang masih berbalut kertas: duit belanja sekolah. | **Hakim:** "Adam... Adam tak makan ke kat sekolah?" |
+| 22-32s | Adam menunduk, kemudian senyum. | **Adam:** "Makan. Adam simpan sikit je." |
+| 32-44s | Imbas: arwah Mak memasukkan syiling bersama Adam kecil. | **Adam:** "Nenek cakap, kalau kita sayang orang, kita simpan untuk dia." |
+| 44-52s | Hakim peluk Adam. Bahunya terhinggut. | **Hakim:** "Maafkan ayah. Ayah pun nak belajar menyimpan." |
+| 52-60s | Kilang, esoknya. Hakim menunjukkan kotak cincin. | **Danial:** "Bang, saya kenal orang yang boleh tolong." |
+
+## Episod 7: Bukan Tentang Banyak
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-10s | Gerai mamak. Azlan & Eza menyambut Hakim. | **Hakim:** "Saya malu, bang. Duit saya tak banyak." |
+| 10-20s | Azlan letak gelasnya perlahan-lahan. | **Azlan:** "Menyimpan bukan tentang banyak. Tentang bila kita mula." |
+| 20-30s | Hakim letak kotak kosong atas meja. Mata Eza berkaca. | **Hakim:** "Mak saya jual cincin dia, untuk sekolahkan saya." |
+| 30-44s | Eza susun tiga sampul di atas meja. | **Eza:** "Kita bahagi tiga. Tunai untuk kecemasan. Sikit untuk raikan keluarga. Selebihnya, simpan emas." |
+| 44-54s | Azlan pandang Hakim dengan jujur. | **Azlan:** "Harga emas ada naik, ada turun. Jadi simpan untuk jangka panjang." |
+| 54-60s | Hakim menutup kotak itu dengan yakin. | **Hakim:** "Untuk anak-anak saya." |
+
+## Episod 8: Kotak Yang Terisi
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-10s | Tepi sungai. Tikar, nasi lemak, belon. Anak-anak ketawa. | **Adam:** "Ayah, ini percutian paling best!" |
+| 10-20s | Lina dan Adam hulurkan sebuah kotak: kasut baru. | **Lina:** "Daripada tin biskut Adam. Lina tambah sikit." |
+| 20-32s | Hakim melutut, dan beri kotak cincin mak kepada Adam. | **Hakim:** "Yang ini pula, simpanan ayah untuk Adam dan Aisyah." |
+| 32-40s | Kotak dibuka. Sekeping emas kecil bersinar. | **Adam:** "Macam nenek buat untuk ayah?" |
+| 40-50s | Hakim pandang langit. Bayangan Mak tersenyum, jarinya bercincin. | **Hakim (SH):** "Mak... kotak ni dah tak kosong." |
+| 50-60s | Azlan & Eza di tikar sebelah, pandang penonton. Logo. | **Azlan:** "Nak simpan emas?" **Eza:** "Hubungi kami hari ini." |
