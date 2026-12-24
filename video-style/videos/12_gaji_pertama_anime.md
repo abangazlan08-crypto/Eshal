@@ -2,12 +2,16 @@
 
 Reference: warm cream/gold realistic (seinen) anime. Thin ink lines, hard cel shading, one loud
 accent colour (red tie), low angles, extreme close-ups, a cut every 1.5-2s.
-Fictional: the name Danial and the hospital backstory are invented and may change.
+Main characters (user, 24 Dec 2026): **Azlan and Eza**, drawn from their own photo. Danial is fictional.
+Do NOT use the hospital flashback for Azlan unless he confirms it: it was invented for a fictional
+character. The "Abang" lines below pre-date this change and need splitting between Azlan and Eza.
 
 ## Canva media IDs
 | Item | ID |
 |---|---|
-| Abang (mid 30s, glasses, clean-shaven, olive shirt) | MAHemQH5gAk |
+| Azlan character sheet (clear glasses, navy blazer) | MAHemvcasGU |
+| Eza character sheet (red hijab, cat-eye glasses) | MAHempC-oFs |
+| OLD, replaced by Azlan: Abang (mid 30s, glasses, clean-shaven, olive shirt) | MAHemQH5gAk |
 | Danial (23, new graduate, red tie) | MAHemf5GPhE |
 | Scene 1 still, payday | MAHemaIKaso |
 | Scene 3 still, the question | MAHemRST4hs |
