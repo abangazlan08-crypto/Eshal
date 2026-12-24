@@ -79,10 +79,10 @@ Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **No music in the whole seri
 | Masa | Gambar | Dialog |
 |---|---|---|
 | 0-10s | Gerai mamak. Azlan & Eza menyambut Hakim. | **Hakim:** "Saya malu, bang. Duit saya tak banyak." |
-| 10-20s | Azlan letak gelasnya perlahan-lahan. | **Azlan:** "Menyimpan bukan tentang banyak. Tentang bila kita mula." |
+| 10-20s | Azlan letak gelasnya perlahan-lahan. | **Azlan:** "Encik Hakim, menyimpan bukan tentang banyak. Tentang bila kita mula." |
 | 20-30s | Hakim letak kotak kosong atas meja. Mata Eza berkaca. | **Hakim:** "Mak saya jual cincin dia, untuk sekolahkan saya." |
-| 30-44s | Eza susun tiga sampul di atas meja. | **Eza:** "Kita bahagi tiga. Tunai untuk kecemasan. Sikit untuk raikan keluarga. Selebihnya, simpan emas." |
-| 44-54s | Azlan pandang Hakim dengan jujur. | **Azlan:** "Harga emas ada naik, ada turun. Jadi simpan untuk jangka panjang." |
+| 30-44s | Eza susun tiga sampul di atas meja. | **Eza:** "Encik Hakim, kita bahagi tiga. Tunai untuk kecemasan. Sikit untuk raikan keluarga. Selebihnya, simpan emas." |
+| 44-54s | Azlan pandang Hakim dengan jujur. | **Azlan:** "Harga emas ada naik, ada turun. Jadi simpan untuk jangka panjang, Encik Hakim." |
 | 54-60s | Hakim menutup kotak itu dengan yakin. | **Hakim:** "Untuk anak-anak saya." |
 
 ## Episod 8: Kotak Yang Terisi
@@ -99,7 +99,7 @@ Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **No music in the whole seri
 - Method as video 12: Canva `h3max`, guide `generic`, style `anime`, 768p, 9:16; AI speech muted and replaced by ElevenLabs lines on the lip times.
 - Canva images: Hakim MAHenKoEtzE, Lina MAHenOhuE44, Adam MAHenEUwbbg, Aisyah MAHenPezZaI, Mak MAHenO7Aso0, **ring box MAHenIZCMZE** (always use it as reference: without it the AI drew a ring on the lid), Danial MAHemf5GPhE.
 - Ep 1 clips: s1 VAHenM8NMQM, s2 VAHenBdiodg, s3 VAHenFmSf1Q, s4 VAHenNgFiXU, box VAHenJOO-1Q.
-- **User feedback on Ep 2 (24 Dec 2026): voices were not consistent and sounded Indonesian. Keep one consistent Malaysian Malay voice per character.** Fix: `13_assets/take.py` records all lines of a character in ONE v3 take (stability 1.0, language ms, no emotion tags, Malaysian warm-up sentence cut off by timestamps); `sim.py` measures consistency. Never record lines one by one. **User chose Hakim 1 = Faizal `Wc6X61hTD7yucJMheuLN`, Lina 3 = Endun `hkB0af0Ndz1TEYfNMMLJ`, Adam 2 = Athira `oEZpMJlUtc4SgOQhffCT` with pitch x1.15 and tempo 0.9; Danial = Ijam.** `series.py` recorded every Ep 1-8 line of each in one take; the takes are kept in `13_assets/voice_takes/` and `phrases.py` cuts them into `vo/s_*.mp3`. Do NOT re-record these; always cut from the saved takes. Aisyah = Aisyah Animated `qKNMkrcmsdf29T6K7Dbu` (one line, same method). **Mak = user chose Mak 2, Syalala `vRaj2Gd0mefB1EU96ua2`** (`maks`). Young Hakim = Hakim's voice, pitch x1.09, tempo 0.95 (`mudah`). Azlan and Eza: own clones, one calm take each for Ep 7-8 (`[calm] [softly] [slowly]` only on the warm-up; take 1 used).
+- **User feedback on Ep 2 (24 Dec 2026): voices were not consistent and sounded Indonesian. Keep one consistent Malaysian Malay voice per character.** Fix: `13_assets/take.py` records all lines of a character in ONE v3 take (stability 1.0, language ms, no emotion tags, Malaysian warm-up sentence cut off by timestamps); `sim.py` measures consistency. Never record lines one by one. **User chose Hakim 1 = Faizal `Wc6X61hTD7yucJMheuLN`, Lina 3 = Endun `hkB0af0Ndz1TEYfNMMLJ`, Adam 2 = Athira `oEZpMJlUtc4SgOQhffCT` with pitch x1.15 and tempo 0.9; Danial = Ijam.** `series.py` recorded every Ep 1-8 line of each in one take; the takes are kept in `13_assets/voice_takes/` and `phrases.py` cuts them into `vo/s_*.mp3`. Do NOT re-record these; always cut from the saved takes. Aisyah = Aisyah Animated `qKNMkrcmsdf29T6K7Dbu` (one line, same method). **Mak = user chose Mak 2, Syalala `vRaj2Gd0mefB1EU96ua2`** (`maks`). Young Hakim = Hakim's voice, pitch x1.09, tempo 0.95 (`mudah`). Azlan and Eza: own clones, one calm take each for Ep 7-8 (`[calm] [softly] [slowly]` only on the warm-up; take 2 used, re-recorded whole when "Encik Hakim" was added).
 - Voices used before that (replaced): Hakim = Imran `3jxi1CZwNEucz07D3nOw` (alt Faizal `Wc6X61hTD7yucJMheuLN`), Lina = Shazrina `15Y62ZlO8it2f5wduybx`, Adam = Athira `oEZpMJlUtc4SgOQhffCT` pitched x1.18 with atempo 0.87 (alt Aisyah Animated `qKNMkrcmsdf29T6K7Dbu`), Danial = Ijam.
 - `13_episode.py epN.json OUT.mp4 1280|1920` builds an episode (title, subtitles, "Bersambung" card, outro). Edits live in `13_assets/`. `clean2.py` repaints the garbled bicycle decal.
 - Ep 2 clips: s1 VAHenTqMLDk, s2 VAHencD0GKE, s3 VAHenfQ-N-s, s4 VAHenR98_sQ (s4 shows plates of food instead of bills). Edit: `13_assets/ep2.json`.
@@ -109,5 +109,6 @@ Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **No music in the whole seri
 - Ep 5: clips e5s1 VAHenzPVGc0, e5s2 VAHeoINt5_Y, e5s3 VAHeoFBITAo, e5s4 VAHeoZEKgpU (use wave only to 3.55 s: later he walks back to the house). `loud.py CLIP` lists the speaking times. A "/" in a subtitle text splits it in two.
 - Ep 6: clips e6s1 VAHeoaE-dhw, e6s2 VAHeoQGGJis, e6s3 VAHeocRHEY8, e6s4 VAHeoZw9iGs. A line can be placed in two parts with the in/out times in `vo` (Adam "Ayah," + "ini duit Adam.", Danial "Bang," + rest).
 - Ep 7: clips e7s1 VAHeode_JhU, e7s2 VAHeor7V2vM (use Azlan only, 0-7 s: after that Hakim wears glasses and the box holds a ring), e7s3 VAHeoyGIXIg. e7s4 = Hakim alone (box, confession, promise), e7s5 = Azlan gold price line. Do not put Azlan and Hakim close-ups in one clip.
+- **User rule: Azlan and Eza address Hakim as "Encik Hakim".**
 - Ep 2 lip times: s1 Hakim 4.01-5.33, 6.17-7.33; Lina 9.33-10.49, 11.95-13.27. s2 is silent (Lina voice-over). s2 door shows a small "22", harmless.
 - Homes should have an old standing fan only (Ep 1 s4 drew an air conditioner).

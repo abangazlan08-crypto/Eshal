@@ -2,7 +2,7 @@
 import json,subprocess,numpy as np
 SR=44100
 import sys
-for who,t in [w for w in(('hakim',1),('lina',1),('adam',1),('danial',1),('aisyah',1),('mudah',1),('makg',1),('maks',1),('maka',1),('azlan',1),('eza',1)) if len(sys.argv)<2 or w[0] in sys.argv[1:]]:
+for who,t in [w for w in(('hakim',1),('lina',1),('adam',1),('danial',1),('aisyah',1),('mudah',1),('makg',1),('maks',1),('maka',1),('azlan',2),('eza',2)) if len(sys.argv)<2 or w[0] in sys.argv[1:]]:
     f=f'vs/{who}_t{t}'
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f+'.mp3','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32)
     P=json.load(open(f+'.json'))
