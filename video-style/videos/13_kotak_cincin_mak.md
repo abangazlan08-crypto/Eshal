@@ -1,6 +1,6 @@
 # Siri 13: "Kotak Cincin Mak" (8 episod x 60 saat, anime)
 
-Status: DRAF skrip, belum diluluskan. Cerita dan watak keluarga ini rekaan.
+Status: skrip diluluskan (user: "Ok", 24 Dec 2026). Ep 1 preview 720p sent, waiting for feedback on voices and music. Cerita dan watak keluarga ini rekaan.
 
 **Tema:** Sayang keluarga bukan pada besarnya sambutan, tapi pada apa yang kita simpan untuk mereka.
 **Benang merah:** kotak cincin kosong. Nampak sekilas di Ep 1, terjawab di Ep 5, terisi semula di Ep 8.
@@ -94,3 +94,10 @@ Status: DRAF skrip, belum diluluskan. Cerita dan watak keluarga ini rekaan.
 | 32-40s | Kotak dibuka. Sekeping emas kecil bersinar. | **Adam:** "Macam nenek buat untuk ayah?" |
 | 40-50s | Hakim pandang langit. Bayangan Mak tersenyum, jarinya bercincin. | **Hakim (SH):** "Mak... kotak ni dah tak kosong." |
 | 50-60s | Azlan & Eza di tikar sebelah, pandang penonton. Logo. | **Azlan:** "Nak simpan emas?" **Eza:** "Hubungi kami hari ini." |
+
+## Production notes
+- Method as video 12: Canva `h3max`, guide `generic`, style `anime`, 768p, 9:16; AI speech muted and replaced by ElevenLabs lines on the lip times.
+- Canva images: Hakim MAHenKoEtzE, Lina MAHenOhuE44, Adam MAHenEUwbbg, Aisyah MAHenPezZaI, Mak MAHenO7Aso0, **ring box MAHenIZCMZE** (always use it as reference: without it the AI drew a ring on the lid), Danial MAHemf5GPhE.
+- Ep 1 clips: s1 VAHenM8NMQM, s2 VAHenBdiodg, s3 VAHenFmSf1Q, s4 VAHenNgFiXU, box VAHenJOO-1Q.
+- Voices (provisional): Hakim = Imran `3jxi1CZwNEucz07D3nOw` (alt Faizal `Wc6X61hTD7yucJMheuLN`), Lina = Shazrina `15Y62ZlO8it2f5wduybx`, Adam = Athira `oEZpMJlUtc4SgOQhffCT` pitched x1.18 with atempo 0.87 (alt Aisyah Animated `qKNMkrcmsdf29T6K7Dbu`), Danial = Ijam.
+- `13_episode.py epN.json OUT.mp4 1280|1920` builds an episode (title, subtitles, "Bersambung" card, outro). Edits live in `13_assets/`. `clean2.py` repaints the garbled bicycle decal.
