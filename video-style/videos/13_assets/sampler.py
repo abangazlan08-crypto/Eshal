@@ -9,7 +9,7 @@ for name,file,idx in S:
     for k,q in enumerate(idx):
         a,b,_=C[q];a=max(0,a-.05);b+=.15;d=b-a+(.7 if k==0 else 1.2)
         kid=',asetrate=44100*1.15,aresample=44100,atempo=0.9' if file=='adam_athira_v3' else '';d*=1/(1.15*.9) if kid else 1
-        f+=f'[x{i}{k}]atrim={a}:{b},asetpts=N/SR/TB,afade=t=in:d=.03{kid},aformat=sample_rates=44100:channel_layouts=mono,volume=1,adelay=250,apad=whole_dur={d+.25}[a{n}];';n+=1;t+=d+.25
+        f+=f'[x{i}{k}]atrim={a}:{b},asetpts=N/SR/TB,afade=t=in:d=0.03{kid},aformat=sample_rates=44100:channel_layouts=mono,volume=1,adelay=250,apad=whole_dur={d+.25}[a{n}];';n+=1;t+=d+.25
     lab.append((name,s,t))
 f+=''.join(f'[a{i}]' for i in range(n))+f'concat=n={n}:v=0:a=1,dynaudnorm=f=400:g=9,loudnorm=I=-15:TP=-1.5[a];color=c=0x0c1020:s=1080x1080:r=24:d={t}'
 for l,s,e in lab:f+=f",drawtext=fontfile={font}:text='{l}':fontsize=120:fontcolor=0xF7E4A0:x=(w-tw)/2:y=(h-th)/2:enable='between(t,{s},{e-.04})'"
