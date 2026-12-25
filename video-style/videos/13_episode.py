@@ -31,14 +31,25 @@ for c in {x[0] for x in cuts}:
         a,b=C['room'][c];r=x[int(a*SR):int(b*SR)].copy();f=SR//4;w=np.sqrt(np.linspace(0,1,f))[:,None];r[:f]*=w;r[-f:]*=w[::-1];k=-f
         while k<len(x):
             i=max(k,0);seg=r[i-k:][:len(x)-i];bed[i:i+len(seg)]+=seg;k+=len(r)-f
+    if 'bed' in C:                 # one continuous background for the whole episode: from each clip keep only the sound effects listed in 'sfx'
+        m=np.zeros(len(x),np.float32)
+        for mc,a,b,g in C.get('sfx',[]):
+            if mc==c:m=np.maximum(m,g*np.clip(np.minimum((tt-a)/.15,(b-tt)/.25),0,1))
+        bed=0*bed;m=m.astype(np.float32)
     src[c]=(x*m[:,None]+bed*(1-m)[:,None])*C['gain'].get(c,1.)
 for c,a,n,o in cuts:
     i=int(a*SR);seg=src[c][i:i+int(n/FPS*SR)];j=int(o/FPS*SR);A[j:j+len(seg)]+=fade(seg.copy(),480)
 last=cuts[-1];tail=src[last[0]][int((last[1]+last[2]/FPS)*SR)-SR*2:][:SR*2];j=int(BODY/FPS*SR);A[j:j+len(tail)]+=tail*np.linspace(1,0,len(tail))[:,None]
+if 'bed' in C:
+    c,a,b,db=C['bed'];r=pcm(c+'.mp4')[int(a*SR):int(b*SR)].copy();r*=10**(db/20)/np.sqrt((r**2).mean());f=SR;w=np.sqrt(np.linspace(0,1,f))[:,None];r[:f]*=w;r[-f:]*=w[::-1];k=-f
+    end=int((BODY/FPS+2)*SR);bed=np.zeros((end,2),np.float32)
+    while k<end:
+        i=max(k,0);seg=r[i-k:][:end-i];bed[i:i+len(seg)]+=seg;k+=len(r)-f
+    g=np.ones(end,np.float32);q=SR//2;g[:q]=np.linspace(0,1,q);g[-2*SR:]=np.linspace(1,0,2*SR);A[:end]+=bed*g[:,None]
 subs=[]
 for c,s,f,a,b,txt in C['vo']:
     o=out_t(c,s);x=pcm('vo/'+f+'.mp3',1)[int(a*SR):int(b*SR)]
-    e=np.sqrt(np.convolve(x[:,0]**2,np.ones(960)/960,'same'));act=np.where(e>10**(-36/20))[0];x=x[max(0,act[0]-960):act[-1]+2400]
+    e=np.sqrt(np.convolve(x[:,0]**2,np.ones(960)/960,'same'));act=np.where(e>e.max()*.02)[0];x=x[max(0,act[0]-960):act[-1]+4800]
     x=fade(x*(10**(-18/20)/np.sqrt((e[act]**2).mean())),480);j=int(o*SR);A[j:j+len(x)]+=x;d=len(x)/SR
     print(f'{f:18s} {txt:40s} src {s:.2f}-{s+d:.2f}  out {o:.2f}-{o+d:.2f}')
     if not txt.strip():continue      # spoken words already readable in the picture
@@ -47,7 +58,11 @@ for c,s,f,a,b,txt in C['vo']:
         L=np.cumsum([0]+[len(w)+1 for w in ws])/tot+z/tot;z+=sum(len(w)+1 for w in ws);subs.append([o+d*L[0],o+d*L[-1],ws,[o+d*l for l in L]])
 subs.sort(key=lambda s:s[0])
 for i,s in enumerate(subs):s[1]=min(s[1]+.3,subs[i+1][0] if i+1<len(subs) else 1e9)
-wav=out+'.wav';w=wave.open(wav,'wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(A[:int(TOT/FPS*SR)]*.8,-1,1)*32767).astype(np.int16).tobytes());w.close()
+wav=out+'.wav';
+import re as _re
+def lufs(f):return float(_re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-hide_banner','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])
+w=wave.open(wav,'wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(A[:int(TOT/FPS*SR)]*.8,-1,1)*32767).astype(np.int16).tobytes());w.close()
+GAIN=-14.5-lufs(wav);print(f'fixed gain {GAIN:+.1f} dB')      # one constant gain: single-pass loudnorm pumped the background up and down
 # ---- picture
 def fnt(n,s):return ImageFont.truetype(os.path.join(B.FONTS,n),s)
 F=fnt('Jost-SemiBold.ttf',50);cache={};GOLD=(247,228,160)
@@ -70,7 +85,7 @@ def text_layer(rows):
 def paste(im,l,k):im.paste(l,(0,0),l.getchannel('A').point(lambda v:int(v*k)))
 TITLE=text_layer([(255,C['title'],'Jost-SemiBold.ttf',84,(255,255,255)),(345,C['sub'],'Jost-SemiBold.ttf',48,GOLD)])
 ENDC=text_layer([(800,'Bersambung…','Jost-SemiBold.ttf',84,(255,255,255)),(905,C['next'],'Jost-SemiBold.ttf',50,GOLD)]) if C.get('next') else None
-q=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',wav,'-vf',f'scale={ww}:{hh}:flags=lanczos','-af','loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.74:level=false','-c:v','libx264','-crf','18','-preset','medium' if hh>1300 else 'veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',out],stdin=subprocess.PIPE)
+q=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',wav,'-vf',f'scale={ww}:{hh}:flags=lanczos','-af',f'volume={GAIN:.2f}dB,aresample=48000,alimiter=limit=0.8:level=false','-c:v','libx264','-crf','18','-preset','medium' if hh>1300 else 'veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',out],stdin=subprocess.PIPE)
 _,logo=B.load_logos();fi=0
 for c,a,n,o in cuts:
     p=subprocess.Popen(['ffmpeg','-v','error','-ss',f'{a}','-i',c+'.mp4','-vf',f'fps={FPS},scale=-2:{H}:flags=lanczos,crop={W}:{H},unsharp=5:5:0.4','-frames:v',str(n),'-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE);last=None

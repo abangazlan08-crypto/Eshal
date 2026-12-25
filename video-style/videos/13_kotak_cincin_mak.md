@@ -1,6 +1,6 @@
 # Siri 13: "Kotak Cincin Mak" (8 episod x 60 saat, anime)
 
-Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **No music in the whole series (user choice).** Ep 1 and 2 approved with the new voices and rendered 1080p (the first Ep 1 1080p file has the old voices, do not use). Ep 3 approved and rendered 1080p. Ep 4 approved and rendered 1080p. Ep 5 approved and rendered 1080p. Ep 6 approved and rendered 1080p. Ep 7 preview sent, waiting for approval. Cerita dan watak keluarga ini rekaan.
+Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **No music in the whole series (user choice).** Ep 1 and 2 approved with the new voices and rendered 1080p (the first Ep 1 1080p file has the old voices, do not use). Ep 3 approved and rendered 1080p. Ep 4 approved and rendered 1080p. Ep 5 approved and rendered 1080p. Ep 6 approved and rendered 1080p. Ep 7 preview v2 sent (sound fixed), waiting for approval. Cerita dan watak keluarga ini rekaan.
 
 **Tema:** Sayang keluarga bukan pada besarnya sambutan, tapi pada apa yang kita simpan untuk mereka.
 **Benang merah:** kotak cincin kosong. Nampak sekilas di Ep 1, terjawab di Ep 5, terisi semula di Ep 8.
@@ -110,5 +110,6 @@ Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **No music in the whole seri
 - Ep 6: clips e6s1 VAHeoaE-dhw, e6s2 VAHeoQGGJis, e6s3 VAHeocRHEY8, e6s4 VAHeoZw9iGs. A line can be placed in two parts with the in/out times in `vo` (Adam "Ayah," + "ini duit Adam.", Danial "Bang," + rest).
 - Ep 7: clips e7s1 VAHeode_JhU, e7s2 VAHeor7V2vM (use Azlan only, 0-7 s: after that Hakim wears glasses and the box holds a ring), e7s3 VAHeoyGIXIg. e7s4 VAHeo53mN3g = Hakim alone (box, confession, promise), e7s5 VAHerwq_Yos = Azlan gold price line. Do not put Azlan and Hakim close-ups in one clip.
 - **User rule: Azlan and Eza address Hakim as "Encik Hakim".**
+- **User feedback on Ep 7 (25 Dec 2026): sound came and went.** Causes: single-pass loudnorm pumped the background, and each clip has its own room sound. Fix in `13_episode.py`: one fixed gain, plus `bed` [clip,a,b,dB] (one continuous background for the episode) and `sfx` [clip,a,b,gain] (effects kept from the clips). Use both in every new episode and check with `env.py FILE` that the background stays level. Ep 1-6 finals were made with the old mix.
 - Ep 2 lip times: s1 Hakim 4.01-5.33, 6.17-7.33; Lina 9.33-10.49, 11.95-13.27. s2 is silent (Lina voice-over). s2 door shows a small "22", harmless.
 - Homes should have an old standing fan only (Ep 1 s4 drew an air conditioner).
