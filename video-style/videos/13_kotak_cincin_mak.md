@@ -1,6 +1,6 @@
 # Siri 13: "Kotak Cincin Mak" (8 episod x 60 saat, anime)
 
-Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **No music in the whole series (user choice).** Ep 1 and 2 approved with the new voices and rendered 1080p (the first Ep 1 1080p file has the old voices, do not use). Ep 3 approved and rendered 1080p. Ep 4 approved and rendered 1080p. Ep 5 approved and rendered 1080p. Ep 6 approved and rendered 1080p. Ep 7 approved and rendered 1080p. Ep 1-6 sound redone (picture untouched). Use the `*_FINAL_1080p.mp4` files. Ep 8 preview v2 sent (Public Gold bar), waiting for approval. Cerita dan watak keluarga ini rekaan.
+Status: skrip diluluskan (user: "Ok", 24 Dec 2026). **No music in the whole series (user choice).** Ep 1 and 2 approved with the new voices and rendered 1080p (the first Ep 1 1080p file has the old voices, do not use). Ep 3 approved and rendered 1080p. Ep 4 approved and rendered 1080p. Ep 5 approved and rendered 1080p. Ep 6 approved and rendered 1080p. Ep 7 approved and rendered 1080p. Ep 1-6 sound redone (picture untouched). Use the `*_FINAL_1080p.mp4` files. Ep 8 approved and rendered 1080p. **Series complete.** Cerita dan watak keluarga ini rekaan.
 
 **Tema:** Sayang keluarga bukan pada besarnya sambutan, tapi pada apa yang kita simpan untuk mereka.
 **Benang merah:** kotak cincin kosong. Nampak sekilas di Ep 1, terjawab di Ep 5, terisi semula di Ep 8.
