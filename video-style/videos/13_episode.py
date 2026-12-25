@@ -31,6 +31,11 @@ for c in {x[0] for x in cuts}:
         a,b=C['room'][c];r=x[int(a*SR):int(b*SR)].copy();f=SR//4;w=np.sqrt(np.linspace(0,1,f))[:,None];r[:f]*=w;r[-f:]*=w[::-1];k=-f
         while k<len(x):
             i=max(k,0);seg=r[i-k:][:len(x)-i];bed[i:i+len(seg)]+=seg;k+=len(r)-f
+    if 'beds' in C:                # several places: a continuous background per place; the clip's own sound passes only where an effect rises above it
+        db=next(d[5] for d in C['beds'] for i in range(d[0],d[1]+1) if cuts[i][0]==c)
+        e=np.sqrt(np.convolve((x[:,0]*m)**2,np.ones(4800)/4800,'same'));lv=20*np.log10(e+1e-6);g=np.clip((lv-(db+5))/6,0,1)
+        h=SR//20;q=np.array([g[i:i+h].max() for i in range(0,len(g),h)]);q=np.maximum.reduce([np.r_[q[k:],np.zeros(k)] if k>=0 else np.r_[np.zeros(-k),q[:k]] for k in range(-6,4)])
+        g=np.convolve(np.interp(np.arange(len(g)),np.arange(len(q))*h+h/2,q),np.ones(9600)/9600,'same');m=(m*g).astype(np.float32);bed=0*bed
     if 'bed' in C:                 # one continuous background for the whole episode: from each clip keep only the sound effects listed in 'sfx'
         m=np.zeros(len(x),np.float32)
         for mc,a,b,g in C.get('sfx',[]):
@@ -40,6 +45,14 @@ for c in {x[0] for x in cuts}:
 for c,a,n,o in cuts:
     i=int(a*SR);seg=src[c][i:i+int(n/FPS*SR)];j=int(o/FPS*SR);A[j:j+len(seg)]+=fade(seg.copy(),480)
 last=cuts[-1];tail=src[last[0]][int((last[1]+last[2]/FPS)*SR)-SR*2:][:SR*2];j=int(BODY/FPS*SR);A[j:j+len(tail)]+=tail*np.linspace(1,0,len(tail))[:,None]
+def loop(c,a,b,db,n,f=SR):
+    r=pcm(c+'.mp4')[int(a*SR):int(b*SR)].copy();r*=10**(db/20)/np.sqrt((r**2).mean());f=min(f,len(r)//3);w=np.sqrt(np.linspace(0,1,f))[:,None];r[:f]*=w;r[-f:]*=w[::-1];k=-f;o=np.zeros((n,2),np.float32)
+    while k<n:
+        i=max(k,0);seg=r[i-k:][:n-i];o[i:i+len(seg)]+=seg;k+=len(r)-f
+    return o
+for i0,i1,c,a,b,db in C.get('beds',[]):
+    X=int(.2*SR);j0=int(cuts[i0][3]/FPS*SR);j1=int((cuts[i1][3]+cuts[i1][2])/FPS*SR);last=i1==len(cuts)-1;s0=max(0,j0-X);s1=j1+(2*SR if last else X);o=loop(c,a,b,db,s1-s0);n=2*X
+    o[:n]*=np.sqrt(np.linspace(0,1,n))[:,None];z=2*SR if last else n;o[-z:]*=np.sqrt(np.linspace(1,0,z))[:,None];A[s0:s1]+=o
 if 'bed' in C:
     c,a,b,db=C['bed'];r=pcm(c+'.mp4')[int(a*SR):int(b*SR)].copy();r*=10**(db/20)/np.sqrt((r**2).mean());f=SR;w=np.sqrt(np.linspace(0,1,f))[:,None];r[:f]*=w;r[-f:]*=w[::-1];k=-f
     end=int((BODY/FPS+2)*SR);bed=np.zeros((end,2),np.float32)
@@ -63,6 +76,8 @@ import re as _re
 def lufs(f):return float(_re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-hide_banner','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])
 w=wave.open(wav,'wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(A[:int(TOT/FPS*SR)]*.8,-1,1)*32767).astype(np.int16).tobytes());w.close()
 GAIN=-14.5-lufs(wav);print(f'fixed gain {GAIN:+.1f} dB')      # one constant gain: single-pass loudnorm pumped the background up and down
+if len(sys.argv)>4:                # 4th argument = finished video: replace only its sound, keep the picture untouched
+    subprocess.run(['ffmpeg','-v','error','-y','-i',sys.argv[4],'-i',wav,'-map','0:v','-map','1:a','-c:v','copy','-af',f'volume={GAIN:.2f}dB,aresample=48000,alimiter=limit=0.76:level=false','-c:a','aac','-b:a','160k','-movflags','+faststart',out],check=True);print('sound replaced',TOT/FPS);raise SystemExit
 # ---- picture
 def fnt(n,s):return ImageFont.truetype(os.path.join(B.FONTS,n),s)
 F=fnt('Jost-SemiBold.ttf',50);cache={};GOLD=(247,228,160)
