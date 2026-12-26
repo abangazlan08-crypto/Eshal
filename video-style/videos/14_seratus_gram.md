@@ -120,3 +120,7 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 ### Klip Ep 1
 - s1 VAHe3_EIuNM: 0-4.95 pondok dalam hujan, 4.95-9.2 gambar Kaabah (ganti dengan `g1s1b.mp4`), 9.2-15 wajah Osman.
 - s3 VAHe3x7ofzY: 0-4.58 kuih dan periuk, 4.58-7.54 Osman di pintu, 7.54-15 Zainab (AI bercakap 12.5-13.7).
+- s4 VAHe3z6ReEE: guna 4.7-14.9 sahaja (0-4.7 telekung dilukis macam baju berbutang: jangan guna). Bibir diperlahankan: `g1s4r`.
+- s2 VAHe3xbUt2g: 0-6.5 Farid, 6.5-10.5 Osman senyum tawar, 10.6-15 tangan. Syot tangan dibina semula (`fixhand.py` -> `g1hand.mp4`) supaya gambar Kaabah sama dan tidak tertutup. Reka bentuk Farid = klip ini.
+- s5 VAHe3_jr7Ls: 0-4 telekung lipat, 4-9.2 dompet, 9.2-15 Osman pandang isteri.
+- Suara dipotong sebagai baris penuh (`lines.py`): Osman take 5, Zainab take 6, Farid take 3. Senarai suntingan: `mk1.py`.
