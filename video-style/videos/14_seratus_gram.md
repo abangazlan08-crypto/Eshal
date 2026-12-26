@@ -1,0 +1,99 @@
+# Siri 14: "Seratus Gram" (6 episod x ~90 saat, anime)
+
+Status: **skrip draf, menunggu kelulusan.**
+
+**Tema:** Yang membawa mereka ke Mekah bukan gaji besar, tapi 60 bulan yang tak pernah ditinggalkan.
+**Benang merah:**
+- **Gambar Kaabah lama** yang dilipat dan ditampal di dinding pondok jaga.
+- **Buku kira-kira kecil**: satu tanda (✓) setiap bulan. 60 bulan = 60 tanda.
+
+## Watak
+| Watak | Penerangan |
+|---|---|
+| **Osman** | 53 di awal cerita, 58 di akhir. Pengawal keselamatan syif malam. Rambut beruban, misai kelabu, uniform biru gelap tanpa logo. Pendiam, sabar, jarang mengeluh. |
+| **Zainab ("Nab")** | Isteri, 50-an. Jual kuih pagi-pagi. Tudung kelabu lembut, baju kurung. Lembut tapi lebih kuat daripada yang nampak. |
+| **Farid** | Pengawal muda, 20-an. Mula-mula mengusik, akhirnya jadi pengikut. |
+| **Azlan & Eza** | Pembimbing simpanan emas. Tenang. Panggil "Encik Osman" dan "Puan Zainab". |
+
+(SH) = suara hati, tak perlu gerak bibir. Gram ditunjuk di buku kira-kira, bukan dilukis AI (teks ditambah semasa suntingan).
+
+## Fakta yang dipegang
+- Osman dan Zainab **sudah mendaftar haji lebih 25 tahun lalu**. Giliran mereka hampir tiba, tapi duitnya belum ada. (Pendaftar baharu perlu menunggu berpuluh tahun, jadi cerita "mula mendaftar sekarang, pergi 5 tahun lagi" tidak betul.)
+- Bayaran haji 1448H/2027M: RM15,000 (B40), RM23,500 (M40), kos penuh RM33,300 seorang (Bernama, 9 Sept 2026).
+- 100 g dalam 60 bulan = kira-kira 1.7 g sebulan. Dengan harga emas 2022-2026 (Kijang Emas BNM), purata kasar RM600-700 sebulan. Sebab itu ada dua punca pendapatan: gaji + syif tambahan Osman, dan kuih Zainab.
+- Emas dijual dan wangnya dimasukkan ke akaun Tabung Haji. Tiada janji untung. "Harga emas ada naik, ada turun."
+- Tiada angka RM, logo Tabung Haji atau rupa surat rasmi sebenar dalam video.
+
+---
+
+## Episod 1: Gambar di Pondok Jaga (0 gram)
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-12s | Malam, hujan. Osman seorang diri di pondok jaga. Lampu suluh menyinari gambar Kaabah yang lusuh di dinding. | **Osman (SH):** "Dua puluh lima tahun, gambar ni saja yang saya tengok." |
+| 12-24s | Farid masuk, basah, ketawa kecil. | **Farid:** "Pak Man, gaji kita ni, nak pergi haji macam mana?" |
+| 24-32s | Osman senyum tawar. Diam. Tangannya meluruskan bucu gambar. | (senyap) |
+| 32-46s | Subuh. Zainab menyusun kuih, tangannya melecur sedikit. Dia menyorokkannya. | **Zainab:** "Tak sakit pun, bang." |
+| 46-60s | Zainab melipat telekung lama yang disimpan "untuk Mekah". Ada tampalan. | **Zainab:** "Telekung ni Nab simpan untuk ke sana. Dah kuning, bang." |
+| 60-76s | Osman membuka dompet dan kira duit. Sikit. Dia pandang belakang isterinya. | **Osman (SH):** "Kita dah lama daftar. Yang tak ada, cuma duitnya." |
+| 76-90s | Osman di luar rumah, menahan air mata. Pandang langit subuh. | **Osman:** "Ya Allah... bagi saya jalan." |
+
+## Episod 2: Satu Gram (1 gram)
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-12s | Osman bertugas di pintu masuk. Azlan dan Eza singgah, memberi salam. Azlan nampak gambar Kaabah. | **Azlan:** "Encik Osman nak ke sana?" |
+| 12-24s | Osman tunduk malu. | **Osman:** "Nak. Tapi saya ni pengawal saja." |
+| 24-38s | Azlan duduk sama rendah dengannya di bangku. | **Azlan:** "Encik Osman, simpan emas tak perlu tunggu gaji besar. Mula dengan satu gram." |
+| 38-52s | Di meja rumah Osman. Eza membuka buku kecil kosong. | **Eza:** "Gaji masuk, simpan dulu. Baki, baru belanja. Dan asingkan tunai untuk kecemasan." |
+| 52-62s | Zainab bertanya perlahan. | **Zainab:** "Berapa lama, Puan Eza?" |
+| 62-74s | Azlan jujur. | **Azlan:** "Mungkin lima tahun. Harga emas ada naik, ada turun. Yang penting, jangan berhenti." |
+| 74-90s | Malam. Osman pegang satu gram emas di tapak tangan yang kasar. Zainab menanda ✓ pertama dalam buku. | **Osman:** "Kecilnya, Nab." **Zainab:** "Tapi dah mula, bang." |
+
+## Episod 3: Bawah Kemampuan (36 gram)
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-14s | Rutin berulang: gaji masuk, emas dulu, tanda ✓. Musim berganti di tingkap pondok jaga. | **Osman (SH):** "Gaji masuk, simpan dulu. Setiap bulan." |
+| 14-26s | Farid tunjuk telefon baru. Telefon Osman retak, diikat getah. | **Farid:** "Tukarlah, Pak Man. Ansuran saja." **Osman:** "Ini masih boleh dengar suara Mak Cik kamu." |
+| 26-40s | Osman makan bekal nasi dan telur, sementara kawan-kawan ke restoran. | **Osman (SH):** "Bukan tak mampu. Saya dah pilih." |
+| 40-54s | Hari raya. Zainab pakai baju kurung tahun lepas. Jiran berbisik. Dia senyum. | **Zainab:** "Baju lama ni masih sayang pada kita, bang." |
+| 54-68s | Osman ambil syif tambahan. Terlelap berdiri, kemudian bangun dan sambung meronda dalam hujan. | (senyap, bunyi hujan) |
+| 68-80s | Zainab membawa termos ke pondok jaga tengah malam. Mereka berkongsi secawan teh. | **Zainab:** "Penat, bang?" **Osman:** "Penat. Tapi tak menyesal." |
+| 80-90s | Buku kira-kira: barisan ✓ yang panjang. 36 gram. | (senyap) |
+
+## Episod 4: Ujian (62 gram)
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-14s | Harga emas turun. Farid tunjuk berita. | **Farid:** "Pak Man, emas jatuh! Jual cepat!" |
+| 14-28s | Osman telefon Azlan, suaranya risau. Azlan tenang. | **Azlan:** "Encik Osman simpan untuk minggu ni, atau untuk haji?" |
+| 28-36s | Osman pandang gambar Kaabah. Nafasnya lega. | **Osman:** "Untuk haji." |
+| 36-50s | Zainab rebah di dapur. Kuih bertaburan. Osman berlari. | **Osman:** "Nab! Nab!" |
+| 50-66s | Hospital. Osman pegang tangan isterinya, genggam kotak emas. | **Osman:** "Abang jual semua ni. Haji boleh tunggu. Nab tak boleh." |
+| 66-80s | Zainab menolak kotak itu perlahan-lahan. | **Zainab:** "Jangan, bang. Duit kecemasan kita ada. Puan Eza dah pesan." |
+| 80-90s | Zainab pulih di rumah. Tangannya yang masih lemah menanda ✓ bulan itu. | **Zainab:** "Bulan ni pun, jangan tinggal." |
+
+## Episod 5: Surat (94 gram)
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-14s | Tahun kelima. Rambut Osman lebih putih. Dia meronda, lututnya sakit, tapi masih senyum. | **Osman (SH):** "Lima tahun. Lutut dah lain, niat masih sama." |
+| 14-26s | Farid kini ada buku kira-kira sendiri. | **Farid:** "Pak Man, saya dah mula. Satu gram." |
+| 26-38s | Osman tepuk bahunya, terharu. | **Osman:** "Jangan berhenti." |
+| 38-54s | Rumah. Sepucuk surat. Tangan Osman terketar, tak berani buka. Zainab buka. | **Zainab:** "Bang... nama kita." |
+| 54-66s | Osman terduduk di lantai, menangis tanpa suara. | (senyap) |
+| 66-80s | Malam. Osman kira emas atas meja. Kira semula. 94 gram. | **Osman:** "Tak cukup lagi, Nab. Enam gram." |
+| 80-90s | Zainab diam. Dia bangun dan mengambil tin kuih dari atas almari. | **Zainab:** "Bang, Nab ada simpan sesuatu." |
+
+## Episod 6: Seratus Gram (100 gram)
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-14s | Tin kuih dibuka. Enam keping kecil emas, satu gram setiap satu. | **Zainab:** "Duit kuih. Sikit-sikit. Enam gram." |
+| 14-24s | Osman mencium tangan isterinya yang berparut. Buku kira-kira: tanda ke-60. 100 gram. | **Osman:** "Seratus, Nab. Seratus." |
+| 24-38s | Azlan dan Eza menemani mereka. Emas bertukar jadi simpanan haji. Mata Eza berkaca. | **Azlan:** "Encik Osman yang buat semua ni. Kami cuma tunjuk jalan." |
+| 38-50s | Pondok jaga. Osman tanggalkan gambar Kaabah dan beri kepada Farid. | **Osman:** "Sekarang, giliran kamu pula." |
+| 50-62s | Lapangan terbang. Osman berihram, Zainab bertelekung lama yang bertampal. Mereka berpegangan tangan. | (senyap) |
+| 62-78s | Mekah. Mereka mendongak. Kaabah di depan mata. Osman tak mampu berkata apa-apa. | **Zainab:** "Bang... kita dah tak payah tengok gambar." |
+| 78-94s | Penutup: Azlan dan Eza pandang penonton, tenang. Logo. | **Azlan:** "Nak simpan emas?" **Eza:** "Hubungi kami hari ini." |
+
+## Rancangan produksi
+- Gaya, suara, sari kata, tajuk dan penutup sama seperti Siri 13. Zon selamat TikTok. Tiada teks yang dilukis AI.
+- Pelajaran Siri 13 dipakai dari awal: satu bunyi latar rata (`bed`/`beds`), ayat tak dipotong, gambar ikut suara (`retime.py`), suara satu rakaman penuh untuk setiap watak.
+- Kira-kira 6-7 klip 15 saat setiap episod.
+- Ihram: tutup kedua-dua bahu dalam lukisan. Kaabah dilukis jauh dan hormat, tanpa tulisan.
