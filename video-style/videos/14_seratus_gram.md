@@ -113,3 +113,10 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 - **Osman = suara 5** (Zain SrWU271vZiNf2mrBhzL5 + tag umur dalam `old.py` + rubberband pitch=.9 formant=shifted, bass +2, treble -2), pilihan user.
 - Zainab 4-6 ditolak user: "suara lelaki". **Jangan turunkan nada atau formant suara perempuan secara digital.** Pilihan ketiga, semua suara asli tanpa ubahan: 7 = Vyrantinie Iz6sgrDWkBkgxoO7eJ3r (188 Hz), 8 = Gierose dengan [calm][softly][slowly] (232 Hz), 9 = Syalala (234 Hz, suara Mak dalam Siri 13).
 - Zainab MAHe36A7-l4 (reka bentuk).
+- **Zainab = suara 7** (Vyrantinie Iz6sgrDWkBkgxoO7eJ3r, tanpa ubahan nada), pilihan user. Semua suara lengkap.
+- Rakaman penuh 6 episod: `14_assets/series.py` (6 take Osman/Zainab, 3 take lain) dalam `work/14_gram/vs/`.
+- **Kaabah mesti ikut foto rujukan user** (`work/14_gram/kaabah_rujukan.jpg`): bumbung rata tanpa hiasan, jalur emas, panel, jalur menegak di penjuru, tapak bata gelap. Lukisan kita `kaabah.py` (tiada tulisan), prop `kaabah_print.png` = Canva MAHe32HJzPA. Jangan guna Kaabah rekaan Canva; ganti dengan `fixpic.py`.
+
+### Klip Ep 1
+- s1 VAHe3_EIuNM: 0-4.95 pondok dalam hujan, 4.95-9.2 gambar Kaabah (ganti dengan `g1s1b.mp4`), 9.2-15 wajah Osman.
+- s3 VAHe3x7ofzY: 0-4.58 kuih dan periuk, 4.58-7.54 Osman di pintu, 7.54-15 Zainab (AI bercakap 12.5-13.7).
