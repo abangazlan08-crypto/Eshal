@@ -107,3 +107,6 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 ## Nota produksi
 - Canva: Osman MAHe33nMoKM. Zainab dan Farid belum siap (Canva gagal beri jobId, kemungkinan had penggunaan).
 - Pilihan suara dihantar kepada user (`14_assets/aud.py`, `reel.py`): 3 calon untuk Osman, Zainab dan Farid. Menunggu pilihan.
+- **Farid = suara 3** (Rizq Khalid lMSqoJeA0cBBNA9FeHAs), pilihan user.
+- User mahu Osman lebih berusia, sedikit garau, nada rendah; Zainab lebih berusia, nada rendah. Pilihan kedua dihantar: Osman 4 = Hasnan (rubberband .88), 5 = Zain SrWU (.90), 6 = suara direka O0bWNG8NCafcEkcjry3X. Zainab 4 = Gierose, 5 = Aisyah qAJV (kedua-duanya .80), 6 = suara direka 4dqoz9C61vk0HDDGV3iQ (.88). Suara asal guna tag umur dalam `old.py`; nada direndahkan selepas rakaman.
+- Canva generate-image: satu kerja pada satu masa; ralat "no jobId" bermaksud perlu tunggu.
