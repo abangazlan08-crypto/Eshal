@@ -103,3 +103,7 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 - Pelajaran Siri 13 dipakai dari awal: satu bunyi latar rata (`bed`/`beds`), ayat tak dipotong, gambar ikut suara (`retime.py`), suara satu rakaman penuh untuk setiap watak.
 - Kira-kira 6-7 klip 15 saat setiap episod.
 - Ihram: tutup kedua-dua bahu dalam lukisan. Kaabah dilukis jauh dan hormat, tanpa tulisan.
+
+## Nota produksi
+- Canva: Osman MAHe33nMoKM. Zainab dan Farid belum siap (Canva gagal beri jobId, kemungkinan had penggunaan).
+- Pilihan suara dihantar kepada user (`14_assets/aud.py`, `reel.py`): 3 calon untuk Osman, Zainab dan Farid. Menunggu pilihan.
