@@ -110,3 +110,6 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 - **Farid = suara 3** (Rizq Khalid lMSqoJeA0cBBNA9FeHAs), pilihan user.
 - User mahu Osman lebih berusia, sedikit garau, nada rendah; Zainab lebih berusia, nada rendah. Pilihan kedua dihantar: Osman 4 = Hasnan (rubberband .88), 5 = Zain SrWU (.90), 6 = suara direka O0bWNG8NCafcEkcjry3X. Zainab 4 = Gierose, 5 = Aisyah qAJV (kedua-duanya .80), 6 = suara direka 4dqoz9C61vk0HDDGV3iQ (.88). Suara asal guna tag umur dalam `old.py`; nada direndahkan selepas rakaman.
 - Canva generate-image: satu kerja pada satu masa; ralat "no jobId" bermaksud perlu tunggu.
+- **Osman = suara 5** (Zain SrWU271vZiNf2mrBhzL5 + tag umur dalam `old.py` + rubberband pitch=.9 formant=shifted, bass +2, treble -2), pilihan user.
+- Zainab 4-6 ditolak user: "suara lelaki". **Jangan turunkan nada atau formant suara perempuan secara digital.** Pilihan ketiga, semua suara asli tanpa ubahan: 7 = Vyrantinie Iz6sgrDWkBkgxoO7eJ3r (188 Hz), 8 = Gierose dengan [calm][softly][slowly] (232 Hz), 9 = Syalala (234 Hz, suara Mak dalam Siri 13).
+- Zainab MAHe36A7-l4 (reka bentuk).
