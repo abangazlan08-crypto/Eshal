@@ -1,6 +1,6 @@
 # Siri 14: "Seratus Gram" (6 episod x ~90 saat, anime)
 
-Status: **skrip draf, menunggu kelulusan.**
+Status: **skrip diluluskan (user: "Ok", 26 Dec 2026) dengan dua perubahan: Ep 2 bertemu di kedai kopi, Ep 6 telekung biasa tanpa tampalan.** Seterusnya: reka bentuk watak dan pilihan suara.
 
 **Tema:** Yang membawa mereka ke Mekah bukan gaji besar, tapi 60 bulan yang tak pernah ditinggalkan.
 **Benang merah:**
@@ -20,7 +20,12 @@ Status: **skrip draf, menunggu kelulusan.**
 ## Fakta yang dipegang
 - Osman dan Zainab **sudah mendaftar haji lebih 25 tahun lalu**. Giliran mereka hampir tiba, tapi duitnya belum ada. (Pendaftar baharu perlu menunggu berpuluh tahun, jadi cerita "mula mendaftar sekarang, pergi 5 tahun lagi" tidak betul.)
 - Bayaran haji 1448H/2027M: RM15,000 (B40), RM23,500 (M40), kos penuh RM33,300 seorang (Bernama, 9 Sept 2026).
-- 100 g dalam 60 bulan = kira-kira 1.7 g sebulan. Dengan harga emas 2022-2026 (Kijang Emas BNM), purata kasar RM600-700 sebulan. Sebab itu ada dua punca pendapatan: gaji + syif tambahan Osman, dan kuih Zainab.
+- **Harga emas ikut Public Gold (peraturan user: mereka menabung di Public Gold).** Jangan guna Kijang Emas atau harga pasaran lain.
+  - 26 Dis 2026: RM527/g (harga jual, 999.9, belum termasuk caj). 100 g = RM52,700. Harga beli balik lebih rendah.
+  - 2026: tertinggi RM764 (29 Jan), terendah RM494 (hujung Nov). Turun naik sebenar ini menyokong babak "emas jatuh" di Ep 4.
+  - Sumber: halaman harga pengedar Public Gold (publicgold.com.my menolak akses dari sini). User boleh sahkan dalam aplikasi Public Gold. Sejarah harga PG 2022-2025 belum ada.
+- 100 g dalam 60 bulan = kira-kira 1.7 g sebulan. Sebab itu ada dua punca pendapatan: gaji + syif tambahan Osman, dan kuih Zainab.
+- Emas dalam cerita: jongkong kecil Public Gold (rujuk `13_assets/public_gold_bar_anime.png`).
 - Emas dijual dan wangnya dimasukkan ke akaun Tabung Haji. Tiada janji untung. "Harga emas ada naik, ada turun."
 - Tiada angka RM, logo Tabung Haji atau rupa surat rasmi sebenar dalam video.
 
@@ -33,20 +38,21 @@ Status: **skrip draf, menunggu kelulusan.**
 | 12-24s | Farid masuk, basah, ketawa kecil. | **Farid:** "Pak Man, gaji kita ni, nak pergi haji macam mana?" |
 | 24-32s | Osman senyum tawar. Diam. Tangannya meluruskan bucu gambar. | (senyap) |
 | 32-46s | Subuh. Zainab menyusun kuih, tangannya melecur sedikit. Dia menyorokkannya. | **Zainab:** "Tak sakit pun, bang." |
-| 46-60s | Zainab melipat telekung lama yang disimpan "untuk Mekah". Ada tampalan. | **Zainab:** "Telekung ni Nab simpan untuk ke sana. Dah kuning, bang." |
+| 46-60s | Zainab melipat telekung lama yang disimpan "untuk Mekah". | **Zainab:** "Telekung ni Nab simpan untuk ke sana. Dah kuning, bang." |
 | 60-76s | Osman membuka dompet dan kira duit. Sikit. Dia pandang belakang isterinya. | **Osman (SH):** "Kita dah lama daftar. Yang tak ada, cuma duitnya." |
 | 76-90s | Osman di luar rumah, menahan air mata. Pandang langit subuh. | **Osman:** "Ya Allah... bagi saya jalan." |
 
 ## Episod 2: Satu Gram (1 gram)
+Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permintaan user), bukan di rumah.
 | Masa | Gambar | Dialog |
 |---|---|---|
-| 0-12s | Osman bertugas di pintu masuk. Azlan dan Eza singgah, memberi salam. Azlan nampak gambar Kaabah. | **Azlan:** "Encik Osman nak ke sana?" |
-| 12-24s | Osman tunduk malu. | **Osman:** "Nak. Tapi saya ni pengawal saja." |
-| 24-38s | Azlan duduk sama rendah dengannya di bangku. | **Azlan:** "Encik Osman, simpan emas tak perlu tunggu gaji besar. Mula dengan satu gram." |
-| 38-52s | Di meja rumah Osman. Eza membuka buku kecil kosong. | **Eza:** "Gaji masuk, simpan dulu. Baki, baru belanja. Dan asingkan tunai untuk kecemasan." |
-| 52-62s | Zainab bertanya perlahan. | **Zainab:** "Berapa lama, Puan Eza?" |
+| 0-14s | Pagi, kedai kopi kampung. Zainab menghantar kuih. Osman, masih beruniform selepas syif malam, menunggu di meja. Zainab masukkan duit kuih ke dalam sampul. | **Zainab:** "Ini untuk Mekah, bang." |
+| 14-26s | Azlan dan Eza di meja sebelah menoleh dan memberi salam. | **Azlan:** "Encik nak ke Mekah?" **Osman:** "Saya Osman. Nak. Tapi saya ni pengawal saja." |
+| 26-40s | Mereka duduk semeja, empat orang, kopi panas di atas meja. | **Azlan:** "Encik Osman, simpan emas tak perlu tunggu gaji besar. Mula dengan satu gram." |
+| 40-54s | Eza membuka buku kecil kosong di atas meja kedai kopi. | **Eza:** "Gaji masuk, simpan dulu. Baki, baru belanja. Dan asingkan tunai untuk kecemasan." |
+| 54-62s | Zainab bertanya perlahan. | **Zainab:** "Berapa lama, Puan Eza?" |
 | 62-74s | Azlan jujur. | **Azlan:** "Mungkin lima tahun. Harga emas ada naik, ada turun. Yang penting, jangan berhenti." |
-| 74-90s | Malam. Osman pegang satu gram emas di tapak tangan yang kasar. Zainab menanda ✓ pertama dalam buku. | **Osman:** "Kecilnya, Nab." **Zainab:** "Tapi dah mula, bang." |
+| 74-90s | Malam, di rumah, berdua sahaja. Osman pegang satu gram emas di tapak tangan yang kasar. Zainab menanda tanda pertama dalam buku. | **Osman:** "Kecilnya, Nab." **Zainab:** "Tapi dah mula, bang." |
 
 ## Episod 3: Bawah Kemampuan (36 gram)
 | Masa | Gambar | Dialog |
@@ -88,7 +94,7 @@ Status: **skrip draf, menunggu kelulusan.**
 | 14-24s | Osman mencium tangan isterinya yang berparut. Buku kira-kira: tanda ke-60. 100 gram. | **Osman:** "Seratus, Nab. Seratus." |
 | 24-38s | Azlan dan Eza menemani mereka. Emas bertukar jadi simpanan haji. Mata Eza berkaca. | **Azlan:** "Encik Osman yang buat semua ni. Kami cuma tunjuk jalan." |
 | 38-50s | Pondok jaga. Osman tanggalkan gambar Kaabah dan beri kepada Farid. | **Osman:** "Sekarang, giliran kamu pula." |
-| 50-62s | Lapangan terbang. Osman berihram, Zainab bertelekung lama yang bertampal. Mereka berpegangan tangan. | (senyap) |
+| 50-62s | Lapangan terbang. Osman berihram, Zainab bertelekung putih yang ringkas. Mereka berpegangan tangan. | (senyap) |
 | 62-78s | Mekah. Mereka mendongak. Kaabah di depan mata. Osman tak mampu berkata apa-apa. | **Zainab:** "Bang... kita dah tak payah tengok gambar." |
 | 78-94s | Penutup: Azlan dan Eza pandang penonton, tenang. Logo. | **Azlan:** "Nak simpan emas?" **Eza:** "Hubungi kami hari ini." |
 
