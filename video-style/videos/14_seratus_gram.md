@@ -124,3 +124,5 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 - s2 VAHe3xbUt2g: 0-6.5 Farid, 6.5-10.5 Osman senyum tawar, 10.6-15 tangan. Syot tangan dibina semula (`fixhand.py` -> `g1hand.mp4`) supaya gambar Kaabah sama dan tidak tertutup. Reka bentuk Farid = klip ini.
 - s5 VAHe3_jr7Ls: 0-4 telekung lipat, 4-9.2 dompet, 9.2-15 Osman pandang isteri.
 - Suara dipotong sebagai baris penuh (`lines.py`): Osman take 5, Zainab take 6, Farid take 3. Senarai suntingan: `mk1.py`.
+- s6 VAHe302E77E DITOLAK: tangan dirapatkan (bukan cara Muslim berdoa). Guna s6b VAHe3_RIga8 (tangan tidak kelihatan). **Untuk siri ini jangan minta aksi berdoa daripada Canva tanpa menyemak tangan.** "Ya Allah" di atas syot belakang, "bagi saya jalan" di 10.0.
+- Preview 720p Ep 1 (80.8 s) dihantar 26 Dis; menunggu kelulusan. Render: `13_episode.py ep1.json OUT 1920`.
