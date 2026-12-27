@@ -160,3 +160,4 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 - s4 VAHe6tKq3aE (Zainab pening 0-4.5, dulang jatuh 4.5-7, Osman 7-11, memangku 11-15). Meja kosong sebelum dulang jatuh, jadi syot pertama dirapatkan (`g4s4z`: crop 0.735).
 - s5 VAHe76FjKAw (hospital), s6 VAHe7yJvork (kotak 0-3.9, Zainab 3.9-15). Gambar Kaabah: `g4kaabah` = g1s1b 7.3-9.1 dirapatkan.
 - Jeda antara AYAT (bukan dalam ayat) dipanjangkan di tempat senyap: `s_osman_4cp` (+0.9 s di 1.42 dan 2.68), `s_zainab_4ap` (+0.5 s di 3.0). Susunan `mk4.py`.
+- s7 VAHe8Gu-G8M (senja di rumah 0-4.6, Zainab 4.6-13; `g4s7r` = bibir diselaraskan). Preview 1 dihantar 28 Dis (92.9 s, -14.6 LUFS, -2.2 dBFS); menunggu kelulusan.
