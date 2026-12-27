@@ -1,12 +1,13 @@
 """Cut the chosen whole-series takes into WHOLE lines (never inside a line): vo/s_<who>_<line>.mp3"""
 import json,subprocess,numpy as np
 SR=44100
-for who,t in(('osman',5),('zainab',9),('farid',3),('azlan',2),('eza',1)):
+for who,t in(('osman',12),('osman',5),('zainab',9),('farid',3),('azlan',2),('eza',1)):
     f=f'vs/{who}_t{t}';x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f+'.mp3','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32)
     G={}
     for n,a,b,txt in json.load(open(f+'.json')):G.setdefault(n[:-1],[]).append((a,b,txt))
     K=list(G)
     for i,k in enumerate(K):
+        if who=='osman' and (k=='osman_3c')!=(t==12):continue   # 3c: line changed by the user, from whole take 12; all others stay take 5
         a,b=G[k][0][0],G[k][-1][1];lo=G[K[i-1]][-1][1] if i else a-.05;hi=G[K[i+1]][0][0] if i+1<len(K) else b+.4
         s=x[int(max(lo,a-.05)*SR):int(min(hi,b+.35)*SR)];e=np.sqrt(np.convolve(s**2,np.ones(882)/882,'same'));act=np.where(e>max(.004,e.max()*.02))[0];o=max(0,act[0]-900)
         s=s[o:act[-1]+2200].copy();s[:300]*=np.linspace(0,1,300);s[-900:]*=np.linspace(1,0,900)
