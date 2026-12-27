@@ -139,3 +139,8 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 - s5 VAHe4HUlkeA (emas di tapak tangan 0-3, Osman 3-7.4, Zainab 7.4-11, tanda pertama 11-15), s6 VAHe4Fyc1ds (berempat semeja, shot luas, senyap: empat rujukan dengan role presenter, presenter_2, detail, outfit berjaya).
 - `tick.py` tulis "1 gram" di sebelah tanda (fon Patrick Hand, OFL) atas bingkai akhir s5. Ulang untuk 36/62/94/100 gram.
 - Susunan `mk2.py`. Bunyi kedai kopi = g2s3 5.6-12.2 pada -42. Preview 1 dihantar 27 Dis (72.4 s, -15.1 LUFS); menunggu kelulusan.
+- **Ep 2 DILULUSKAN ("Ok", 27 Dis) dan dirender 1080p:** `Seratus_Gram_Ep2_FINAL_1080p.mp4`, 72.4 s, -15.1 LUFS.
+
+### Klip Ep 3
+- Rujukan Farid: Canva MAHe4_BpKDw. **Jangan minta wang kertas: Canva lukis dolar.** s1 dibaiki dengan `rm.py`.
+- s1 VAHe40HAjlw, s2 VAHe5p210Vw (Farid 0-5, telefon retak 5-7.9, Osman 7.9-15).
