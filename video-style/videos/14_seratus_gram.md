@@ -144,3 +144,8 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 ### Klip Ep 3
 - Rujukan Farid: Canva MAHe4_BpKDw. **Jangan minta wang kertas: Canva lukis dolar.** s1 dibaiki dengan `rm.py`.
 - s1 VAHe40HAjlw, s2 VAHe5p210Vw (Farid 0-5, telefon retak 5-7.9, Osman 7.9-15).
+- s3 VAHe5vy0KpM (bekal nasi telur, senyap).
+- `ticks.py N "36 gram" OUT`: buku kira-kira, 12 tanda sebaris (setahun). Ep 3 = 22 tanda/36 g, Ep 4 = 38/62 g, Ep 5 = 59/94 g, Ep 6 = 60/100 g.
+- s4 VAHe5ywn7s8 (jiran 0-4.3, Zainab di beranda 4.4-14.4).
+- s5 VAHe57cF6_I (terlelap 0-5.2, bangun 5.2-8.7, meronda 8.7-15), s6 job teh tengah malam.
+- s6 VAHe55LTo7E (tuang teh 0-5, Zainab 5.1-8, Osman 8-15). Susunan `mk3.py`. Bunyi: rumah/pondok -45, luar siang = g3s4 5.0-10.4 pada -42, hujan -33. Preview 1 dihantar 27 Dis (86.8 s, -14.8 LUFS); menunggu kelulusan.
