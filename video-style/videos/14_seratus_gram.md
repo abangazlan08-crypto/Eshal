@@ -152,3 +152,11 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 - **User (27 Dis): "Ada scene Zainab tangan jadi 3 masa raya."** Dalam s4, tangan ketiga muncul 4.9-7.2 masa mengusap lengan. Diganti dengan s4b VAHe50JG5Jw (kedua-dua tangan pada pinggan). **Peraturan: sebelum hantar preview, semak tangan setiap shot dengan bingkai besar (bukan helaian kecil), dan jangan minta gerakan tangan masa watak pegang barang dengan dua tangan.** Preview 2 dihantar (88.0 s).
 - **User (27 Dis): "Scene depan. Malam jump ke siang. Tak realistik."** s1 lama (hujan gelap ke siang) dibuang. Pembukaan baru s1b VAHe55oU4oM (petang), larut ke senja (s1 7.6-13.6), kemudian malam. **Peraturan: masa mesti bergerak semula jadi; jangan lompat malam ke siang tanpa peralihan.** `13_episode.py` kini ada `dissolve` (larut) dan `dip` (gelap sekejap = masa berlalu), ikut nombor cut. Preview 3 dihantar (88.8 s).
 - **User (27 Dis): dialog 3c "Bukan tak mampu. Saya dah pilih." ditukar kepada "Saya tak kisah makan ni setiap hari demi tabungan haji kami."** Cara tukar satu baris tanpa suara lari: rakam semula keseluruhan baris Osman (`new3c.py`, 4 rakaman), banding dengan take 5 (`cmp3c.py`: nada, warna suara, kekuatan), ambil hanya baris itu (take 12). Baris lain kekal take 5. Babak g3s3 diperlahankan 0.88x (g3s3w: warp 7.2:7.2 12.2:12.9). Preview 4 dihantar (89.8 s).
+- **Ep 3 DILULUSKAN (27 Dis) dan dirender 1080p:** `Seratus_Gram_Ep3_FINAL_1080p.mp4`, 89.8 s, -14.8 LUFS, -2.1 dBFS.
+
+### Klip Ep 4
+- Aliran masa: petang (Farid) -> malam (telefon Azlan) -> subuh (dapur) -> siang (hospital) -> senja (rumah), `dip` antara setiap satu.
+- s1 VAHe5xl1N8o (Farid masuk 0-4.4, Farid 4.4-9.6, Osman 9.6-15). s2 VAHe6BclpZM (Osman menelefon; telefon pondok berwayar; "Untuk haji" 10.8). s3 VAHe6YbABtA (Azlan di rumah).
+- s4 VAHe6tKq3aE (Zainab pening 0-4.5, dulang jatuh 4.5-7, Osman 7-11, memangku 11-15). Meja kosong sebelum dulang jatuh, jadi syot pertama dirapatkan (`g4s4z`: crop 0.735).
+- s5 VAHe76FjKAw (hospital), s6 VAHe7yJvork (kotak 0-3.9, Zainab 3.9-15). Gambar Kaabah: `g4kaabah` = g1s1b 7.3-9.1 dirapatkan.
+- Jeda antara AYAT (bukan dalam ayat) dipanjangkan di tempat senyap: `s_osman_4cp` (+0.9 s di 1.42 dan 2.68), `s_zainab_4ap` (+0.5 s di 3.0). Susunan `mk4.py`.
