@@ -6,7 +6,7 @@ V={'osman':'SrWU271vZiNf2mrBhzL5','zainab':'Iz6sgrDWkBkgxoO7eJ3r','farid':'lMSqo
 L={'osman':[('1a','Dua puluh lima tahun, |gambar ni saja yang saya tengok.'),('1b','Kita dah lama daftar. |Yang tak ada, cuma duitnya.'),('1c','Ya Allah... |bagi saya jalan.'),
 ('2a','Saya Osman. |Nak. |Tapi saya ni pengawal saja.'),('2b','Kecilnya, Nab.'),
 ('3a','Gaji masuk, simpan dulu. |Setiap bulan.'),('3b','Ini masih boleh dengar suara Mak Cik kamu.'),('3c','Saya tak kisah makan ni setiap hari |demi tabungan haji kami.'),('3d','Penat. |Tapi tak menyesal.'),
-('4a','Untuk haji.'),('4b','Nab! |Nab!'),('4c','Abang jual semua ni. |Haji boleh tunggu. |Nab tak boleh.'),
+('4a','Untuk haji.'),('4b','Nab! |Nab!'),('4c','Abang nak jual semua emas ni. |Haji boleh tunggu. |Nab tak boleh.'),
 ('5a','Lima tahun. |Lutut dah lain, niat masih sama.'),('5b','Jangan berhenti.'),('5c','Tak cukup lagi, Nab. |Enam gram.'),
 ('6a','Seratus, Nab. |Seratus.'),('6b','Sekarang, giliran kamu pula.')],
 'zainab':[('1a','Tak sakit pun, bang. |Nab buat ni sikit-sikit je.'),('1b','Telekung ni Nab simpan untuk ke sana. |Dah kuning, bang.'),('2a','Ini untuk Mekah, bang.'),('2b','Berapa lama, Puan Eza?'),('2c','Tapi dah mula, bang.'),

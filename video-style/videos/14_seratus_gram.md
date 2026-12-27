@@ -72,7 +72,7 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 | 14-28s | Osman telefon Azlan, suaranya risau. Azlan tenang. | **Azlan:** "Encik Osman simpan untuk minggu ni, atau untuk haji?" |
 | 28-36s | Osman pandang gambar Kaabah. Nafasnya lega. | **Osman:** "Untuk haji." |
 | 36-50s | Zainab rebah di dapur. Kuih bertaburan. Osman berlari. | **Osman:** "Nab! Nab!" |
-| 50-66s | Hospital. Osman pegang tangan isterinya, genggam kotak emas. | **Osman:** "Abang jual semua ni. Haji boleh tunggu. Nab tak boleh." |
+| 50-66s | Hospital. Osman pegang tangan isterinya, genggam kotak emas. | **Osman:** "Abang nak jual semua emas ni. Haji boleh tunggu. Nab tak boleh." |
 | 66-80s | Zainab menolak kotak itu perlahan-lahan. | **Zainab:** "Jangan, bang. Duit kecemasan kita ada. Puan Eza dah pesan." |
 | 80-90s | Zainab pulih di rumah. Tangannya yang masih lemah menanda ✓ bulan itu. | **Zainab:** "Bulan ni pun, jangan tinggal." |
 
@@ -161,3 +161,4 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 - s5 VAHe76FjKAw (hospital), s6 VAHe7yJvork (kotak 0-3.9, Zainab 3.9-15). Gambar Kaabah: `g4kaabah` = g1s1b 7.3-9.1 dirapatkan.
 - Jeda antara AYAT (bukan dalam ayat) dipanjangkan di tempat senyap: `s_osman_4cp` (+0.9 s di 1.42 dan 2.68), `s_zainab_4ap` (+0.5 s di 3.0). Susunan `mk4.py`.
 - s7 VAHe8Gu-G8M (senja di rumah 0-4.6, Zainab 4.6-13; `g4s7r` = bibir diselaraskan). Preview 1 dihantar 28 Dis (92.9 s, -14.6 LUFS, -2.2 dBFS); menunggu kelulusan.
+- **User (28 Dis): "Abang jual semua ni" ditukar kepada "Abang nak jual semua emas ni."** Baris 4c dari rakaman penuh take 23 (`new4c.py`, `cmp4c.py`). `s_osman_4cp` kini: +0.4 s di 1.95, +0.5 s di 3.45; g4s5r warp 5.75:5.75 7.0:7.4 9.1:8.3 10.2:9.3 12.65:10.25 13.5:10.95. Preview 2 dihantar (92.8 s).
