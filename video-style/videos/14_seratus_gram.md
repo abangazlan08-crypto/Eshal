@@ -149,3 +149,4 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 - s4 VAHe5ywn7s8 (jiran 0-4.3, Zainab di beranda 4.4-14.4).
 - s5 VAHe57cF6_I (terlelap 0-5.2, bangun 5.2-8.7, meronda 8.7-15), s6 job teh tengah malam.
 - s6 VAHe55LTo7E (tuang teh 0-5, Zainab 5.1-8, Osman 8-15). Susunan `mk3.py`. Bunyi: rumah/pondok -45, luar siang = g3s4 5.0-10.4 pada -42, hujan -33. Preview 1 dihantar 27 Dis (86.8 s, -14.8 LUFS); menunggu kelulusan.
+- **User (27 Dis): "Ada scene Zainab tangan jadi 3 masa raya."** Dalam s4, tangan ketiga muncul 4.9-7.2 masa mengusap lengan. Diganti dengan s4b VAHe50JG5Jw (kedua-dua tangan pada pinggan). **Peraturan: sebelum hantar preview, semak tangan setiap shot dengan bingkai besar (bukan helaian kecil), dan jangan minta gerakan tangan masa watak pegang barang dengan dua tangan.** Preview 2 dihantar (88.0 s).
