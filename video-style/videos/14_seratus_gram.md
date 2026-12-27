@@ -37,7 +37,7 @@ Status: **skrip diluluskan (user: "Ok", 26 Dec 2026) dengan dua perubahan: Ep 2 
 | 0-12s | Malam, hujan. Osman seorang diri di pondok jaga. Lampu suluh menyinari gambar Kaabah yang lusuh di dinding. | **Osman (SH):** "Dua puluh lima tahun, gambar ni saja yang saya tengok." |
 | 12-24s | Farid masuk, basah, ketawa kecil. | **Farid:** "Pak Man, gaji kita ni, nak pergi haji macam mana?" |
 | 24-32s | Osman senyum tawar. Diam. Tangannya meluruskan bucu gambar. | (senyap) |
-| 32-46s | Subuh. Zainab menyusun kuih, tangannya melecur sedikit. Dia menyorokkannya. | **Zainab:** "Tak sakit pun, bang." |
+| 32-46s | Subuh. Zainab menyusun kuih, tangannya melecur sedikit. Dia menyorokkannya. | **Zainab:** "Tak sakit pun, bang. Nab buat ni sikit-sikit je." |
 | 46-60s | Zainab melipat telekung lama yang disimpan "untuk Mekah". | **Zainab:** "Telekung ni Nab simpan untuk ke sana. Dah kuning, bang." |
 | 60-76s | Osman membuka dompet dan kira duit. Sikit. Dia pandang belakang isterinya. | **Osman (SH):** "Kita dah lama daftar. Yang tak ada, cuma duitnya." |
 | 76-90s | Osman di luar rumah, menahan air mata. Pandang langit subuh. | **Osman:** "Ya Allah... bagi saya jalan." |
@@ -126,3 +126,5 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 - Suara dipotong sebagai baris penuh (`lines.py`): Osman take 5, Zainab take 6, Farid take 3. Senarai suntingan: `mk1.py`.
 - s6 VAHe302E77E DITOLAK: tangan dirapatkan (bukan cara Muslim berdoa). Guna s6b VAHe3_RIga8 (tangan tidak kelihatan). **Untuk siri ini jangan minta aksi berdoa daripada Canva tanpa menyemak tangan.** "Ya Allah" di atas syot belakang, "bagi saya jalan" di 10.0.
 - Preview 720p Ep 1 (80.8 s) dihantar 26 Dis; menunggu kelulusan. Render: `13_episode.py ep1.json OUT 1920`.
+- User: "Telekung tu nampak macam baju" -> s4 lama dan kain s5 (0-4) TIDAK digunakan. Baru: s4b VAHe4KMVnRg (`g1s4c` = bibir diselaraskan). **Rujukan telekung = Canva MAHe34W7Nic** (bukaan muka bulat, labuh, renda di tepi): guna juga untuk Ep 6.
+- User menukar dialog Zainab: "Tak sakit pun, bang. Nab buat ni sikit-sikit je." Seluruh siri Zainab dirakam semula; guna **take 9** untuk semua dialog Zainab. 5b ada jeda 380 ms selepas "Bang," (biasa).

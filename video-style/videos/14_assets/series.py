@@ -9,7 +9,7 @@ L={'osman':[('1a','Dua puluh lima tahun, |gambar ni saja yang saya tengok.'),('1
 ('4a','Untuk haji.'),('4b','Nab! |Nab!'),('4c','Abang jual semua ni. |Haji boleh tunggu. |Nab tak boleh.'),
 ('5a','Lima tahun. |Lutut dah lain, niat masih sama.'),('5b','Jangan berhenti.'),('5c','Tak cukup lagi, Nab. |Enam gram.'),
 ('6a','Seratus, Nab. |Seratus.'),('6b','Sekarang, giliran kamu pula.')],
-'zainab':[('1a','Tak sakit pun, bang.'),('1b','Telekung ni Nab simpan untuk ke sana. |Dah kuning, bang.'),('2a','Ini untuk Mekah, bang.'),('2b','Berapa lama, Puan Eza?'),('2c','Tapi dah mula, bang.'),
+'zainab':[('1a','Tak sakit pun, bang. |Nab buat ni sikit-sikit je.'),('1b','Telekung ni Nab simpan untuk ke sana. |Dah kuning, bang.'),('2a','Ini untuk Mekah, bang.'),('2b','Berapa lama, Puan Eza?'),('2c','Tapi dah mula, bang.'),
 ('3a','Baju lama ni masih sayang pada kita, bang.'),('3b','Penat, bang?'),('4a','Jangan, bang. |Duit kecemasan kita ada. |Puan Eza dah pesan.'),('4b','Bulan ni pun, jangan tinggal.'),
 ('5a','Bang... |nama kita.'),('5b','Bang, Nab ada simpan sesuatu.'),('6a','Duit kuih. |Sikit-sikit. |Enam gram.'),('6b','Bang... |kita dah tak payah tengok gambar.')],
 'farid':[('1a','Pak Man, |gaji kita ni, nak pergi haji macam mana?'),('3a','Tukarlah, Pak Man. |Ansuran saja.'),('4a','Pak Man, emas jatuh! |Jual cepat!'),('5a','Pak Man, saya dah mula. |Satu gram.')],
