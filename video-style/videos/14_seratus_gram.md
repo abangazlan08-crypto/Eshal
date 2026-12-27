@@ -128,3 +128,4 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 - Preview 720p Ep 1 (80.8 s) dihantar 26 Dis; menunggu kelulusan. Render: `13_episode.py ep1.json OUT 1920`.
 - User: "Telekung tu nampak macam baju" -> s4 lama dan kain s5 (0-4) TIDAK digunakan. Baru: s4b VAHe4KMVnRg (`g1s4c` = bibir diselaraskan). **Rujukan telekung = Canva MAHe34W7Nic** (bukaan muka bulat, labuh, renda di tepi): guna juga untuk Ep 6.
 - User menukar dialog Zainab: "Tak sakit pun, bang. Nab buat ni sikit-sikit je." Seluruh siri Zainab dirakam semula; guna **take 9** untuk semua dialog Zainab. 5b ada jeda 380 ms selepas "Bang," (biasa).
+- s3b VAHe4HXFXsU (dialog baru; `g1s3c` = bibir diselaraskan). Preview 2 (81 s) dihantar 27 Dis; menunggu kelulusan.
