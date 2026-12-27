@@ -101,19 +101,25 @@ def paste(im,l,k):im.paste(l,(0,0),l.getchannel('A').point(lambda v:int(v*k)))
 TITLE=text_layer([(255,C['title'],'Jost-SemiBold.ttf',84,(255,255,255)),(345,C['sub'],'Jost-SemiBold.ttf',48,GOLD)])
 ENDC=text_layer([(800,'Bersambung…','Jost-SemiBold.ttf',84,(255,255,255)),(905,C['next'],'Jost-SemiBold.ttf',50,GOLD)]) if C.get('next') else None
 q=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',wav,'-vf',f'scale={ww}:{hh}:flags=lanczos','-af',f'volume={GAIN:.2f}dB,aresample=48000,alimiter=limit=0.76:level=false','-c:v','libx264','-crf','18','-preset','medium' if hh>1300 else 'veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',out],stdin=subprocess.PIPE)
-_,logo=B.load_logos();fi=0
-for c,a,n,o in cuts:
+_,logo=B.load_logos();fi=0;prev=None
+XF={int(k):v for k,v in C.get('dissolve',{}).items()}   # {cut index: seconds}: the picture melts into this cut
+DIP={int(k):v for k,v in C.get('dip',{}).items()}       # {cut index: seconds}: fade out to dark before this cut and in again after it (time has passed)
+for ci,(c,a,n,o) in enumerate(cuts):
     p=subprocess.Popen(['ffmpeg','-v','error','-ss',f'{a}','-i',c+'.mp4','-vf',f'fps={FPS},scale=-2:{H}:flags=lanczos,crop={W}:{H},unsharp=5:5:0.4','-frames:v',str(n),'-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE);last=None
     for k in range(n):
         b=p.stdout.read(W*H*3)
         if len(b)==W*H*3:last=b
-        t=fi/FPS;im=None
+        t=fi/FPS;im=None;d=1.
+        if ci in XF and prev and k<XF[ci]*FPS:x=k/(XF[ci]*FPS);im=Image.blend(Image.frombytes('RGB',(W,H),prev),Image.frombytes('RGB',(W,H),last),x*x*(3-2*x))
+        if ci in DIP:d=min(d,(k+1)/(DIP[ci]*FPS))
+        if ci+1 in DIP:d=min(d,(n-k)/(DIP[ci+1]*FPS))
+        if d<1:im=Image.blend(Image.new('RGB',(W,H),(6,7,12)),Image.frombytes('RGB',(W,H),last),max(0,d))
         def im_():return im if im is not None else Image.frombytes('RGB',(W,H),last)
         if t<2.8:im=im_();paste(im,TITLE,min(1,(t+.1)/.3,(2.8-t)/.4))
         for s0,s1,ws,wt in subs:
             if s0<=t<s1:im=im_();sp=sub(ws,max(0,sum(t>=x for x in wt[:-1])-1));im.paste(sp,(int(B.TT_CENTER_X-sp.width/2),1330),sp);break
         q.stdin.write(im.tobytes() if im is not None else last);fi+=1
-    p.kill()
+    p.kill();prev=last
 base=Image.frombytes('RGB',(W,H),last);dark=Image.new('RGB',(W,H),(8,9,18))
 for k in range(CARD):      # hold the last picture, dim it, show the next episode
     t=k/FPS;im=Image.blend(base,dark,min(.72,t/.8*.72))
