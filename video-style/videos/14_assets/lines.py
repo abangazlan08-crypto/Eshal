@@ -1,7 +1,7 @@
 """Cut the chosen whole-series takes into WHOLE lines (never inside a line): vo/s_<who>_<line>.mp3"""
 import json,subprocess,numpy as np
 SR=44100
-for who,t in(('osman',5),('zainab',9),('farid',3)):
+for who,t in(('osman',5),('zainab',9),('farid',3),('azlan',2),('eza',1)):
     f=f'vs/{who}_t{t}';x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f+'.mp3','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32)
     G={}
     for n,a,b,txt in json.load(open(f+'.json')):G.setdefault(n[:-1],[]).append((a,b,txt))

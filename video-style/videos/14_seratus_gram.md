@@ -1,6 +1,6 @@
 # Siri 14: "Seratus Gram" (6 episod x ~90 saat, anime)
 
-Status: **skrip diluluskan (user: "Ok", 26 Dec 2026) dengan dua perubahan: Ep 2 bertemu di kedai kopi, Ep 6 telekung biasa tanpa tampalan.** Seterusnya: reka bentuk watak dan pilihan suara.
+Status: **skrip diluluskan. Ep 1 siap 1080p. Ep 2 sedang dibuat.**
 
 **Tema:** Yang membawa mereka ke Mekah bukan gaji besar, tapi 60 bulan yang tak pernah ditinggalkan.
 **Benang merah:**
@@ -129,3 +129,8 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 - User: "Telekung tu nampak macam baju" -> s4 lama dan kain s5 (0-4) TIDAK digunakan. Baru: s4b VAHe4KMVnRg (`g1s4c` = bibir diselaraskan). **Rujukan telekung = Canva MAHe34W7Nic** (bukaan muka bulat, labuh, renda di tepi): guna juga untuk Ep 6.
 - User menukar dialog Zainab: "Tak sakit pun, bang. Nab buat ni sikit-sikit je." Seluruh siri Zainab dirakam semula; guna **take 9** untuk semua dialog Zainab. 5b ada jeda 380 ms selepas "Bang," (biasa).
 - s3b VAHe4HXFXsU (dialog baru; `g1s3c` = bibir diselaraskan). Preview 2 (81 s) dihantar 27 Dis; menunggu kelulusan.
+- **Ep 1 DILULUSKAN ("Ok", 27 Dis) dan dirender 1080p:** `Seratus_Gram_Ep1_FINAL_1080p.mp4`, 81.1 s, -14.6 LUFS, -2.1 dBFS.
+
+### Klip Ep 2
+- Take: Azlan 2, Eza 1. Kedai kopi: dinding papan hijau pucat, meja kayu, terbuka, pokok kelapa.
+- s1 VAHe4D7C1_I: 0-4.7 kedai kopi, 4.7-8.0 sampul, 8.0-15 Zainab (AI bercakap 12.2-13.55).
