@@ -170,3 +170,11 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 - Warp: s1 10.7:10.7 14:15; s2 1.4:1.4 1.75:1.8 3.2:2.05 3.9:2.75 5.25:3.6 5.75:4.2; s3 10.5:10.5 10.95:11 12.65:11.6 13.5:12.45; s5 9:9 10.1:10.15 12.8:11.25 13.4:12.05; s6 11.6:11.6 12.05:11.97 12.85:12.65 14.6:14.05.
 - Jeda antara ayat: farid_5ap +0.6 di 1.48; osman_5ap +0.5 di 1.03; osman_5cp +0.9 di 1.23; zainab_5bp +0.3 di 0.55. Susunan `mk5.py`. Preview 1 dihantar (87.2 s, -14.5 LUFS); menunggu kelulusan.
 - **User (28 Dis): emas mesti realistik, minta 96 keping.** Buku dan dialog kata 94 gram + 6 = 100, jadi `grid.py 94 g5gold.mp4` menyusun tepat 94 keping (9 baris x 10 + 4) atas kain g5s5b, tangan asal di hadapan. N boleh ditukar. Preview 2 dihantar (88.8 s).
+
+### Episod 5: FINAL 1080p dihantar (88.8 s, 94 keping di meja + 6 dalam tin = 100 g, diluluskan user)
+
+### Episod 6 (penamat): preview 1
+- s1 VAHe_CT9CsM (tin + Zainab; enam keping disusun oleh `six.py`), s2 VAHe_LAt8Bo (Osman tunduk berterima kasih, ganti cium tangan supaya bilangan tangan betul; lantai digelapkan), s3 VAHe_vocZT8 (guna gambar berempat dan Eza sahaja: Azlan berlengan pendek), s3b VAHfA_5GoV8 (Azlan), s4 VAHfAumfgjo (pondok jaga), s5b VAHfA7sVvCY (guna 0-4.33 sahaja: gambar depan Zainab merapatkan tapak tangan), s6 VAHfA6yl5FE (Mekah), s7 VAHfBMpMVoc (penutup).
+- **Ihram:** gambar rujukan beruniform membuat Canva melukis baju dan seluar di bawah ihram (s5 VAHfA4JqlAQ dibuang). Guna `osface.py` (MAHfAx6T1jw: wajah + kain putih).
+- Kaabah: rujukan MAHfA7KlVDU = `kaabah_clean.png` (hiasan geometri, tiada tulisan). `skirt.py` memutihkan kain Zainab dan merapatkan gambar supaya selipar tak kelihatan.
+- `g6kpic` = gambar lama daripada g4kaabah, versi siang. Susunan `mk6.py`; "card": 0 (tiada Bersambung). 92.3 s, -15.1 LUFS. Menunggu kelulusan.
