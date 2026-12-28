@@ -79,5 +79,12 @@ Suara konsisten dan Bahasa Melayu Malaysia; Azlan dan Eza tenang; tiada muzik; b
 ## Nota produksi
 - Rujukan Canva: Haziq MAHfDbOMkLg, Nadia MAHfDSoNTOg, Iman dewasa MAHfDuNr7yo. Iman kecil belum dilukis (perlu untuk Ep 2).
 - Klip Ep 1 "rumah baharu" h1 VAHfDlvMBnc (8 s, potongan pada 4.58): wajah dan tangan disemak, boleh dipakai.
-- Pilihan suara dihantar (`15_assets/aud.py`, `reel.py`): Haziq 1 Adli tU0G, 2 Ashraf NHFT, 3 Nazmie kvB9; Nadia 1 Afifah UcqZ, 2 Kasih GlqB, 3 Endun hkB0 (suara Lina Siri 13); Iman dewasa 1 Nurin INmS, 2 Athira oEZp (suara Adam Siri 13), 3 Aisyah z1Nd; Iman kecil 1 Aisyah qKNM, 2 Aisyah GRrj. Menunggu pilihan user.
+- Pilihan suara dihantar (`15_assets/aud.py`, `reel.py`): Haziq 1 Adli tU0G, 2 Ashraf NHFT, 3 Nazmie kvB9; Nadia 1 Afifah UcqZ, 2 Kasih GlqB, 3 Endun hkB0 (suara Lina Siri 13); Iman dewasa 1 Nurin INmS, 2 Athira oEZp (suara Adam Siri 13), 3 Aisyah z1Nd; Iman kecil 1 Aisyah qKNM, 2 Aisyah GRrj. 
+- **Pilihan user (28 Dis): Haziq 2 (Ashraf NHFTLozDZneDWyQjRGAO), Nadia 1 (Afifah UcqZLa941Kkt8ZhEEybf), Iman dewasa 1 (Nurin INmScOFtmeMGA4p0XRr1), Iman kecil 2 (Aisyah GRrjXNxBiQvkZ37pgMw0).** Rakaman penuh siri: `15_assets/series.py`.
 - Canva generate-image kerap menolak tanpa jobId; tunggu beberapa minit dan cuba lagi. Muat turun video guna download_url (768x1344), bukan preview_url (366x640).
+
+### Suara (dipotong oleh `15_assets/lines.py`)
+Take: Haziq 1, Nadia 1, Iman dewasa 1, Iman kecil 1, Azlan 4 (tempo .90), Eza 2 (tempo .93; nada tidak diubah, supaya setenang Siri 14).
+
+### Klip Ep 1
+- i1s1 VAHfDoNXaE8 kafe malam: 0-4.2 berempat, 4.2-9.3 Haziq (bibir 5.25-6.10, 7.00-8.45), 9.3-15 Nadia (bibir 11.65-12.80, 13.35-14.50). Bersih.
