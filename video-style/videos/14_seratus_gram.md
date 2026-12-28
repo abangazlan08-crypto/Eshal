@@ -162,3 +162,10 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 - Jeda antara AYAT (bukan dalam ayat) dipanjangkan di tempat senyap: `s_osman_4cp` (+0.9 s di 1.42 dan 2.68), `s_zainab_4ap` (+0.5 s di 3.0). Susunan `mk4.py`.
 - s7 VAHe8Gu-G8M (senja di rumah 0-4.6, Zainab 4.6-13; `g4s7r` = bibir diselaraskan). Preview 1 dihantar 28 Dis (92.9 s, -14.6 LUFS, -2.2 dBFS); menunggu kelulusan.
 - **User (28 Dis): "Abang jual semua ni" ditukar kepada "Abang nak jual semua emas ni."** Baris 4c dari rakaman penuh take 23 (`new4c.py`, `cmp4c.py`). `s_osman_4cp` kini: +0.4 s di 1.95, +0.5 s di 3.45; g4s5r warp 5.75:5.75 7.0:7.4 9.1:8.3 10.2:9.3 12.65:10.25 13.5:10.95. Preview 2 dihantar (92.8 s).
+- Ep 4 preview 2 diluluskan; FINAL 1080p dihantar 28 Dis (92.8 s, -14.7 LUFS, -2.2 dBFS).
+
+### Episod 5 "Surat" (28 Dis)
+- Klip: s1 VAHe9ulF5fE, s2 VAHe-mJhX3k, s3 VAHe-uJElhY, s4 VAHe-7bSbyE, s5 VAHe-0ymDIk, s5b VAHe-7xTfRU (emas), s6 VAHe-3OFguE. Rujukan: Osman tua MAHe-4kQU9s, saiz emas 1 g MAHe-2D5fH4 (guna untuk enam keping dalam Ep 6).
+- g5s1 8.0-10.4: wap sejuk dari mulut, tidak dipakai. g5s3: rambut Osman diputihkan dengan `hair.py`. g5s4: gambar jauh berkasut dalam rumah, dirapatkan (g5s4z). g5s5: jongkong terlalu besar, shot 1 diganti s5b dan shot 2 dirapatkan. g5tin = gambar dekat tin untuk penutup.
+- Warp: s1 10.7:10.7 14:15; s2 1.4:1.4 1.75:1.8 3.2:2.05 3.9:2.75 5.25:3.6 5.75:4.2; s3 10.5:10.5 10.95:11 12.65:11.6 13.5:12.45; s5 9:9 10.1:10.15 12.8:11.25 13.4:12.05; s6 11.6:11.6 12.05:11.97 12.85:12.65 14.6:14.05.
+- Jeda antara ayat: farid_5ap +0.6 di 1.48; osman_5ap +0.5 di 1.03; osman_5cp +0.9 di 1.23; zainab_5bp +0.3 di 0.55. Susunan `mk5.py`. Preview 1 dihantar (87.2 s, -14.5 LUFS); menunggu kelulusan.
