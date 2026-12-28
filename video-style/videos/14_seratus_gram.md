@@ -177,4 +177,4 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 - s1 VAHe_CT9CsM (tin + Zainab; enam keping disusun oleh `six.py`), s2 VAHe_LAt8Bo (Osman tunduk berterima kasih, ganti cium tangan supaya bilangan tangan betul; lantai digelapkan), s3 VAHe_vocZT8 (guna gambar berempat dan Eza sahaja: Azlan berlengan pendek), s3b VAHfA_5GoV8 (Azlan), s4 VAHfAumfgjo (pondok jaga), s5b VAHfA7sVvCY (guna 0-4.33 sahaja: gambar depan Zainab merapatkan tapak tangan), s6 VAHfA6yl5FE (Mekah), s7 VAHfBMpMVoc (penutup).
 - **Ihram:** gambar rujukan beruniform membuat Canva melukis baju dan seluar di bawah ihram (s5 VAHfA4JqlAQ dibuang). Guna `osface.py` (MAHfAx6T1jw: wajah + kain putih).
 - Kaabah: rujukan MAHfA7KlVDU = `kaabah_clean.png` (hiasan geometri, tiada tulisan). `skirt.py` memutihkan kain Zainab dan merapatkan gambar supaya selipar tak kelihatan.
-- `g6kpic` = gambar lama daripada g4kaabah, versi siang. Susunan `mk6.py`; "card": 0 (tiada Bersambung). 92.3 s, -15.1 LUFS. Menunggu kelulusan.
+- `g6kpic` = gambar lama daripada g4kaabah, versi siang. Susunan `mk6.py`; "card": 0 (tiada Bersambung). 93.3 s, -15.1 LUFS. Menunggu kelulusan.
