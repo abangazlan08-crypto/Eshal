@@ -88,3 +88,6 @@ Take: Haziq 1, Nadia 1, Iman dewasa 1, Iman kecil 1, Azlan 4 (tempo .90), Eza 2 
 
 ### Klip Ep 1
 - i1s1 VAHfDoNXaE8 kafe malam: 0-4.2 berempat, 4.2-9.3 Haziq (bibir 5.25-6.10, 7.00-8.45), 9.3-15 Nadia (bibir 11.65-12.80, 13.35-14.50). Bersih.
+- i1s2 VAHfDhUypDU: 0-4.37 rak kasut, 4.37-8.08 mi segera, 8.08-15 wajah Haziq. Bersih.
+- i1s3 VAHfD89RKso nikah: 0-4.6 berdua, 4.7-5.5 larut, 5.6-10 Haziq bersongkok. Bersih, tiada dialog.
+- Bibir diselaraskan (`warp.py SRC DST a:b ...`): i1s1h 5.15:5.15 6.25:5.88 6.80:6.2 8.55:7.28 (dialog mula 5.15); i1s1n 11.42:11.42 12.95:12.62 13.22:12.68 14.7:13.92 (mula 11.37); i1s2r 9.15:9.15 10.25:9.92 12.0:11.2 14.5:13.05 (ayat 1 pada 9.1, ayat 2 pada 11.2).
