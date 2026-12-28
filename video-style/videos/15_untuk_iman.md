@@ -1,0 +1,77 @@
+# Siri 15: "Untuk Iman" (3 episod x ~3 minit, anime)
+
+Status: **draf skrip, menunggu kelulusan user.**
+
+**Tema:** Bukan "tak boleh enjoy", tapi "anak dulu, reward kemudian".
+**Benang merah:** tiang pintu rumah. Setiap hari jadi, tinggi Iman ditanda; di sebelahnya jumlah gram. Anak dan simpanan membesar bersama.
+**Persoalan yang dibawa:** Iman tak tahu nombor itu untuk apa sehingga Ep 3.
+
+## Watak
+| Watak | Penerangan |
+|---|---|
+| **Haziq** | 26 di awal, 44 semasa Iman ke universiti, 48 di akhir. Ceria, dulu boros. |
+| **Nadia** | Isteri, sebaya. Bertudung. Tenang dan tegas. |
+| **Iman** | Anak perempuan: bayi, 7, 12, 17-18, 22 tahun. |
+| **Azlan & Eza** | Pembimbing, tenang. Panggil "Encik Haziq" dan "Puan Nadia". Wajah hanya di Ep 1 dan penutup Ep 3; di Ep 2 suara telefon sahaja, supaya tak perlu dituakan 18 tahun. |
+
+(SH) = suara hati.
+
+## Kiraan (mesti sepadan di setiap babak)
+- 18 tahun = 216 bulan. Satu gram sebulan. 16 bulan tertinggal (10 semasa hilang kerja, 6 kemudian). 216 - 16 = **200 gram**.
+- Umur 1: 12 g. Umur 7: 84 g. Umur 12: 134 g (144 - 10). Umur 18: 200 g.
+- Universiti 4 tahun x 40 g = 160 g. **Lebihan 40 g** diserahkan bila Iman mula bekerja.
+- Keping emas dalam gambar mesti tepat: 1, 200 dan 40 keping (susun sendiri, jangan harap AI mengira).
+
+## Fakta yang dipegang
+- Harga ikut Public Gold: RM527/g (26 Dis 2026, belum termasuk caj). 200 g = RM105,400; 1 g sebulan = kira-kira RM527 sebulan. Semak semula sebelum terbit.
+- Tiada angka RM, nama universiti atau jaminan dalam video. Harga 18 tahun akan datang tak diketahui, jadi dialog sebut "emas ada naik, ada turun".
+- Tunai kecemasan dibina sebelum emas. Itu yang menyelamatkan emas Iman di Ep 2.
+
+## Episod 1: Reward Diri (0 -> 1 gram)
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-14 | Kafe malam. Haziq dan Nadia (belum kahwin) bersama kawan-kawan, beg beli-belah penuh. | **Haziq:** "Gaji masuk! Jom, reward diri." |
+| 14-28 | Kasut baru, gajet, bercuti. | **Nadia:** "Kerja penat-penat, mestilah enjoy." |
+| 28-42 | Hujung bulan. Haziq makan mi segera, dompet kosong. | **Haziq:** "Tinggal ni je? Takpe, bulan depan baru simpan." |
+| 42-54 | Majlis nikah yang ringkas, kemudian rumah kecil mereka. | (senyap) |
+| 54-68 | Pagi. Nadia tersenyum, tangan di perut. | **Nadia:** "Abang... kita nak jadi tiga orang." |
+| 68-84 | Haziq gembira, kemudian terdiam. | **Nadia:** "Simpanan kita ada berapa, bang?" **Haziq:** "Tak ada." |
+| 84-98 | Hospital. Haziq mendukung bayi. | **Haziq:** "Assalamualaikum, Iman. Ini ayah." |
+| 98-114 | Malam. Iman tidur. Haziq pandang rak kasut dan gajetnya. | **Haziq (SH):** "Setiap bulan saya reward diri. Untuk dia, satu apa pun tak ada." |
+| 114-126 | Nadia duduk di sebelahnya. | **Nadia:** "Mulai bulan ni, Iman dulu. Kita kemudian." |
+| 126-142 | Siang, kafe. Berjumpa Azlan dan Eza. | **Eza:** "Sediakan tunai kecemasan dulu, Puan Nadia. Lepas tu, baru simpan untuk Iman." |
+| 142-160 | Azlan membuka buku kosong. | **Azlan:** "Sasarkan dua ratus gram. Encik Haziq ada lapan belas tahun. Satu gram sebulan. Emas ada naik, ada turun. Yang penting, jangan berhenti." |
+| 160-180 | Rumah. Tanda tinggi pertama di tiang pintu, satu keping emas, satu tanda di buku. | **Nadia:** "Satu gram, Iman. Lagi seratus sembilan puluh sembilan." Bersambung. |
+
+## Episod 2: Kemudian (1 -> 134 gram)
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-14 | Setahun kemudian. Kawan mengajak keluar, Haziq mendukung Iman di pintu. | **Haziq:** "Korang pergilah dulu. Aku dah janji dengan anak aku." |
+| 14-30 | Telefon Haziq retak. | **Nadia:** "Tak nak tukar telefon, bang?" **Haziq:** "Boleh guna lagi. Reward abang, kemudian." |
+| 30-48 | Hujung minggu di pantai, bekal dari rumah, mereka ketawa. | **Nadia:** "Kita tetap berjalan. Cuma simpan dulu, baru jalan." |
+| 48-60 | Tiang pintu: tanda tinggi naik, gram naik. | (senyap) "84 gram" |
+| 60-80 | Iman 7 tahun, balik sekolah. | **Iman:** "Mama, kawan Iman pergi Jepun. Kita bila?" **Nadia:** "Kita pergi pantai dulu, ya?" |
+| 80-94 | Haziq balik awal membawa sebuah kotak. | **Haziq:** "Syarikat tutup, Nadia." |
+| 94-114 | Malam. Peti emas di atas meja. | **Haziq:** "Kita jual emas Iman sikit?" **Nadia:** "Jangan, bang. Tunai kecemasan kita ada. Memang untuk hari macam ni." |
+| 114-132 | Haziq buat kerja penghantaran dalam hujan. Buku ada kotak kosong. | **Haziq (SH):** "Sepuluh bulan, sepuluh kotak kosong. Tapi satu gram pun kami tak jual." |
+| 132-150 | Kerja baharu. Telefon retak berbunyi. | **Azlan (telefon):** "Tertinggal bukan gagal, Encik Haziq. Sambung saja semula." |
+| 150-162 | Haziq menanda buku semula, Nadia tersenyum. | **Haziq:** "Satu gram, Nadia. Kita sambung." |
+| 162-180 | Iman 12 tahun diukur di tiang pintu. "134 gram" | **Iman:** "Ayah, nombor ni untuk apa?" **Haziq:** "Nanti bila Iman dah tinggi macam mama, ayah cerita." Bersambung. |
+
+## Episod 3: Untuk Iman (200 -> 40 gram)
+| Masa | Gambar | Dialog |
+|---|---|---|
+| 0-14 | Iman 18 tahun belajar lewat malam. Nadia membawa minuman. | **Iman:** "Kalau Iman dapat masuk universiti, kita mampu ke, mama?" |
+| 14-32 | Tawaran diterima. Gembira, kemudian Iman tunduk. | **Iman:** "Iman buat pinjaman je. Tak nak susahkan ayah dengan mama." |
+| 32-50 | Haziq bawa Iman ke tiang pintu. Iman kini setinggi mama. | **Haziq:** "Iman dah tinggi macam mama. Ayah dah janji nak cerita." |
+| 50-68 | Buku: 200 tanda, 16 kotak kosong. Peti dibuka, 200 keping. | **Haziq:** "Satu gram sebulan. Sejak Iman lahir." |
+| 68-86 | Iman menangis. | **Iman:** "Sebab ni kita tak pergi Jepun?" **Nadia:** "Kita pergi pantai. Iman seronok tak?" **Iman:** "Seronok sangat." |
+| 86-100 | Pintu asrama. | **Nadia:** "Belajar betul-betul. Yang lain, ayah dan mama dah sediakan." |
+| 100-118 | Empat tahun berlalu: 160, 120, 80, 40 gram. | **Haziq (SH):** "Setiap tahun, empat puluh gram. Emas itu dah buat kerjanya." |
+| 118-132 | Konvokesyen. Mereka bertiga. | **Haziq:** "Tahniah, Iman. Tak ada satu pun hutang belajar." |
+| 132-150 | Pagi pertama Iman bekerja. Haziq menyerahkan kotak kecil, 40 keping. | **Nadia:** "Ni lebihannya. Empat puluh gram. Modal permulaan Iman." |
+| 150-168 | Kafe yang sama seperti babak pertama. | **Iman:** "Gaji pertama Iman dah masuk. Iman dah simpan dulu. Yang ni, reward untuk ayah dan mama." |
+| 168-180 | Azlan dan Eza menghadap penonton, tenang. | **Azlan:** "Nak simpan emas?" **Eza:** "Hubungi kami hari ini." Logo. |
+
+## Peraturan produksi (dibawa dari Siri 13 dan 14)
+Suara konsisten dan Bahasa Melayu Malaysia; Azlan dan Eza tenang; tiada muzik; bunyi latar tak hilang datang; ayat tak dipotong; dua tangan setiap orang; masa bergerak secara semula jadi; jumlah emas tepat; jongkong ikut gambar Public Gold; zon selamat TikTok; preview 720p sebelum 1080p.
