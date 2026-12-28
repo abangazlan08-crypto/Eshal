@@ -178,3 +178,4 @@ Semua pertemuan dengan Azlan dan Eza dalam episod ini di **kedai kopi** (permint
 - **Ihram:** gambar rujukan beruniform membuat Canva melukis baju dan seluar di bawah ihram (s5 VAHfA4JqlAQ dibuang). Guna `osface.py` (MAHfAx6T1jw: wajah + kain putih).
 - Kaabah: rujukan MAHfA7KlVDU = `kaabah_clean.png` (hiasan geometri, tiada tulisan). `skirt.py` memutihkan kain Zainab dan merapatkan gambar supaya selipar tak kelihatan.
 - `g6kpic` = gambar lama daripada g4kaabah, versi siang. Susunan `mk6.py`; "card": 0 (tiada Bersambung). 93.3 s, -15.1 LUFS. Menunggu kelulusan.
+- **User (28 Dis): "Seratus, Nab. Seratus." ditukar kepada "Dah seratus gram, Nab."** Baris 6a dari rakaman penuh Osman take 31 (`new6a.py`, `cmp6a.py`). g6s2r warp 12.78:12.78 13.93:14.0, potongan 10.8-15.0. Preview 2: 90.5 s, -15.0 LUFS. Menunggu kelulusan.
