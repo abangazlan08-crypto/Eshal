@@ -1,6 +1,6 @@
 # Siri 15: "Untuk Iman" (3 episod x ~3 minit, anime)
 
-Status: **draf skrip, menunggu kelulusan user.**
+Status: **skrip diluluskan user (28 Dis). Sedang: rupa watak dan pilihan suara.**
 
 **Tema:** Bukan "tak boleh enjoy", tapi "anak dulu, reward kemudian".
 **Benang merah:** tiang pintu rumah. Setiap hari jadi, tinggi Iman ditanda; di sebelahnya jumlah gram. Anak dan simpanan membesar bersama.
@@ -75,3 +75,9 @@ Status: **draf skrip, menunggu kelulusan user.**
 
 ## Peraturan produksi (dibawa dari Siri 13 dan 14)
 Suara konsisten dan Bahasa Melayu Malaysia; Azlan dan Eza tenang; tiada muzik; bunyi latar tak hilang datang; ayat tak dipotong; dua tangan setiap orang; masa bergerak secara semula jadi; jumlah emas tepat; jongkong ikut gambar Public Gold; zon selamat TikTok; preview 720p sebelum 1080p.
+
+## Nota produksi
+- Rujukan Canva: Haziq MAHfDbOMkLg, Nadia MAHfDSoNTOg, Iman dewasa MAHfDuNr7yo. Iman kecil belum dilukis (perlu untuk Ep 2).
+- Klip Ep 1 "rumah baharu" h1 VAHfDlvMBnc (8 s, potongan pada 4.58): wajah dan tangan disemak, boleh dipakai.
+- Pilihan suara dihantar (`15_assets/aud.py`, `reel.py`): Haziq 1 Adli tU0G, 2 Ashraf NHFT, 3 Nazmie kvB9; Nadia 1 Afifah UcqZ, 2 Kasih GlqB, 3 Endun hkB0 (suara Lina Siri 13); Iman dewasa 1 Nurin INmS, 2 Athira oEZp (suara Adam Siri 13), 3 Aisyah z1Nd; Iman kecil 1 Aisyah qKNM, 2 Aisyah GRrj. Menunggu pilihan user.
+- Canva generate-image kerap menolak tanpa jobId; tunggu beberapa minit dan cuba lagi. Muat turun video guna download_url (768x1344), bukan preview_url (366x640).
