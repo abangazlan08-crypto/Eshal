@@ -126,3 +126,5 @@ Take: Haziq 1, Nadia 1, Iman dewasa 1, Iman kecil 1, Azlan 4 (tempo .90), Eza 2 
 - i3s5 VAHfHPcbM6E Nadia bersolo (4.58, 7.54): rumah siang, rumah malam, asrama. Sangat konsisten dengan rujukan MAHfG9yBAhw. -> i3s5r .5:.5 1.8:1.35 2.5:1.95 3.8:3.25 8.9:8.35 10.4:9.6 11.05:10.0 13.9:12.45
 - i3s6 VAHfHddtApY Haziq rumah / Iman konvo / Haziq konvo (4.71, 9.04) -> i3s6r .3:.3 1.85:1.45 2.7:1.9 4.15:2.95 10.25:9.05 11.4:9.9 12.55:10.3 14.55:11.95 14.95:13.0
 - Baki klip: s7 = bertiga konvo 0-4, Nadia "Ni lebihannya" 4-10, Iman blazer 10-15; s8 = kafe Iman 3e; i3end = Iman beg galas di asrama 0-4, Azlan & Eza kafe senja 4-15.
+- i3s7 VAHfJO6nW6E bertiga konvo / Nadia lebihan / Iman blazer (4.38, 11.54) -> i3s7r 6.3:6.3 7.0:6.8 8.2:7.95 8.9:8.4 11.05:10.1; dialog 5.15, 6.83, 8.43
+- i3s8 VAHfJoLWMyo kafe senja: bertiga / Iman / ibu bapa (3.54, 11.38) -> i3s8r 3.7:3.7 5.8:5.35 6.3:5.62 7.9:6.9 8.3:7.22 9.1:7.8 9.3:7.92 11.1:9.5; s_iman_3e di 3.65
