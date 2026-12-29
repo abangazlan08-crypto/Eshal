@@ -99,3 +99,11 @@ Take: Haziq 1, Nadia 1, Iman dewasa 1, Iman kecil 1, Azlan 4 (tempo .90), Eza 2 
 - i1s1b VAHfEomlu04 bercuti (4.42, 8.25). i1s4b VAHfEqeoa88 menunggu (4.58, 8.54) -> i1s4c (papan tanda koridor dikaburkan). i1s8b VAHfEmdIgVA hidup sederhana (4.04, 8.38). i1s8c VAHfE0m6u6c makan di rumah (4.7, 9.54). i1s9 VAHfEUq5SUk satu gram & pintu (3.4, 6.7, 11.5) -> i1s9r; `doormark.py i1door "1 gram"` ("1 g" boleh terbaca 19).
 - Ep 1: `mk1.py` -> ep1.json -> `13_episode.py`. 2:57. Bunyi laut ambil 5.6-11.6 (awal klip naik turun). **Diluluskan 29 Dis; final 1080p dihantar.**
 - Iman 7 tahun: MAHfFI5yonA (menunggu kelulusan user). Iman 12 tahun belum dapat dilukis (generate-image menolak tanpa jobId).
+
+### Klip Ep 2
+- i2s1 VAHfFbOirhg kawan di pintu (4.54), Haziq (dialog 6.0), Iman setahun (11.38) -> i2s1r 6.05:6.05 7.0:6.95 7.6:7.25 9.05:8.65 -> softbg i2s1b (lambang dan plat kereta dikaburkan; jangan kena jari).
+- i2s2 VAHfFTsQvnk telefon retak (guna dari 0.8; 3.38, 7.38, 12.2) -> i2s2r 9.75:9.4 10.6:10.2 10.75:10.25 11.2:10.95. Nadia 5.12; Haziq ayat 1 pada 8.0 (0-1.0), ayat 2 pada 9.4 (1.1-).
+- Pintu: `doorclimb.py i2door 9 0 7` (1 -> 84 gram), `doorclimb.py i2door2 7 7 12` (84 -> 134 gram).
+- i2s3 VAHfFQ9Rr_Q pantai (4.88, 10.54) -> i2s3r 5.78:5.78 7.05:7.12 7.7:7.2 8.75:8.1 9.42:8.2 10.25:9.2 (dialog 5.75; potongan ketiga kini 9.49).
+- i2s4 VAHfGbmuefc Iman 7 & Nadia (6.71, 12.04) -> i2s4r .4:.4 1.0:.95 1.4:1.12 3.35:2.75 4.22:3.12 5.2:3.92 9.65:8.37 11.1:9.87 (Iman 0.4, Nadia 8.32; potongan 5.43, 10.81).
+- Buku simpanan: `DASH=84-93 book.py i2bookA 7 0-83 - 6 7.4 1.0 .42` (sepuluh bulan tertinggal), `DASHOLD=84-93 book.py i2bookB 5 0-83 94 7.2 7.6 1.4` (sambung semula). 18 baris = 18 tahun, garis pendek = bulan tertinggal.
