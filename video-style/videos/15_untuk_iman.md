@@ -44,6 +44,7 @@ Status: **skrip diluluskan user (28 Dis). Sedang: rupa watak dan pilihan suara.*
 | 160-180 | Rumah. Tanda tinggi pertama di tiang pintu, satu keping emas, satu tanda di buku. | **Nadia:** "Satu gram, Iman. Lagi seratus sembilan puluh sembilan." Bersambung. |
 
 ## Episod 2: Kemudian (1 -> 134 gram)
+Diluluskan pengguna 29 Dis 2026 (preview 720p, termasuk wajah Iman 12); final 1080p.
 | Masa | Gambar | Dialog |
 |---|---|---|
 | 0-14 | Setahun kemudian. Kawan mengajak keluar, Haziq mendukung Iman di pintu. | **Haziq:** "Korang pergilah dulu. Aku dah janji dengan anak aku." |
