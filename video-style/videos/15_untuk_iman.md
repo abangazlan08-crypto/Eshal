@@ -118,3 +118,6 @@ Take: Haziq 1, Nadia 1, Iman dewasa 1, Iman kecil 1, Azlan 4 (tempo .90), Eza 2 
 - i2s9 VAHfGVEV7qY kerja baharu (4.71, 8.88): jalan pagi, senyum, makan di rumah. `s_azlan_2a_tel` = suara Azlan ditapis 320-3300 Hz (telefon); i2s8t = i2s8r + bunyi getar.
 - i3s2 VAHfGkm7Mnw tawaran (3.38, 8.88, 11.88) -> i3s2r 5.4:5.4 6.15:5.75 8.35:7.6 (ayat 1 di 3.7, ayat 2 di 5.8). Hanya syot Iman (0-8.1) dipakai: ibu bapa nampak terlalu muda.
 - **Rupa ibu bapa 44-48 (Ep 3):** Haziq janggut pendek kemas dan uban di pelipis; Nadia cermin mata bingkai nipis dan tudung merah hati (maroon), baju krim. Wajah sama, kulit licin.
+- Rujukan Canva baharu: Haziq 44 MAHfG6pTTGs, Nadia 44 MAHfG9yBAhw. Jangan sebut umur atau "mid-forties" dalam arahan Nadia (jadi terlalu tua); cukup rujukan ini.
+- i3s3 VAHfG74kQkI setinggi mama (4.54, 10.21). i3s4 VAHfG9l49Kc pantai (4.71, 9.54): hanya syot Iman dipakai.
+- i3s3r = i3s3 7.45:7.35 8.3:7.5 (s_haziq_3a di 5.65; Iman mula 9.41). i3s4 tanpa warp: s_iman_3c di 2.25, s_iman_3d di 12.35.
