@@ -124,3 +124,5 @@ Take: Haziq 1, Nadia 1, Iman dewasa 1, Iman kecil 1, Azlan 4 (tempo .90), Eza 2 
 - Penutup: **user minta latar baharu** (bukan gambar Siri 14): Azlan & Eza di kafe siri ini, klip baharu i3end; s_azlan_3a di 1.5, s_eza_3a di 3.25. Imbas kembali pantai: i2s3r 9.62-12.9.
 - Latar i3end: kafe Ep 1 (lampu gantung hitam, tingkap besar, pokok kelapa, kerusi kayu), waktu senja; Azlan kiri & Eza kanan duduk sebelah-menyebelah menghadap penonton, tangan di atas meja, tenang.
 - i3s5 VAHfHPcbM6E Nadia bersolo (4.58, 7.54): rumah siang, rumah malam, asrama. Sangat konsisten dengan rujukan MAHfG9yBAhw. -> i3s5r .5:.5 1.8:1.35 2.5:1.95 3.8:3.25 8.9:8.35 10.4:9.6 11.05:10.0 13.9:12.45
+- i3s6 VAHfHddtApY Haziq rumah / Iman konvo / Haziq konvo (4.71, 9.04) -> i3s6r .3:.3 1.85:1.45 2.7:1.9 4.15:2.95 10.25:9.05 11.4:9.9 12.55:10.3 14.55:11.95 14.95:13.0
+- Baki klip: s7 = bertiga konvo 0-4, Nadia "Ni lebihannya" 4-10, Iman blazer 10-15; s8 = kafe Iman 3e; i3end = Iman beg galas di asrama 0-4, Azlan & Eza kafe senja 4-15.
