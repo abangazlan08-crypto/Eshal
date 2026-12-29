@@ -5,7 +5,7 @@ X=[('i2s1b',.05,4.45,'day'),('i2s1b',4.65,10.3,'day'),('i2s1b',11.1,14.55,'day')
 ('i2s4r',0,5.35,'day',.6),('i2s4r',5.5,10.72,'day'),('i2s4r',10.88,13.7,'day'),('i2s5r',.05,3.95,'day',.6),('i2s5r',4.12,10.05,'day'),('i2s5r',10.25,12.7,'day'),
 ('i2s6r',.05,3.3,'nite',.6),('i2s6r',3.45,6.5,'nite'),('i2s6r',6.62,12.0,'nite'),('i2s6r',12.2,13.9,'nite'),
 ('i2s7b',0,4.5,'rain',.6),('i2s7b',4.65,10.25,'rain'),('i2bookA',0,6.6,'rain'),('i2s7b',10.45,14.9,'rain'),
-('i2s9',0,4.8,'park',.6),('i2s9',5.1,9.4,'park'),('i2s9',9.7,14.8,'nite'),
+('i2s9',.3,4.65,'park',.6),('i2s9',4.8,8.8,'park'),('i2s9',9.0,14.7,'day',.6),
 ('i2s8t',0,4.3,'day',.6),('i2s8t',4.42,8.05,'day'),('i2bookB',0,4.4,'day'),('i2s8t',8.07,10.1,'day'),('i2s8t',10.22,13.4,'day'),('i2door2',.2,6.6,'day',.6),
 ('i2s10r',0,3.85,'day',.6),('i2s10r',3.95,6.12,'day'),('i2s10r',6.22,9.95,'day'),('i2s10r',10.1,12.5,'day')]
 SRC={'sea':('i1s1b',5.6,11.6,-40),'park':('g3s4',5.0,10.4,-42),'day':('g3s4',5.0,10.4,-45),'nite':('g1s3',7.2,12.2,-45),'rain':('i2s7',7.5,13.5,-37)}
@@ -24,5 +24,5 @@ while i<len(X):
     while j+1<len(X) and SRC[X[j+1][3]]==SRC[X[i][3]]:j+=1
     c,a,b,d=SRC[X[i][3]];beds.append([i,j,c,a,b,d]);i=j+1
 if __name__=='__main__':
-    C={"title":"Untuk Iman","sub":"Episod 2: Kemudian","next":"Episod 3: Untuk Iman","cuts":[list(x[:3]) for x in X],"vo":V,"room":{},"gain":{},"dip":{str(k):x[4] for k,x in enumerate(X) if len(x)>4},"dissolve":{"27":.8},"beds":beds,"mute":[[c,4 if c=='i2s8t' else -1,30] for c in {x[0] for x in X}]}
+    C={"title":"Untuk Iman","sub":"Episod 2: Kemudian","next":"Episod 3: Untuk Iman","cuts":[list(x[:3]) for x in X],"vo":V,"room":{},"gain":{},"dip":{str(k):x[4] for k,x in enumerate(X) if len(x)>4},"dissolve":{},"beds":beds,"mute":[[c,4 if c=='i2s8t' else -1,30] for c in {x[0] for x in X}]}
     json.dump(C,open('ep2.json','w'),ensure_ascii=False);print(len(X),round(sum(x[2]-x[1] for x in X),1))

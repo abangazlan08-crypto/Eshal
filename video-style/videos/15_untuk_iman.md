@@ -106,9 +106,10 @@ Take: Haziq 1, Nadia 1, Iman dewasa 1, Iman kecil 1, Azlan 4 (tempo .90), Eza 2 
 - Pintu: `doorclimb.py i2door 9 0 7` (1 -> 84 gram), `doorclimb.py i2door2 7 7 12` (84 -> 134 gram).
 - i2s3 VAHfFQ9Rr_Q pantai (4.88, 10.54) -> i2s3r 5.78:5.78 7.05:7.12 7.7:7.2 8.75:8.1 9.42:8.2 10.25:9.2 (dialog 5.75; potongan ketiga kini 9.49).
 - i2s4 VAHfGbmuefc Iman 7 & Nadia (6.71, 12.04) -> i2s4r .4:.4 1.0:.95 1.4:1.12 3.35:2.75 4.22:3.12 5.2:3.92 9.65:8.37 11.1:9.87 (Iman 0.4, Nadia 8.32; potongan 5.43, 10.81).
-- Buku simpanan: `DASH=84-93 book.py i2bookA 7 0-83 - 6 7.4 1.0 .42` (sepuluh bulan tertinggal), `DASHOLD=84-93 book.py i2bookB 5 0-83 94 7.2 7.6 1.4` (sambung semula). 18 baris = 18 tahun, garis pendek = bulan tertinggal.
+- Buku simpanan: `DASH=84-93 book.py i2bookA 7 0-83 - 6 7.4 .5 .4` (sepuluh bulan tertinggal), `DASHOLD=84-93 book.py i2bookB 5 0-83 94 7.2 7.6 1.4` (sambung semula). 18 baris = 18 tahun, garis pendek = bulan tertinggal.
 - i2s5 VAHfGZPo5KE syarikat tutup (4.04, 10.71) -> i2s5r 6.65:6.65 7.5:7.4 7.9:7.42 8.42:7.88 (dialog 6.6; Nadia mula 10.17, potong sebelum dia senyum ~12.6).
 - i2s6 VAHfGYOfGpM malam (3.38, 6.88, 13.21) -> i2s6r 4.5:4.5 6.08:5.75 7.2:6.9 8.0:7.83 8.55:7.95 10.35:9.55 11.0:9.93 12.6:11.48 (Haziq 4.45, Nadia 6.9; potongan 6.57, 12.09).
 - i2s7 VAHfGf5G6sw hujan (4.58, 10.33) -> i2s7b: `plate.py i2s7 i2s7b 4.55` (plat dan label topi dikaburkan). Bunyi hujan rata hanya 7.5-13.5.
 - i2s8 VAHfGaX9m14 sambung (4.38, 11.71) -> i2s8r 8.15:8.15 10.08:9.3 10.75:9.42 11.68:10.1 (dialog 8.12; Nadia 10.15). Suara Azlan dalam telefon di atas 4.4-8.1.
 - i2s10 VAHfGa71FTs Iman 12 (3.88, 7.38, 12.21) -> i2s10r 4.02:4.02 4.95:4.6 5.4:4.72 7.2:6.0 7.375:6.17 7.65:6.45 10.2:8.65 10.65:8.82 11.75:9.55. generate-image Canva rosak, jadi wajah Iman 12 datang daripada klip ini.
+- i2s9 VAHfGVEV7qY kerja baharu (4.71, 8.88): jalan pagi, senyum, makan di rumah. `s_azlan_2a_tel` = suara Azlan ditapis 320-3300 Hz (telefon); i2s8t = i2s8r + bunyi getar.
