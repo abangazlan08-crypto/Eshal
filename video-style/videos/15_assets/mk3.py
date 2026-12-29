@@ -1,4 +1,5 @@
 import json,os
+# i3end = new Azlan & Eza ending in this series' cafe (user asked for a new background)
 # Ep 3 "Untuk Iman": (clip, in, out, sound of the place, dip to dark before). Clips s5-s9 are filled in as they arrive.
 X=[('i3s1',.05,4.3,'nite'),('i3s1',4.45,10.3,'nite'),('i3s5',5.1,7.9,'nite'),
 ('i3s2r',.05,3.3,'day',.6),('i3s2r',3.45,8.05,'day'),

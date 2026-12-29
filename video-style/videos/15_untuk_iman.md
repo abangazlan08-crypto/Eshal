@@ -121,4 +121,5 @@ Take: Haziq 1, Nadia 1, Iman dewasa 1, Iman kecil 1, Azlan 4 (tempo .90), Eza 2 
 - Rujukan Canva baharu: Haziq 44 MAHfG6pTTGs, Nadia 44 MAHfG9yBAhw. Jangan sebut umur atau "mid-forties" dalam arahan Nadia (jadi terlalu tua); cukup rujukan ini.
 - i3s3 VAHfG74kQkI setinggi mama (4.54, 10.21). i3s4 VAHfG9l49Kc pantai (4.71, 9.54): hanya syot Iman dipakai.
 - i3s3r = i3s3 7.45:7.35 8.3:7.5 (s_haziq_3a di 5.65; Iman mula 9.41). i3s4 tanpa warp: s_iman_3c di 2.25, s_iman_3d di 12.35.
-- Penutup: guna semula g6s7r (Siri 14, VAHfBMpMVoc) sebagai i3end; s_azlan_3a di 1.5, s_eza_3a di 3.25. Imbas kembali pantai: i2s3r 9.62-12.9.
+- Penutup: **user minta latar baharu** (bukan gambar Siri 14): Azlan & Eza di kafe siri ini, klip baharu i3end; s_azlan_3a di 1.5, s_eza_3a di 3.25. Imbas kembali pantai: i2s3r 9.62-12.9.
+- Latar i3end: kafe Ep 1 (lampu gantung hitam, tingkap besar, pokok kelapa, kerusi kayu), waktu senja; Azlan kiri & Eza kanan duduk sebelah-menyebelah menghadap penonton, tangan di atas meja, tenang.
