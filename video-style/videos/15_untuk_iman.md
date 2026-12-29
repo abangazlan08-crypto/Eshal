@@ -97,4 +97,5 @@ Take: Haziq 1, Nadia 1, Iman dewasa 1, Iman kecil 1, Azlan 4 (tempo .90), Eza 2 
 - i1s7 VAHfEbs8h8E Eza 0-6.2, Azlan 6.2-15 -> i1s7e, i1s7a. i1s8 VAHfEc5odHw berempat 0-4.7, Azlan 4.7-11.1, Nadia 11.1-15 -> i1s8r 5.15:5.15 7.65:6.75 8.42:7.0 9.3:7.65 9.65:7.78 10.8:8.6.
 - Babak tambahan supaya cukup ~3 minit: s1b bercuti, s4b menunggu, s8b mula menyimpan.
 - i1s1b VAHfEomlu04 bercuti (4.42, 8.25). i1s4b VAHfEqeoa88 menunggu (4.58, 8.54) -> i1s4c (papan tanda koridor dikaburkan). i1s8b VAHfEmdIgVA hidup sederhana (4.04, 8.38). i1s8c VAHfE0m6u6c makan di rumah (4.7, 9.54). i1s9 VAHfEUq5SUk satu gram & pintu (3.4, 6.7, 11.5) -> i1s9r; `doormark.py i1door "1 gram"` ("1 g" boleh terbaca 19).
-- Ep 1: `mk1.py` -> ep1.json -> `13_episode.py`. 2:57. Bunyi laut ambil 5.6-11.6 (awal klip naik turun). Preview 720p dihantar, menunggu kelulusan.
+- Ep 1: `mk1.py` -> ep1.json -> `13_episode.py`. 2:57. Bunyi laut ambil 5.6-11.6 (awal klip naik turun). **Diluluskan 29 Dis; final 1080p dihantar.**
+- Iman 7 tahun: MAHfFI5yonA (menunggu kelulusan user). Iman 12 tahun belum dapat dilukis (generate-image menolak tanpa jobId).
