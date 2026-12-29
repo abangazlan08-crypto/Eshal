@@ -105,6 +105,8 @@ Take: Haziq 1, Nadia 1, Iman dewasa 1, Iman kecil 1, Azlan 4 (tempo .90), Eza 2 
 - i2s1 VAHfFbOirhg kawan di pintu (4.54), Haziq (dialog 6.0), Iman setahun (11.38) -> i2s1r 6.05:6.05 7.0:6.95 7.6:7.25 9.05:8.65 -> softbg i2s1b (lambang dan plat kereta dikaburkan; jangan kena jari).
 - i2s2 VAHfFTsQvnk telefon retak (guna dari 0.8; 3.38, 7.38, 12.2) -> i2s2r 9.75:9.4 10.6:10.2 10.75:10.25 11.2:10.95. Nadia 5.12; Haziq ayat 1 pada 8.0 (0-1.0), ayat 2 pada 9.4 (1.1-).
 - Pintu: `doorclimb.py i2door 9 0 7` (1 -> 84 gram), `doorclimb.py i2door2 7 7 12` (84 -> 134 gram).
+- Ep 3: `doorclimb.py i3door 7 12 15` (134 -> 144 -> 155 -> 200). Buku tamat: `DASHOLD=84-93,150-151,163,177,190,204 book.py i3book 7 0-83,94-149,152-162,164-176,178-189,191-203,205-215 - 4.5 12.3` = 200 tanda. Peti: `gold.py i3gold 6 10 20 4` (200), `gold.py i3spend 9.5 10 20 4 1.2 3.0 4.8 6.6` (tahun 1-4, tinggal 40), `gold.py i3box40 5 5 8 8` (40).
+- i3s1 VAHfGsTnxV0 belajar malam (4.38, 10.38): bahagian Nadia (10.4+) terlalu tua, jangan guna. Dialog s_iman_3a di 6.05 tanpa warp. Untuk umur 44 jangan tulis "44/lines" dalam arahan; tulis "smooth skin, touch of grey".
 - i2s3 VAHfFQ9Rr_Q pantai (4.88, 10.54) -> i2s3r 5.78:5.78 7.05:7.12 7.7:7.2 8.75:8.1 9.42:8.2 10.25:9.2 (dialog 5.75; potongan ketiga kini 9.49).
 - i2s4 VAHfGbmuefc Iman 7 & Nadia (6.71, 12.04) -> i2s4r .4:.4 1.0:.95 1.4:1.12 3.35:2.75 4.22:3.12 5.2:3.92 9.65:8.37 11.1:9.87 (Iman 0.4, Nadia 8.32; potongan 5.43, 10.81).
 - Buku simpanan: `DASH=84-93 book.py i2bookA 7 0-83 - 6 7.4 .5 .4` (sepuluh bulan tertinggal), `DASHOLD=84-93 book.py i2bookB 5 0-83 94 7.2 7.6 1.4` (sambung semula). 18 baris = 18 tahun, garis pendek = bulan tertinggal.
@@ -114,3 +116,5 @@ Take: Haziq 1, Nadia 1, Iman dewasa 1, Iman kecil 1, Azlan 4 (tempo .90), Eza 2 
 - i2s8 VAHfGaX9m14 sambung (4.38, 11.71) -> i2s8r 8.15:8.15 10.08:9.3 10.75:9.42 11.68:10.1 (dialog 8.12; Nadia 10.15). Suara Azlan dalam telefon di atas 4.4-8.1.
 - i2s10 VAHfGa71FTs Iman 12 (3.88, 7.38, 12.21) -> i2s10r 4.02:4.02 4.95:4.6 5.4:4.72 7.2:6.0 7.375:6.17 7.65:6.45 10.2:8.65 10.65:8.82 11.75:9.55. generate-image Canva rosak, jadi wajah Iman 12 datang daripada klip ini.
 - i2s9 VAHfGVEV7qY kerja baharu (4.71, 8.88): jalan pagi, senyum, makan di rumah. `s_azlan_2a_tel` = suara Azlan ditapis 320-3300 Hz (telefon); i2s8t = i2s8r + bunyi getar.
+- i3s2 VAHfGkm7Mnw tawaran (3.38, 8.88, 11.88) -> i3s2r 5.4:5.4 6.15:5.75 8.35:7.6 (ayat 1 di 3.7, ayat 2 di 5.8). Hanya syot Iman (0-8.1) dipakai: ibu bapa nampak terlalu muda.
+- **Rupa ibu bapa 44-48 (Ep 3):** Haziq janggut pendek kemas dan uban di pelipis; Nadia cermin mata bingkai nipis dan tudung merah hati (maroon), baju krim. Wajah sama, kulit licin.

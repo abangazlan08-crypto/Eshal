@@ -3,8 +3,8 @@ One mark per birthday; height 8 px (500-px frame) per cm. Months missed are alre
 import sys,cv2,numpy as np,subprocess
 from PIL import Image,ImageDraw,ImageFont
 out,D,A0,A1=sys.argv[1],float(sys.argv[2]),int(sys.argv[3]),int(sys.argv[4]);W,H,N=1080,1920,round(float(sys.argv[2])*24)
-CM=[60.5,75,86,95,102,109,115,121,126,132,138,144,150,154,157,158,159,160,160]
-G=[1,12,24,36,48,60,72,84,86,98,110,122,134,146,158,164,176,188,200]
+CM=[60.5,75,86,95,102,109,115,121,126,132,138,144,150,155,160,165]          # 13, 14, then 18 years (she hardly grew in between, so no marks)
+G=[1,12,24,36,48,60,72,84,86,98,110,122,134,144,155,200]                 # agrees with the 16 dashes in the notebook (book.py)
 c=cv2.VideoCapture('i1s9.mp4');c.set(1,84);f=c.read()[1];s=f.shape[1]/500;Y=lambda v:int(v*s)
 sh=float(__import__('os').environ.get('SH','.07'));f=cv2.warpAffine(f,np.float32([[1,0,0],[0+sh,1,-sh*Y(420)]]),(f.shape[1],f.shape[0]),borderMode=cv2.BORDER_REPLICATE)   # rails made level so the mirrored half meets them
 w_=Y(46);f[0:Y(70),Y(322):Y(322)+w_]=f[0:Y(70),Y(322)-w_:Y(322)][:,::-1]          # handle shadow on the rail
