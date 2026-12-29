@@ -91,3 +91,8 @@ Take: Haziq 1, Nadia 1, Iman dewasa 1, Iman kecil 1, Azlan 4 (tempo .90), Eza 2 
 - i1s2 VAHfDhUypDU: 0-4.37 rak kasut, 4.37-8.08 mi segera, 8.08-15 wajah Haziq. Bersih.
 - i1s3 VAHfD89RKso nikah: 0-4.6 berdua, 4.7-5.5 larut, 5.6-10 Haziq bersongkok. Bersih, tiada dialog.
 - Bibir diselaraskan (`warp.py SRC DST a:b ...`): i1s1h 5.15:5.15 6.25:5.88 6.80:6.2 8.55:7.28 (dialog mula 5.15); i1s1n 11.42:11.42 12.95:12.62 13.22:12.68 14.7:13.92 (mula 11.37); i1s2r 9.15:9.15 10.25:9.92 12.0:11.2 14.5:13.05 (ayat 1 pada 9.1, ayat 2 pada 11.2).
+- i1s4 VAHfD4AwlWk hamil (potong 3.04, 6.04, 9.58) -> i1s4r 0.1:0.1 0.85:0.75 1.4:1.16 2.85:2.5 3.0:3.0 7.05:7.05 9.3:8.85 9.5:9.05.
+- i1s5 VAHfEFUWBio hospital (4.75, 9.88). 0-4.7 dirapatkan (`i1s5a`) sebab katil di belakang kosong. i1s5r 5.45:5.45 7.2:6.55 8.1:7.3 9.05:8.0.
+- i1s6 VAHfEW0rc-w malam (3.88, 8.88) -> i1s6r 10.42:10.42 12.75:12.17 13.42:12.6 14.7:13.4 -> `softbg.py` (i1s6b): kasut dilukis dengan logo mirip jenama, rak dikaburkan.
+- i1s7 VAHfEbs8h8E Eza 0-6.2, Azlan 6.2-15 -> i1s7e, i1s7a. i1s8 VAHfEc5odHw berempat 0-4.7, Azlan 4.7-11.1, Nadia 11.1-15 -> i1s8r 5.15:5.15 7.65:6.75 8.42:7.0 9.3:7.65 9.65:7.78 10.8:8.6.
+- Babak tambahan supaya cukup ~3 minit: s1b bercuti, s4b menunggu, s8b mula menyimpan.
