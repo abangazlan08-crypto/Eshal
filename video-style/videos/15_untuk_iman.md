@@ -132,3 +132,4 @@ Take: Haziq 1, Nadia 1, Iman dewasa 1, Iman kecil 1, Azlan 4 (tempo .90), Eza 2 
 - **Komen user v1:** (1) "pan... tai" tersekat: titik potong s_nadia_3a salah (0.86, di tengah perkataan; ayat sebenarnya tamat 1.17). Kini dimainkan utuh. Titik potong ayat mesti ikut masa dalam `vs/<nama>_tN.json`, bukan teka dari aras bunyi. (2) Iman ucap terima kasih selepas "Tak ada satu pun hutang belajar".
 - s_iman_3f = take 6 penuh Iman (nada tengah 225 Hz, sama dengan take 1). i3s9 VAHfKde9n84 (8.88) -> i3s9r .8:.8 2.75:2.65 3.1:2.93 6.0:5.1 6.35:5.25 8.05:6.6, dialog di .8.
 - i3s5r kini .5:.5 1.8:1.65 2.5:1.72 3.8:2.68 8.9:7.78 10.4:9.03 11.05:9.43 13.9:11.88. Preview v2 2:48 dihantar.
+- **Ep 3 v2 diluluskan user; 1080p akhir (2:48, -14.7 LUFS, puncak -2.2 dBFS) dihantar 30 Dis 2026. SIRI 15 SELESAI.**
