@@ -128,3 +128,4 @@ Take: Haziq 1, Nadia 1, Iman dewasa 1, Iman kecil 1, Azlan 4 (tempo .90), Eza 2 
 - Baki klip: s7 = bertiga konvo 0-4, Nadia "Ni lebihannya" 4-10, Iman blazer 10-15; s8 = kafe Iman 3e; i3end = Iman beg galas di asrama 0-4, Azlan & Eza kafe senja 4-15.
 - i3s7 VAHfJO6nW6E bertiga konvo / Nadia lebihan / Iman blazer (4.38, 11.54) -> i3s7r 6.3:6.3 7.0:6.8 8.2:7.95 8.9:8.4 11.05:10.1; dialog 5.15, 6.83, 8.43
 - i3s8 VAHfJoLWMyo kafe senja: bertiga / Iman / ibu bapa (3.54, 11.38) -> i3s8r 3.7:3.7 5.8:5.35 6.3:5.62 7.9:6.9 8.3:7.22 9.1:7.8 9.3:7.92 11.1:9.5; s_iman_3e di 3.65
+- i3endo VAHfKJIat5U penutup kafe senja (4.38). Syot Iman di asrama ditolak (rambut terkeluar dari tudung, bukan wajah Iman). `ending.py i3endo.mp4 i3end.mp4` -> Azlan .83, Eza 2.6. Preview v1 720p 2:37 dihantar, menunggu kelulusan.

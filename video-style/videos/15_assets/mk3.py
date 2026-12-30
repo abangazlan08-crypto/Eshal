@@ -1,6 +1,6 @@
 import json,os
 # i3end = new Azlan & Eza ending in this series' cafe (user asked for a new background)
-ENDIN,ENDOUT=4.6,14.0
+ENDIN,ENDOUT=0,7.0
 # Ep 3 "Untuk Iman": (clip, in, out, sound of the place, dip to dark before). Clips s5-s9 are filled in as they arrive.
 X=[('i3s1',.05,4.3,'nite'),('i3s1',4.45,10.3,'nite'),('i3s5r',4.1,6.9,'nite'),
 ('i3s2r',.05,3.3,'day',.6),('i3s2r',3.45,8.05,'day'),
@@ -9,7 +9,7 @@ X=[('i3s1',.05,4.3,'nite'),('i3s1',4.45,10.3,'nite'),('i3s5r',4.1,6.9,'nite'),
 # 18 years in five memories (Ep 1-2); the room tone stays the same so the sound never comes and goes
 ('i1s5a',.4,3.6,'day'),('i1s9',.2,3.1,'day'),('i1s8b',8.6,12.0,'day'),('i2s7b',.2,3.8,'day'),('i2s10r',.1,3.3,'day'),('i3gold',.1,5.8,'day'),
 ('i3s4',.05,4.6,'day'),('i3s5r',.05,3.95,'day'),('i2s3r',9.62,12.9,'day'),('i3s4',9.65,14.6,'day'),
-('i3end',.05,4.4,'park',.6),('i3s5r',7.1,13.4,'park'),('i3spend',.2,9.4,'day',.6),
+('i3s5r',7.1,13.4,'park',.6),('i3spend',.2,9.4,'day',.6),
 ('i3s7r',.05,4.3,'park',.6),('i3s6r',7.9,12.9,'park'),('i3s6r',3.55,7.75,'park'),
 ('i3s7r',4.45,10.5,'day',.6),('i3box40',.1,4.8,'day'),('i3s7r',10.65,14.05,'day'),
 ('i3s8r',.05,3.48,'caf',.6),('i3s8r',3.6,9.72,'caf'),('i3s8r',9.85,13.4,'caf'),('i3end',ENDIN,ENDOUT,'caf',.6)]
@@ -25,7 +25,7 @@ V=[["i3s1",6.05,"s_iman_3a",0,9,"Kalau Iman dapat / masuk universiti, / kita mam
 ["i3spend",1.6,"s_haziq_3c",0,2.1,"Setiap tahun, empat puluh gram."],["i3spend",6.9,"s_haziq_3c",2.2,9,"Emas itu dah buat kerjanya."],
 ["i3s7r",5.15,"s_nadia_3c",0,1.13,"Ni lebihannya."],["i3s7r",6.83,"s_nadia_3c",1.13,2.42,"Empat puluh gram."],["i3s7r",8.43,"s_nadia_3c",2.45,9,"Modal permulaan Iman."],
 ["i3s8r",3.65,"s_iman_3e",0,1.85,"Gaji pertama Iman / dah masuk."],["i3s8r",5.5,"s_iman_3e",1.85,3.45,"Iman dah simpan dulu."],["i3s8r",7.1,"s_iman_3e",3.45,9,"Yang ni, / reward untuk ayah dan mama."]]
-END=[["i3end",5.0,"s_azlan_3a",0,9,"Nak simpan emas?"],["i3end",7.0,"s_eza_3a",0,9,"Hubungi kami hari ini."]]
+END=[["i3end",.83,"s_azlan_3a",0,9,"Nak simpan emas?"],["i3end",2.6,"s_eza_3a",0,9,"Hubungi kami hari ini."]]
 if os.path.exists('i3end.mp4'):V+=END
 beds=[];i=0
 while i<len(X):
