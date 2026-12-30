@@ -129,3 +129,6 @@ Take: Haziq 1, Nadia 1, Iman dewasa 1, Iman kecil 1, Azlan 4 (tempo .90), Eza 2 
 - i3s7 VAHfJO6nW6E bertiga konvo / Nadia lebihan / Iman blazer (4.38, 11.54) -> i3s7r 6.3:6.3 7.0:6.8 8.2:7.95 8.9:8.4 11.05:10.1; dialog 5.15, 6.83, 8.43
 - i3s8 VAHfJoLWMyo kafe senja: bertiga / Iman / ibu bapa (3.54, 11.38) -> i3s8r 3.7:3.7 5.8:5.35 6.3:5.62 7.9:6.9 8.3:7.22 9.1:7.8 9.3:7.92 11.1:9.5; s_iman_3e di 3.65
 - i3endo VAHfKJIat5U penutup kafe senja (4.38). Syot Iman di asrama ditolak (rambut terkeluar dari tudung, bukan wajah Iman). `ending.py i3endo.mp4 i3end.mp4` -> Azlan .83, Eza 2.6. Preview v1 720p 2:37 dihantar, menunggu kelulusan.
+- **Komen user v1:** (1) "pan... tai" tersekat: titik potong s_nadia_3a salah (0.86, di tengah perkataan; ayat sebenarnya tamat 1.17). Kini dimainkan utuh. Titik potong ayat mesti ikut masa dalam `vs/<nama>_tN.json`, bukan teka dari aras bunyi. (2) Iman ucap terima kasih selepas "Tak ada satu pun hutang belajar".
+- s_iman_3f = take 6 penuh Iman (nada tengah 225 Hz, sama dengan take 1). i3s9 VAHfKde9n84 (8.88) -> i3s9r .8:.8 2.75:2.65 3.1:2.93 6.0:5.1 6.35:5.25 8.05:6.6, dialog di .8.
+- i3s5r kini .5:.5 1.8:1.65 2.5:1.72 3.8:2.68 8.9:7.78 10.4:9.03 11.05:9.43 13.9:11.88. Preview v2 2:48 dihantar.
